@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-11-29T19:27:22Z",
+  "generated_at": "2026-11-30T02:03:08Z",
   "shows": [
     {
       "key": "ccpod",
@@ -132,6 +132,22 @@
       "count": 31
     },
     {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
+      "latest": "2026-11-29",
+      "count": 33
+    },
+    {
       "key": "politicalread",
       "name": "The Political Read",
       "short": "The Political Read",
@@ -162,22 +178,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
       "latest": "2026-11-29",
       "count": 27
-    },
-    {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
-      "latest": "2026-11-28",
-      "count": 32
     },
     {
       "key": "celticsdaily",
@@ -303,7 +303,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
       "latest": "2026-11-25",
       "count": 2
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -663,6 +663,15 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795948876945-406367b3bd2ea.jpg"
     },
     {
+      "show": "ladaily",
+      "show_name": "The LA Daily",
+      "kind": "episode",
+      "title": "Sunday, November 29, 2026",
+      "date": "2026-11-29",
+      "url": "https://open.spotify.com/episode/7m9RgXAR9mzxo8CsJimWAx",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795948696825-03732aefc47978.jpg"
+    },
+    {
       "show": "politicalread",
       "show_name": "The Political Read",
       "kind": "episode",
@@ -697,15 +706,6 @@
       "date": "2026-11-29",
       "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Up-Ten-in-Death-Valley--Lost-at-the-Gun-South-Carolina-Is-6-6--Saturday--November-28--2026-e3t6i0q",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1795911785735-a4fe477392ca9.jpg"
-    },
-    {
-      "show": "dominatedconvo",
-      "show_name": "The Zeitgeist",
-      "kind": "episode",
-      "title": "Bronson Reed Dies at 38 and the Postponed Parade Finally Flies | Saturday, November 28, 2026",
-      "date": "2026-11-28",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Bronson-Reed-Dies-at-38-and-the-Postponed-Parade-Finally-Flies--Saturday--November-28--2026-e3t5u2v",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795878409175-81a00543df4128.jpg"
     }
   ]
 }
