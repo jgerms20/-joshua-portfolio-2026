@@ -1,13 +1,21 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-11-27T09:09:56Z",
+  "updated": "2026-12-01T03:16:13Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#294 Buc-ee's: How Clean Bathrooms Built a Cult Highway Empire",
+      "date": "2026-11-30",
+      "url": "https://open.spotify.com/episode/4EmGVA4M23Y2oDdGhP08jm",
+      "description": "Buc-ee's began in 1982 as a 3,000-square-foot Texas convenience store with two promises: cheap ice and bathrooms as clean as cotton. Four decades later, its largest travel center covers 75,593 square feet, its brisket counter and Beaver…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796004059062-23fb4262d009e8.jpg",
+      "duration": "52 min"
+    },
+    {
       "title": "#293 Brent Staples: How Whistling Vivaldi Exposed the Fear Around Black Men",
       "date": "2026-11-26",
-      "url": "https://open.spotify.com/episode/0g98cClBYFrxOXKgR0xlsn",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/293-Brent-Staples-How-Whistling-Vivaldi-Exposed-the-Fear-Around-Black-Men-e3t2a5g",
       "description": "On a deserted Chicago street in the 1980s, a young Black journalist noticed what his presence did to strangers: women clutched their bags, car doors locked as he passed, and once he was mistaken for a burglar inside the office where he…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795687080337-731b899b74a258.jpg",
       "duration": "52 min"
@@ -43,6 +51,14 @@
       "description": "Japan rebuilt from rubble into the world's second-largest economy in a generation, and it presents to the world as serene, harmonious, and at peace. It also runs one of the most demanding work cultures on earth. This episode treats that…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795674468420-ddd64da4c125a.jpg",
       "duration": "57 min"
+    },
+    {
+      "title": "#293 Brent Staples: How Whistling Vivaldi Exposed the Fear Around Black Men",
+      "date": "2026-11-26",
+      "url": "https://open.spotify.com/episode/0g98cClBYFrxOXKgR0xlsn",
+      "description": "On a deserted Chicago street in the 1980s, a young Black journalist noticed what his presence did to strangers: women clutched their bags, car doors locked as he passed, and once he was mistaken for a burglar inside the office where he…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795687080337-731b899b74a258.jpg",
+      "duration": "52 min"
     },
     {
       "title": "#288 Carlos Arango: How the 'Basquiat of Mexico' Built His Own Gallery and Reached New York",
@@ -83,22 +99,6 @@
       "description": "Sleep is the strangest appointment you keep: a third of your life spent paralyzed and hallucinating, and science still cannot fully say what it is. This is a history and a census of the night: how humans slept in two shifts before…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795569004441-3a8034e9b7573.jpg",
       "duration": "56 min"
-    },
-    {
-      "title": "#288 Carlos Arango: How the 'Basquiat of Mexico' Built His Own Gallery and Reached New York",
-      "date": "2026-11-25",
-      "url": "https://open.spotify.com/episode/6VzoYkvcVxJ82glISxa0hn",
-      "description": "Carlos Arango, known as CLOS, is a monumental presence in his own city and a ghost in the global art market's ledger. In Oaxaca de Juárez he works at the scale of buildings: seven steel crosses, up to six metres tall, stood in the Alameda…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795631030026-841edc35e8d8e.jpg",
-      "duration": "43 min"
-    },
-    {
-      "title": "#286 Junior Bridgeman: How a Sixth Man Built a Billion-Dollar Empire",
-      "date": "2026-11-25",
-      "url": "https://open.spotify.com/episode/5VU1AxXbioH5aIrmLEzs5x",
-      "description": "Junior Bridgeman arrived in Milwaukee as a piece of the Kareem Abdul-Jabbar trade and left basketball with career earnings under three million dollars. Then he built one of the largest restaurant franchise operations in America, more than…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795619942635-cca9381ebc405.jpg",
-      "duration": "49 min"
     }
   ]
 }
