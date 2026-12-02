@@ -1,9 +1,25 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-01T03:16:13Z",
+  "updated": "2026-12-02T03:41:10Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
+    {
+      "title": "#295 Roger Corman: How a Two-Day Shoot Built Hollywood's Greatest Film School",
+      "date": "2026-12-01",
+      "url": "https://open.spotify.com/episode/64cU7reqR12svRdGgNDzZt",
+      "description": "Roger Corman directed 55 films and produced nearly 400, most of them fast, cheap, and built to turn a profit before they opened. He shot The Little Shop of Horrors in two days, turned Edgar Allan Poe into a prestige horror cycle with…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796148426807-e61ca3cf474fd8.jpg",
+      "duration": "51 min"
+    },
+    {
+      "title": "#294 Buc-ee's: How Clean Bathrooms Built a Cult Highway Empire",
+      "date": "2026-11-30",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/294-Buc-ees-How-Clean-Bathrooms-Built-a-Cult-Highway-Empire-e3t884e",
+      "description": "Buc-ee's began in 1982 as a 3,000-square-foot Texas convenience store with two promises: cheap ice and bathrooms as clean as cotton. Four decades later, its largest travel center covers 75,593 square feet, its brisket counter and Beaver…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796004059062-23fb4262d009e8.jpg",
+      "duration": "52 min"
+    },
     {
       "title": "#294 Buc-ee's: How Clean Bathrooms Built a Cult Highway Empire",
       "date": "2026-11-30",
@@ -83,22 +99,6 @@
       "description": "Junior Bridgeman arrived in Milwaukee as a piece of the Kareem Abdul-Jabbar trade and left basketball with career earnings under three million dollars. Then he built one of the largest restaurant franchise operations in America, more than…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795619942635-cca9381ebc405.jpg",
       "duration": "49 min"
-    },
-    {
-      "title": "#285 Red Bull: Why Selling the Image Beat Selling the Drink Itself",
-      "date": "2026-11-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/285-Red-Bull-Why-Selling-the-Image-Beat-Selling-the-Drink-Itself-e3t0247",
-      "description": "In 2012, Felix Baumgartner stepped out of a capsule 24 miles above the earth, and every rivet of it was paid for by an 8.4-ounce can. This episode traces how: a Thai pharmaceutical tonic built for truck drivers, Krating Daeng, meets an…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795590096117-2391db98f61a3.jpg",
-      "duration": "38 min"
-    },
-    {
-      "title": "#284 Sleep: Why the Eight-Hour Rule Came From a Factory, Not a Brain",
-      "date": "2026-11-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/284-Sleep-Why-the-Eight-Hour-Rule-Came-From-a-Factory--Not-a-Brain-e3svhsv",
-      "description": "Sleep is the strangest appointment you keep: a third of your life spent paralyzed and hallucinating, and science still cannot fully say what it is. This is a history and a census of the night: how humans slept in two shifts before…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795569004441-3a8034e9b7573.jpg",
-      "duration": "56 min"
     }
   ]
 }
