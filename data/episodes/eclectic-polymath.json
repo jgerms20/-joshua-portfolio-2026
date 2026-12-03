@@ -1,9 +1,49 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-02T03:41:10Z",
+  "updated": "2026-12-03T08:21:35Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
+    {
+      "title": "#299 Warren Buffett: How He Lived, Decided, and Gave It Away",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/1DJoI17LtlsOobLcLmEBeQ",
+      "description": "Warren Buffett died today in Omaha at 96, and this episode is about the man, not the stock chart. We trace how a congressman's son who bought his first stock at 11, ran paper routes and pinball machines, and learned to read balance sheets…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796195774691-5b8dba1e6ed81.jpg",
+      "duration": "1 hr 9 min"
+    },
+    {
+      "title": "#298 Alice Huang: The Woman Jensen Huang Says Is Not a Spy",
+      "date": "2026-12-02",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/298-Alice-Huang-The-Woman-Jensen-Huang-Says-Is-Not-a-Spy-e3td0iu",
+      "description": "Almost nothing is publicly known about Alice Huang. What is documented is the scale around her: Nvidia's internal contract approvals tied to Megaspeed, the Singapore firm she once controlled, total about $13.3 billion on paper, and an…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796190357155-df8380d44b5b28.jpg",
+      "duration": "49 min"
+    },
+    {
+      "title": "#297 Hip Hop: The Plot to Destroy Black America",
+      "date": "2026-12-02",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/297-Hip-Hop-The-Plot-to-Destroy-Black-America-e3tcujg",
+      "description": "They wrote it down. COINTELPRO's declassified files state a mission in plain language: fragment, discredit, and prevent the unification of Black political life. This episode treats that record as a template — if they did that, this is how…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796185703889-0887cbf2b1ca38.jpg",
+      "duration": "57 min"
+    },
+    {
+      "title": "#296 Simulation Theory: Simulated Does Not Mean Fake",
+      "date": "2026-12-02",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/296-Simulation-Theory-Simulated-Does-Not-Mean-Fake-e3tcntt",
+      "description": "Simulation theory asks a simple question with unsettling reach: what if reality is rendered, not given? Start from a simple asymmetry: a player who can see a whole world from outside it, and a character living inside that world who cannot…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796175139237-8d64b57499ce08.jpg",
+      "duration": "31 min"
+    },
+    {
+      "title": "#295 Roger Corman: How a Two-Day Shoot Built Hollywood's Greatest Film School",
+      "date": "2026-12-01",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/295-Roger-Corman-How-a-Two-Day-Shoot-Built-Hollywoods-Greatest-Film-School-e3tc1hi",
+      "description": "Roger Corman directed 55 films and produced nearly 400, most of them fast, cheap, and built to turn a profit before they opened. He shot The Little Shop of Horrors in two days, turned Edgar Allan Poe into a prestige horror cycle with…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796148426807-e61ca3cf474fd8.jpg",
+      "duration": "51 min"
+    },
     {
       "title": "#295 Roger Corman: How a Two-Day Shoot Built Hollywood's Greatest Film School",
       "date": "2026-12-01",
@@ -59,46 +99,6 @@
       "description": "A consortium led by Todd Boehly has signed to buy the international assets of Lukoil, Russia's second-largest oil company: refineries, oil fields, and a global retail network, at three different prices depending on how you count, with the…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795681400074-334c31d3463918.jpg",
       "duration": "54 min"
-    },
-    {
-      "title": "#289 Japan: How Endurance Built Both the Serenity and the Grind",
-      "date": "2026-11-26",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/289-Japan-How-Endurance-Built-Both-the-Serenity-and-the-Grind-e3t23jf",
-      "description": "Japan rebuilt from rubble into the world's second-largest economy in a generation, and it presents to the world as serene, harmonious, and at peace. It also runs one of the most demanding work cultures on earth. This episode treats that…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795674468420-ddd64da4c125a.jpg",
-      "duration": "57 min"
-    },
-    {
-      "title": "#293 Brent Staples: How Whistling Vivaldi Exposed the Fear Around Black Men",
-      "date": "2026-11-26",
-      "url": "https://open.spotify.com/episode/0g98cClBYFrxOXKgR0xlsn",
-      "description": "On a deserted Chicago street in the 1980s, a young Black journalist noticed what his presence did to strangers: women clutched their bags, car doors locked as he passed, and once he was mistaken for a burglar inside the office where he…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795687080337-731b899b74a258.jpg",
-      "duration": "52 min"
-    },
-    {
-      "title": "#288 Carlos Arango: How the 'Basquiat of Mexico' Built His Own Gallery and Reached New York",
-      "date": "2026-11-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/288-Carlos-Arango-How-the-Basquiat-of-Mexico-Built-His-Own-Gallery-and-Reached-New-York-e3t17j4",
-      "description": "Carlos Arango, known as CLOS, is a monumental presence in his own city and a ghost in the global art market's ledger. In Oaxaca de Juárez he works at the scale of buildings: seven steel crosses, up to six metres tall, stood in the Alameda…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795631030026-841edc35e8d8e.jpg",
-      "duration": "43 min"
-    },
-    {
-      "title": "#287 The Founder Mafias: Why PayPal, SpaceX, and Facebook Minted So Many Founders",
-      "date": "2026-11-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/287-The-Founder-Mafias-Why-PayPal--SpaceX--and-Facebook-Minted-So-Many-Founders-e3t15dt",
-      "description": "Most companies produce employees. A few produce founders. This is the long version of that story, and it starts with the most famous example in modern technology: the group that walked out of PayPal in 2002 and went on to build or fund…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795628252362-d2313a82aa5128.jpg",
-      "duration": "58 min"
-    },
-    {
-      "title": "#286 Junior Bridgeman: How a Sixth Man Built a Billion-Dollar Empire",
-      "date": "2026-11-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/286-Junior-Bridgeman-How-a-Sixth-Man-Built-a-Billion-Dollar-Empire-e3t0seg",
-      "description": "Junior Bridgeman arrived in Milwaukee as a piece of the Kareem Abdul-Jabbar trade and left basketball with career earnings under three million dollars. Then he built one of the largest restaurant franchise operations in America, more than…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795619942635-cca9381ebc405.jpg",
-      "duration": "49 min"
     }
   ]
 }

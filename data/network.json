@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-01T21:35:58Z",
+  "generated_at": "2026-12-02T17:38:19Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,22 +20,6 @@
       "count": 6
     },
     {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-01",
-      "count": 294
-    },
-    {
       "key": "dominatedconvo",
       "name": "The Zeitgeist",
       "short": "The Zeitgeist",
@@ -48,8 +32,216 @@
       "about": "",
       "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-      "latest": "2026-12-01",
-      "count": 27
+      "latest": "2026-12-02",
+      "count": 28
+    },
+    {
+      "key": "gamecocksdaily",
+      "name": "Gamecocks Daily",
+      "short": "Gamecocks Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1793412241150-3d9dc350fed81.jpg",
+      "latest": "2026-12-02",
+      "count": 19
+    },
+    {
+      "key": "airead",
+      "name": "The Tech Read",
+      "short": "The Tech Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
+      "latest": "2026-12-02",
+      "count": 30
+    },
+    {
+      "key": "columbiaread",
+      "name": "The Columbia Read",
+      "short": "The Columbia Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1793473024667-3c58a827bef36.jpg",
+      "latest": "2026-12-02",
+      "count": 12
+    },
+    {
+      "key": "cutandsew",
+      "name": "Cut & Sew",
+      "short": "Cut & Sew",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+      "latest": "2026-12-02",
+      "count": 3
+    },
+    {
+      "key": "nyread",
+      "name": "The New York Read",
+      "short": "The New York Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
+      "latest": "2026-12-02",
+      "count": 17
+    },
+    {
+      "key": "morningread",
+      "name": "The Morning Read",
+      "short": "The Morning Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
+      "latest": "2026-12-02",
+      "count": 38
+    },
+    {
+      "key": "marketread",
+      "name": "The Opening Bell",
+      "short": "The Opening Bell",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1793296461432-37636e92ac11e.jpg",
+      "latest": "2026-12-02",
+      "count": 31
+    },
+    {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
+      "latest": "2026-12-02",
+      "count": 36
+    },
+    {
+      "key": "globalread",
+      "name": "The Global Read",
+      "short": "The Global Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
+      "latest": "2026-12-02",
+      "count": 34
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-02",
+      "count": 26
+    },
+    {
+      "key": "cfbdaily",
+      "name": "College Football Daily",
+      "short": "College Football Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1fl00ImvclkYpwWiZzHtna",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
+      "latest": "2026-12-02",
+      "count": 21
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-02",
+      "count": 30
+    },
+    {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-02",
+      "count": 298
     },
     {
       "key": "waiverwire",
@@ -84,118 +276,6 @@
       "count": 16
     },
     {
-      "key": "airead",
-      "name": "The Tech Read",
-      "short": "The Tech Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-      "latest": "2026-12-01",
-      "count": 29
-    },
-    {
-      "key": "marketread",
-      "name": "The Opening Bell",
-      "short": "The Opening Bell",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1793296461432-37636e92ac11e.jpg",
-      "latest": "2026-12-01",
-      "count": 30
-    },
-    {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
-      "latest": "2026-12-01",
-      "count": 35
-    },
-    {
-      "key": "globalread",
-      "name": "The Global Read",
-      "short": "The Global Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
-      "latest": "2026-12-01",
-      "count": 33
-    },
-    {
-      "key": "morningread",
-      "name": "The Morning Read",
-      "short": "The Morning Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-      "latest": "2026-12-01",
-      "count": 37
-    },
-    {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-01",
-      "count": 25
-    },
-    {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-01",
-      "count": 29
-    },
-    {
       "key": "blitz",
       "name": "The Blitz",
       "short": "The Blitz",
@@ -228,22 +308,6 @@
       "count": 18
     },
     {
-      "key": "columbiaread",
-      "name": "The Columbia Read",
-      "short": "The Columbia Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1793473024667-3c58a827bef36.jpg",
-      "latest": "2026-11-30",
-      "count": 11
-    },
-    {
       "key": "hollywoodinsider",
       "name": "The Business of Hollywood",
       "short": "The Business of Hollywood",
@@ -258,38 +322,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
       "latest": "2026-11-30",
       "count": 12
-    },
-    {
-      "key": "nyread",
-      "name": "The New York Read",
-      "short": "The New York Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
-      "latest": "2026-11-30",
-      "count": 16
-    },
-    {
-      "key": "gamecocksdaily",
-      "name": "Gamecocks Daily",
-      "short": "Gamecocks Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1793412241150-3d9dc350fed81.jpg",
-      "latest": "2026-11-29",
-      "count": 18
     },
     {
       "key": "riff",
@@ -322,38 +354,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1793297259684-7aa906673a389.jpg",
       "latest": "2026-11-27",
       "count": 10
-    },
-    {
-      "key": "cutandsew",
-      "name": "Cut & Sew",
-      "short": "Cut & Sew",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
-      "latest": "2026-11-25",
-      "count": 2
-    },
-    {
-      "key": "cfbdaily",
-      "name": "College Football Daily",
-      "short": "College Football Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1fl00ImvclkYpwWiZzHtna",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-      "latest": "2026-11-25",
-      "count": 20
     },
     {
       "key": "harlem",
@@ -600,112 +600,112 @@
   ],
   "latest": [
     {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#295 Roger Corman: How a Two-Day Shoot Built Hollywood's Greatest Film School",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/64cU7reqR12svRdGgNDzZt",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796148426807-e61ca3cf474fd8.jpg"
-    },
-    {
       "show": "dominatedconvo",
       "show_name": "The Zeitgeist",
       "kind": "episode",
-      "title": "December Starts Five Holidays at Once and Jensen Huang Testifies on Capitol Hill | Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/6toLHtr6RmQfOarpLDaxWN",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796138654983-36d73c4fde06c8.jpg"
+      "title": "Warren Buffett Dies at 96 and Michael Caine at 93 on the Same Day | Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/3v76cYa96zXbPUjTnT6bXp",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796226761898-bda0b1589c7608.jpg"
     },
     {
-      "show": "waiverwire",
-      "show_name": "The Waiver Wire",
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
       "kind": "episode",
-      "title": "Shipley Leads the Week 13 Waiver Board, Coker Breaks Out on Monday Night, and Andrews Is the Drop | Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/1j6PT6dOAQypxrwt3wgMir",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796132660203-89a520f69a43d8.jpg"
-    },
-    {
-      "show": "coltsdaily",
-      "show_name": "Colts Daily",
-      "kind": "episode",
-      "title": "The Bye Is a Self-Scout: Steichen Builds Around Richardson for the Final Five, Indianapolis Is 3-9 | Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/3CCTksp64kmKr0ktB1m7Jv",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1796132113832-cf04d48c43db28.jpg"
+      "title": "Beamer Is Back for 2027, Signing Day Is Here: South Carolina Is 6-6 | Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/6FeV29EMxWk9S3BlKDK5fQ",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796219797230-b6db81c1fdaa4.jpg"
     },
     {
       "show": "airead",
       "show_name": "The Tech Read",
       "kind": "episode",
-      "title": "Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/5PYibyNxuWI3DZBC1QseTX",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796127520699-47c2f17a831738.jpg"
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/0mSuN8ih16xVtatYdMGU59",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796218783810-3eb97ffc6e0538.jpg"
     },
     {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
+      "show": "columbiaread",
+      "show_name": "The Columbia Read",
       "kind": "episode",
-      "title": "Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/29OCuTNdY8WpMM8r0fdZDe",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796125074218-f6ce5527ef1a8.jpg"
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/3UCxE47Q5Ou7hqPwulU2iK",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796218562806-01b01fac954eb8.jpg"
     },
     {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
+      "show": "cutandsew",
+      "show_name": "Cut & Sew",
       "kind": "episode",
-      "title": "Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/1ib5h5uQlHs6JBFEfF7ocT",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796138590574-e006b4780bda5.jpg"
+      "title": "McQueen Hands Its Hardest Chair to Margiela's Virginia Burlina | Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
+      "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c"
     },
     {
-      "show": "globalread",
-      "show_name": "The Global Read",
+      "show": "nyread",
+      "show_name": "The New York Read",
       "kind": "episode",
-      "title": "Estonia Shuts Its Border With Russia | Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/6zaqnLRGDBKlkDEpR5VbFT",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796121505615-aa0c63668d9b7.jpg"
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/7dg6RrBP2Ni6uUzPwXOUyR",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1796214347693-004ee0a4a7e918.jpg"
     },
     {
       "show": "morningread",
       "show_name": "The Morning Read",
       "kind": "episode",
-      "title": "Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/6dcTq4yS4Tdlil68Wn0DcY",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796121333676-a02825b11869d8.jpg"
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/0QULM44I33lLAE7pLva6u3",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796213904339-270c8c1b2bf8f8.jpg"
+    },
+    {
+      "show": "marketread",
+      "show_name": "The Opening Bell",
+      "kind": "episode",
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/4D2lSAc3xrkN5hU9tUHj40",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796211555690-11b2c4a329848.jpg"
+    },
+    {
+      "show": "ladaily",
+      "show_name": "The LA Daily",
+      "kind": "episode",
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/6qaeTJWSBj7PJZjqjkHFP9",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796210731642-e475f79ed8fe8.jpg"
+    },
+    {
+      "show": "globalread",
+      "show_name": "The Global Read",
+      "kind": "episode",
+      "title": "Migrant Boat Capsize Off Mauritania Kills 224 | Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/3sWeMun0FfxueBL5pVDwvV",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796210314489-dbd536ed052da.jpg"
     },
     {
       "show": "politicalread",
       "show_name": "The Political Read",
       "kind": "episode",
-      "title": "Tuesday, December 1, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/0Aa9aFiw6TewgaydVmrFrb",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796117352147-8eb5e4959430e8.jpg"
+      "title": "Wednesday, December 2, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/3SP2hJ6CZrxYnuTJQJ0on2",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796203968128-8008ac8dbf6f18.jpg"
     },
     {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
+      "show": "cfbdaily",
+      "show_name": "College Football Daily",
       "kind": "episode",
-      "title": "Monday, November 30, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/11LhTe72Br2D8fxoMsoAoZ",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796106519721-30a5d9fa2de36.jpg"
-    },
-    {
-      "show": "blitz",
-      "show_name": "The Blitz",
-      "kind": "episode",
-      "title": "Hubbard Runs for 198 and Three Scores: The Panthers Take a Three-Game Lead in the South | Monday, November 30, 2026",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/7lVLroE8CSQM4j75DCjMPG",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1796100795097-37567b6e3c45d8.jpg"
+      "title": "Alabama Falls Out, USC Is First Team Out, and Boise State Is In Without a Ranking | Tuesday, December 1, 2026",
+      "date": "2026-12-02",
+      "url": "https://open.spotify.com/episode/74hW7RZmKsYeJt9MIug1TX",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1796198926985-f43e49dbf2ce98.jpg"
     }
   ]
 }
