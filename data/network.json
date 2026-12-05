@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-04T19:17:50Z",
+  "generated_at": "2026-12-05T01:56:42Z",
   "shows": [
     {
       "key": "ccpod",
@@ -52,6 +52,22 @@
       "count": 37
     },
     {
+      "key": "columbiaread",
+      "name": "The Columbia Read",
+      "short": "The Columbia Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1793473024667-3c58a827bef36.jpg",
+      "latest": "2026-12-04",
+      "count": 13
+    },
+    {
       "key": "dominatedconvo",
       "name": "The Zeitgeist",
       "short": "The Zeitgeist",
@@ -66,6 +82,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
       "latest": "2026-12-04",
       "count": 30
+    },
+    {
+      "key": "gamecocksdaily",
+      "name": "Gamecocks Daily",
+      "short": "Gamecocks Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
+      "latest": "2026-12-04",
+      "count": 21
     },
     {
       "key": "politicalread",
@@ -244,22 +276,6 @@
       "count": 19
     },
     {
-      "key": "gamecocksdaily",
-      "name": "Gamecocks Daily",
-      "short": "Gamecocks Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-      "latest": "2026-12-04",
-      "count": 20
-    },
-    {
       "key": "coverup",
       "name": "The Cover-Up",
       "short": "The Cover-Up",
@@ -322,22 +338,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
       "latest": "2026-12-03",
       "count": 19
-    },
-    {
-      "key": "columbiaread",
-      "name": "The Columbia Read",
-      "short": "The Columbia Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1793473024667-3c58a827bef36.jpg",
-      "latest": "2026-12-02",
-      "count": 12
     },
     {
       "key": "cutandsew",
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -618,6 +618,15 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46952241/46952241-1796401311265-ccdd0921bdbed8.jpg"
     },
     {
+      "show": "columbiaread",
+      "show_name": "The Columbia Read",
+      "kind": "episode",
+      "title": "Friday, December 4, 2026",
+      "date": "2026-12-04",
+      "url": "https://open.spotify.com/episode/43Taam6CMrYPaNeSFaObFq",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796398630335-8597c89b0f6ec.jpg"
+    },
+    {
       "show": "dominatedconvo",
       "show_name": "The Zeitgeist",
       "kind": "episode",
@@ -625,6 +634,15 @@
       "date": "2026-12-04",
       "url": "https://open.spotify.com/episode/5Y9lpKJrQrBsUdLLvAWbgv",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796397466235-2adf21b7b452a8.jpg"
+    },
+    {
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
+      "kind": "episode",
+      "title": "Johnson Owns the Fourth Quarter, Beamer Signs a Top-20 Class: South Carolina Is 10-0 | Friday, December 4, 2026",
+      "date": "2026-12-04",
+      "url": "https://open.spotify.com/episode/2SkeyOnwaeo1CqhbEZxBkq",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796390999022-9cfee0c39a3af8.jpg"
     },
     {
       "show": "politicalread",
@@ -688,24 +706,6 @@
       "date": "2026-12-04",
       "url": "https://open.spotify.com/episode/0SLlPQZkOZScAS2n2EXCXr",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796382538285-44419292e2ea2.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/3EyIAVCMMcftHKF2TyFFvq",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796382429248-4871cd40035fa8.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/1rAbWt9nNi2oPzlII82nLj",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796381341139-bd59c4ef36deb.jpg"
     }
   ]
 }
