@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-05T01:56:42Z",
+  "generated_at": "2026-12-05T19:25:38Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,118 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-11-04",
       "count": 6
+    },
+    {
+      "key": "dominatedconvo",
+      "name": "The Zeitgeist",
+      "short": "The Zeitgeist",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
+      "latest": "2026-12-05",
+      "count": 31
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-05",
+      "count": 29
+    },
+    {
+      "key": "airead",
+      "name": "The Tech Read",
+      "short": "The Tech Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
+      "latest": "2026-12-05",
+      "count": 33
+    },
+    {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
+      "latest": "2026-12-05",
+      "count": 39
+    },
+    {
+      "key": "morningread",
+      "name": "The Morning Read",
+      "short": "The Morning Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
+      "latest": "2026-12-05",
+      "count": 41
+    },
+    {
+      "key": "globalread",
+      "name": "The Global Read",
+      "short": "The Global Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
+      "latest": "2026-12-05",
+      "count": 37
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-05",
+      "count": 33
     },
     {
       "key": "followingthemoney",
@@ -68,22 +180,6 @@
       "count": 13
     },
     {
-      "key": "dominatedconvo",
-      "name": "The Zeitgeist",
-      "short": "The Zeitgeist",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-      "latest": "2026-12-04",
-      "count": 30
-    },
-    {
       "key": "gamecocksdaily",
       "name": "Gamecocks Daily",
       "short": "Gamecocks Daily",
@@ -98,38 +194,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
       "latest": "2026-12-04",
       "count": 21
-    },
-    {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-04",
-      "count": 28
-    },
-    {
-      "key": "airead",
-      "name": "The Tech Read",
-      "short": "The Tech Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-      "latest": "2026-12-04",
-      "count": 32
     },
     {
       "key": "tvinsider",
@@ -194,70 +258,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
       "latest": "2026-12-04",
       "count": 18
-    },
-    {
-      "key": "globalread",
-      "name": "The Global Read",
-      "short": "The Global Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
-      "latest": "2026-12-04",
-      "count": 36
-    },
-    {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
-      "latest": "2026-12-04",
-      "count": 38
-    },
-    {
-      "key": "morningread",
-      "name": "The Morning Read",
-      "short": "The Morning Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-      "latest": "2026-12-04",
-      "count": 40
-    },
-    {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-04",
-      "count": 32
     },
     {
       "key": "blitz",
@@ -600,6 +600,69 @@
   ],
   "latest": [
     {
+      "show": "dominatedconvo",
+      "show_name": "The Zeitgeist",
+      "kind": "episode",
+      "title": "Fortnite Ends Its Chapters Today and Drake Is Captain X | Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/5MT9V8ARhhWJC90B7ZhUfr",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796483219990-31d301c4c4a468.jpg"
+    },
+    {
+      "show": "politicalread",
+      "show_name": "The Political Read",
+      "kind": "episode",
+      "title": "Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/56e6qTHiKfLJM7ovedCszO",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796473943879-d95f2a8bd35b2.jpg"
+    },
+    {
+      "show": "airead",
+      "show_name": "The Tech Read",
+      "kind": "episode",
+      "title": "Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/3LdTWXHX5s4cPZx58eyJVl",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796472235118-2dbbc372474e5.jpg"
+    },
+    {
+      "show": "ladaily",
+      "show_name": "The LA Daily",
+      "kind": "episode",
+      "title": "Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/5kO0w9CDFBFDBqCANkAtPY",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796467771385-666fdde42a3f58.jpg"
+    },
+    {
+      "show": "morningread",
+      "show_name": "The Morning Read",
+      "kind": "episode",
+      "title": "Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/6ICRQeICsVg9ONOd3t5q4O",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796467443662-8b19aa3dea9a78.jpg"
+    },
+    {
+      "show": "globalread",
+      "show_name": "The Global Read",
+      "kind": "episode",
+      "title": "China Tunnel Fire Kills 26 in Fujian | Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/0CRba7K1b3PZ2joLXRgP6D",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796467244608-36b9040c0db368.jpg"
+    },
+    {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Wembanyama's 40 Lifts San Antonio Past Flagg's 38, and Atlanta Stuns Philadelphia | Friday, December 4, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/56owjuIrFLCyCrHeKld9BA",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796451904344-ff2978a310b02.jpg"
+    },
+    {
       "show": "followingthemoney",
       "show_name": "Following the Money",
       "kind": "episode",
@@ -632,7 +695,7 @@
       "kind": "episode",
       "title": "\"I Don't Believe a Single Word You Say\": The Senate Turns on Jensen Huang | Friday, December 4, 2026",
       "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/5Y9lpKJrQrBsUdLLvAWbgv",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/I-Dont-Believe-a-Single-Word-You-Say-The-Senate-Turns-on-Jensen-Huang--Friday--December-4--2026-e3tik6r",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796397466235-2adf21b7b452a8.jpg"
     },
     {
@@ -643,69 +706,6 @@
       "date": "2026-12-04",
       "url": "https://open.spotify.com/episode/2SkeyOnwaeo1CqhbEZxBkq",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796390999022-9cfee0c39a3af8.jpg"
-    },
-    {
-      "show": "politicalread",
-      "show_name": "The Political Read",
-      "kind": "episode",
-      "title": "Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/3HWG95QspNfqETppchjBE8",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796387616733-b93f532e21e4b8.jpg"
-    },
-    {
-      "show": "airead",
-      "show_name": "The Tech Read",
-      "kind": "episode",
-      "title": "Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/4FNQizrOKuJPvfiWx6srDW",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796386393451-a1a97203719ce8.jpg"
-    },
-    {
-      "show": "tvinsider",
-      "show_name": "Primetime TV",
-      "kind": "episode",
-      "title": "Netflix Renews The Body for Season 2 in Three Weeks as CBS Locks In Its Fall Hits | Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/0Fi3s38Ri1VsF2BATQtLQa",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105371/47105371-1796386326290-dec5ad4ca6414.jpg"
-    },
-    {
-      "show": "hollywoodinsider",
-      "show_name": "The Business of Hollywood",
-      "kind": "episode",
-      "title": "Avengers: Doomsday Is Now Expected to Open North of $300 Million | Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/64dmZ8Pq6hYy03kcFywu6p",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796386012421-71ad5c56f0dc28.jpg"
-    },
-    {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
-      "kind": "episode",
-      "title": "Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/6WCBqgABpIqxSGZbAMFir6",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796384693145-826cd826d0b35.jpg"
-    },
-    {
-      "show": "nyread",
-      "show_name": "The New York Read",
-      "kind": "episode",
-      "title": "Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/2YamTf0LxvTpboddeSl1dI",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1796384449564-7ba6aef504d198.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Russia, UK and France Trade Summons Over Forged Transcript | Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/0SLlPQZkOZScAS2n2EXCXr",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796382538285-44419292e2ea2.jpg"
     }
   ]
 }
