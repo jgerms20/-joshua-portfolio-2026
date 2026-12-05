@@ -1,33 +1,8 @@
 name: Portfolio Health Check
 
+# Paused Dec 2026 at Joshua's request: it failed on every run (Playwright cannot
+# install Chromium on the ubuntu-latest image). Manual runs only until it is fixed.
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "**.html"
-      - "data/**"
-      - "portfolio_quality/**"
-      - "scripts/**"
-      - "tests/**"
-      - "requirements.txt"
-      - "assets/**"
-      - "photos/**"
-      - ".github/workflows/weekly-update.yml"
-  pull_request:
-    paths:
-      - "**.html"
-      - "data/**"
-      - "portfolio_quality/**"
-      - "scripts/**"
-      - "tests/**"
-      - "requirements.txt"
-      - "assets/**"
-      - "photos/**"
-      - ".github/workflows/weekly-update.yml"
-  schedule:
-    # Every day at 9:13am Pacific (16:13 UTC)
-    - cron: "13 16 * * *"
   workflow_dispatch:
 
 permissions:

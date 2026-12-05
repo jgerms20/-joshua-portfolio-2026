@@ -15,10 +15,8 @@ class WorkflowContractTests(unittest.TestCase):
         jobs = workflow["jobs"]
 
         self.assertEqual(workflow.get("permissions"), {"contents": "read"})
-        self.assertEqual(
-            [item["cron"] for item in triggers["schedule"]],
-            ["13 16 * * *"],
-        )
+        # Paused at Joshua's request (Dec 2026): manual runs only, nothing automatic
+        self.assertEqual(set(triggers), {"workflow_dispatch"})
         self.assertEqual(set(jobs), {"health"})
 
         steps = jobs["health"]["steps"]
