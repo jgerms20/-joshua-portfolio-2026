@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-05T19:25:38Z",
+  "generated_at": "2026-12-06T01:48:25Z",
   "shows": [
     {
       "key": "ccpod",
@@ -66,6 +66,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
       "latest": "2026-12-05",
       "count": 33
+    },
+    {
+      "key": "marketread",
+      "name": "The Opening Bell",
+      "short": "The Opening Bell",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
+      "latest": "2026-12-05",
+      "count": 34
     },
     {
       "key": "ladaily",
@@ -207,7 +223,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/5jXIg7zndmpXNrGRF3s68O",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1793297259684-7aa906673a389.jpg",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1796513531960-b25edb12975e6.jpg",
       "latest": "2026-12-04",
       "count": 11
     },
@@ -226,22 +242,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
       "latest": "2026-12-04",
       "count": 13
-    },
-    {
-      "key": "marketread",
-      "name": "The Opening Bell",
-      "short": "The Opening Bell",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1793296461432-37636e92ac11e.jpg",
-      "latest": "2026-12-04",
-      "count": 33
     },
     {
       "key": "nyread",
@@ -627,6 +627,15 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796472235118-2dbbc372474e5.jpg"
     },
     {
+      "show": "marketread",
+      "show_name": "The Opening Bell",
+      "kind": "episode",
+      "title": "Saturday, December 5, 2026",
+      "date": "2026-12-05",
+      "url": "https://open.spotify.com/episode/1mtbkNdAdlnD1UJ5kRnjZo",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796470640836-3c064967c7b668.jpg"
+    },
+    {
       "show": "ladaily",
       "show_name": "The LA Daily",
       "kind": "episode",
@@ -697,15 +706,6 @@
       "date": "2026-12-04",
       "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/I-Dont-Believe-a-Single-Word-You-Say-The-Senate-Turns-on-Jensen-Huang--Friday--December-4--2026-e3tik6r",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796397466235-2adf21b7b452a8.jpg"
-    },
-    {
-      "show": "gamecocksdaily",
-      "show_name": "Gamecocks Daily",
-      "kind": "episode",
-      "title": "Johnson Owns the Fourth Quarter, Beamer Signs a Top-20 Class: South Carolina Is 10-0 | Friday, December 4, 2026",
-      "date": "2026-12-04",
-      "url": "https://open.spotify.com/episode/2SkeyOnwaeo1CqhbEZxBkq",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796390999022-9cfee0c39a3af8.jpg"
     }
   ]
 }
