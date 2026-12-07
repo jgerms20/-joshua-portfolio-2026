@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-06T19:24:47Z",
+  "generated_at": "2026-12-07T01:57:16Z",
   "shows": [
     {
       "key": "ccpod",
@@ -34,6 +34,38 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
       "latest": "2026-12-06",
       "count": 32
+    },
+    {
+      "key": "waiverwire",
+      "name": "The Waiver Wire",
+      "short": "The Waiver Wire",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
+      "latest": "2026-12-06",
+      "count": 18
+    },
+    {
+      "key": "gamecocksdaily",
+      "name": "Gamecocks Daily",
+      "short": "Gamecocks Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
+      "latest": "2026-12-06",
+      "count": 22
     },
     {
       "key": "politicalread",
@@ -164,6 +196,22 @@
       "count": 34
     },
     {
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-06",
+      "count": 20
+    },
+    {
       "key": "polymath",
       "name": "The Eclectic Polymath Podcast",
       "short": "Eclectic Polymath",
@@ -226,22 +274,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
       "latest": "2026-12-04",
       "count": 13
-    },
-    {
-      "key": "gamecocksdaily",
-      "name": "Gamecocks Daily",
-      "short": "Gamecocks Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-      "latest": "2026-12-04",
-      "count": 21
     },
     {
       "key": "tvinsider",
@@ -324,22 +356,6 @@
       "count": 3
     },
     {
-      "key": "waiverwire",
-      "name": "The Waiver Wire",
-      "short": "The Waiver Wire",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-03",
-      "count": 17
-    },
-    {
       "key": "coltsdaily",
       "name": "Colts Daily",
       "short": "Colts Daily",
@@ -354,22 +370,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
       "latest": "2026-12-03",
       "count": 17
-    },
-    {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-      "latest": "2026-12-03",
-      "count": 19
     },
     {
       "key": "cutandsew",
@@ -431,7 +431,7 @@
       "tagline": "Brazil's cities, culture, and history.",
       "about": "",
       "url": "https://open.spotify.com/show/4tAY78JV37aIgmJ2d1iF3w",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1789009717963-59de87d6384f7.jpg",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
       "latest": "2026-11-15",
       "count": 48
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -607,6 +607,24 @@
       "date": "2026-12-06",
       "url": "https://open.spotify.com/episode/4As55v0UhWoN9d4MCBFXrH",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796570001853-f23454eec81ca.jpg"
+    },
+    {
+      "show": "waiverwire",
+      "show_name": "The Waiver Wire",
+      "kind": "episode",
+      "title": "Purdy Is the Game-Time Call, Herbert Is Cleared, and Ferguson Is Monday's Trap: Week 13 In or Out | Sunday, December 6, 2026",
+      "date": "2026-12-06",
+      "url": "https://open.spotify.com/episode/6fTIJbNScU5wkrEFDi7YgZ",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796565055594-85cb5ccb9e41d.jpg"
+    },
+    {
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
+      "kind": "episode",
+      "title": "No. 1 Hosts Crooks, Bowl Day Arrives: South Carolina Is 10-0 | Sunday, December 6, 2026",
+      "date": "2026-12-06",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/No--1-Hosts-Crooks--Bowl-Day-Arrives-South-Carolina-Is-10-0--Sunday--December-6--2026-e3tlr0g",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796564840361-9bfa4b450f4638.jpg"
     },
     {
       "show": "politicalread",
@@ -681,31 +699,13 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796536620020-418353b3c021c.jpg"
     },
     {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
+      "show": "celticsdaily",
+      "show_name": "Celtics Daily",
       "kind": "episode",
-      "title": "#302 BEAMS and FARM Rio: The Stores That Packaged Home Culture and Sold It Abroad",
+      "title": "Celtics Rally Past the Pistons 117-103: Tatum Drops 27, Boston Is 15-8 and Atlanta Awaits in the Cup Semis | Saturday, December 5, 2026",
       "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/2tVCtCpcAHwdGZJyzkSBDr",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796527593428-8892b8513f44f8.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#301 Selena Quintanilla-Pérez: How a 1997 Movie Rewrote How America Remembers Her",
-      "date": "2026-12-06",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/301-Selena-Quintanilla-Prez-How-a-1997-Movie-Rewrote-How-America-Remembers-Her-e3tl6uv",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796526878169-9ad4f7f57406f.jpg"
-    },
-    {
-      "show": "dominatedconvo",
-      "show_name": "The Zeitgeist",
-      "kind": "episode",
-      "title": "Fortnite Ends Its Chapters Today and Drake Is Captain X | Saturday, December 5, 2026",
-      "date": "2026-12-05",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Fortnite-Ends-Its-Chapters-Today-and-Drake-Is-Captain-X--Saturday--December-5--2026-e3tkbbp",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796483219990-31d301c4c4a468.jpg"
+      "url": "https://open.spotify.com/episode/1uoX6hx4GRA3HF5Oc88JSv",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1796529955255-3b32291ea5c17.jpg"
     }
   ]
 }
