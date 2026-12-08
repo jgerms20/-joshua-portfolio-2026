@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-07T01:57:16Z",
+  "generated_at": "2026-12-08T02:21:46Z",
   "shows": [
     {
       "key": "ccpod",
@@ -32,8 +32,24 @@
       "about": "",
       "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-      "latest": "2026-12-06",
-      "count": 32
+      "latest": "2026-12-07",
+      "count": 33
+    },
+    {
+      "key": "cbbdaily",
+      "name": "Bracketology",
+      "short": "Bracketology",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/70qRlnh5hY1WHBSMNvnPQE",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
+      "latest": "2026-12-07",
+      "count": 4
     },
     {
       "key": "waiverwire",
@@ -48,8 +64,120 @@
       "about": "",
       "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-06",
-      "count": 18
+      "latest": "2026-12-07",
+      "count": 19
+    },
+    {
+      "key": "columbiaread",
+      "name": "The Columbia Read",
+      "short": "The Columbia Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
+      "latest": "2026-12-07",
+      "count": 14
+    },
+    {
+      "key": "airead",
+      "name": "The Tech Read",
+      "short": "The Tech Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
+      "latest": "2026-12-07",
+      "count": 35
+    },
+    {
+      "key": "hollywoodinsider",
+      "name": "The Business of Hollywood",
+      "short": "The Business of Hollywood",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
+      "latest": "2026-12-07",
+      "count": 14
+    },
+    {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
+      "latest": "2026-12-07",
+      "count": 41
+    },
+    {
+      "key": "morningread",
+      "name": "The Morning Read",
+      "short": "The Morning Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
+      "latest": "2026-12-07",
+      "count": 43
+    },
+    {
+      "key": "blitz",
+      "name": "The Blitz",
+      "short": "The Blitz",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
+      "latest": "2026-12-07",
+      "count": 20
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-07",
+      "count": 35
     },
     {
       "key": "gamecocksdaily",
@@ -65,7 +193,7 @@
       "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
       "latest": "2026-12-06",
-      "count": 22
+      "count": 23
     },
     {
       "key": "politicalread",
@@ -84,22 +212,6 @@
       "count": 30
     },
     {
-      "key": "airead",
-      "name": "The Tech Read",
-      "short": "The Tech Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-      "latest": "2026-12-06",
-      "count": 34
-    },
-    {
       "key": "marketread",
       "name": "The Opening Bell",
       "short": "The Opening Bell",
@@ -114,22 +226,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
       "latest": "2026-12-06",
       "count": 35
-    },
-    {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-      "latest": "2026-12-06",
-      "count": 40
     },
     {
       "key": "globalread",
@@ -148,22 +244,6 @@
       "count": 38
     },
     {
-      "key": "morningread",
-      "name": "The Morning Read",
-      "short": "The Morning Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-      "latest": "2026-12-06",
-      "count": 42
-    },
-    {
       "key": "cfbdaily",
       "name": "College Football Daily",
       "short": "College Football Daily",
@@ -178,22 +258,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
       "latest": "2026-12-06",
       "count": 22
-    },
-    {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-06",
-      "count": 34
     },
     {
       "key": "celticsdaily",
@@ -260,22 +324,6 @@
       "count": 37
     },
     {
-      "key": "columbiaread",
-      "name": "The Columbia Read",
-      "short": "The Columbia Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-      "latest": "2026-12-04",
-      "count": 13
-    },
-    {
       "key": "tvinsider",
       "name": "Primetime TV",
       "short": "Primetime TV",
@@ -292,22 +340,6 @@
       "count": 11
     },
     {
-      "key": "hollywoodinsider",
-      "name": "The Business of Hollywood",
-      "short": "The Business of Hollywood",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
-      "latest": "2026-12-04",
-      "count": 13
-    },
-    {
       "key": "nyread",
       "name": "The New York Read",
       "short": "The New York Read",
@@ -322,22 +354,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
       "latest": "2026-12-04",
       "count": 18
-    },
-    {
-      "key": "blitz",
-      "name": "The Blitz",
-      "short": "The Blitz",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
-      "latest": "2026-12-04",
-      "count": 19
     },
     {
       "key": "coverup",
@@ -433,7 +449,7 @@
       "url": "https://open.spotify.com/show/4tAY78JV37aIgmJ2d1iF3w",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
       "latest": "2026-11-15",
-      "count": 48
+      "count": 50
     },
     {
       "key": "gamecockshoops",
@@ -447,7 +463,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/2sP82t7Zd091zEe80Dk8Qi",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123686/47123686-1793486169544-fe6b5b99555b2.jpg",
+      "art": "https://jgerms20.github.io/curious-and-creative/assets/art/gamecockshoops.jpg",
       "latest": "2026-11-06",
       "count": 3
     },
@@ -463,7 +479,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/1I3nVM9LPlxYQzy8VPtGTD",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47121005/47121005-1793474585141-d0c69f0aa4036.jpg",
+      "art": "https://jgerms20.github.io/curious-and-creative/assets/art/designdigest.jpg",
       "latest": "2026-11-06",
       "count": 3
     },
@@ -479,7 +495,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/5EvGemFi7cyaWysrrYXpIp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107161/47107161-1793316392630-4f694b23fc264.jpg",
+      "art": "https://jgerms20.github.io/curious-and-creative/assets/art/optionsdesk.jpg",
       "latest": "2026-11-04",
       "count": 7
     },
@@ -495,7 +511,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/1OhlHYPg6qvrXoGKhc2WvQ",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107171/47107171-1793316528128-bfd222f5e9759.jpg",
+      "art": "https://jgerms20.github.io/curious-and-creative/assets/art/cryptoread.jpg",
       "latest": "2026-11-04",
       "count": 7
     },
@@ -530,22 +546,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/6760199/6760199-1737450635481-ed92e7f5a89ad.jpg",
       "latest": "2026-11-03",
       "count": 14
-    },
-    {
-      "key": "cbbdaily",
-      "name": "Bracketology",
-      "short": "Bracketology",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/70qRlnh5hY1WHBSMNvnPQE",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
-      "latest": "2026-11-02",
-      "count": 2
     },
     {
       "key": "approachable",
@@ -603,109 +603,109 @@
       "show": "dominatedconvo",
       "show_name": "The Zeitgeist",
       "kind": "episode",
-      "title": "Drake Played to 19 Million People Inside Fortnite and Captain X Was Him All Along | Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/4As55v0UhWoN9d4MCBFXrH",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796570001853-f23454eec81ca.jpg"
+      "title": "Curt Cignetti Called the Playoff Corrupted and Rigged in Five Words | Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/6GXoQgLoVPoWlwpc8oKO7m",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796656507903-b969a62b32a8e8.jpg"
+    },
+    {
+      "show": "cbbdaily",
+      "show_name": "Bracketology",
+      "kind": "episode",
+      "title": "Kentucky Stuns Virginia at the Wire: Duke Takes Florida in Gainesville | Week of November 30, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/1ousemj6dLgnV00wohiWJO",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123691/47123691-1796652089634-47b56aeb5a96b8.jpg"
     },
     {
       "show": "waiverwire",
       "show_name": "The Waiver Wire",
       "kind": "episode",
-      "title": "Purdy Is the Game-Time Call, Herbert Is Cleared, and Ferguson Is Monday's Trap: Week 13 In or Out | Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/6fTIJbNScU5wkrEFDi7YgZ",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796565055594-85cb5ccb9e41d.jpg"
+      "title": "Jefferson's 219, Purdy's Four Touchdowns, and Daniels's Ankle: Week 13 Studs, Duds & News | Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/7yCWVJ1Uif0AbtKxbmYcTW",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796651337544-cf7d8912f5dbf8.jpg"
     },
     {
-      "show": "gamecocksdaily",
-      "show_name": "Gamecocks Daily",
+      "show": "columbiaread",
+      "show_name": "The Columbia Read",
       "kind": "episode",
-      "title": "No. 1 Hosts Crooks, Bowl Day Arrives: South Carolina Is 10-0 | Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/No--1-Hosts-Crooks--Bowl-Day-Arrives-South-Carolina-Is-10-0--Sunday--December-6--2026-e3tlr0g",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796564840361-9bfa4b450f4638.jpg"
-    },
-    {
-      "show": "politicalread",
-      "show_name": "The Political Read",
-      "kind": "episode",
-      "title": "Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/7E5n81EbUXPNM0uWwMV0Gl",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796561219158-26f91ed0cf0938.jpg"
+      "title": "Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/5aK9QCqXw0jx27bU7hJkL4",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796646567673-6ca6b47ba949d8.jpg"
     },
     {
       "show": "airead",
       "show_name": "The Tech Read",
       "kind": "episode",
-      "title": "Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/21AbwX85sM1tQ2n0W1XbBo",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796559267600-3b48a89867e0e8.jpg"
+      "title": "Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/5drtSnZNE6hOPdxp0PD6cR",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796646479427-00224a961f6c9.jpg"
     },
     {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
+      "show": "hollywoodinsider",
+      "show_name": "The Business of Hollywood",
       "kind": "episode",
-      "title": "Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/1SIDvdLfznlqBR4Oh26so1",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796558040616-c400a1b710383.jpg"
+      "title": "The Odyssey Breaks the Critics Choice Record With 19 Nominations | Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/4cnjIbKM7a3ib6oEF9sBMC",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796645294372-34ff7b2b7cfda.jpg"
     },
     {
       "show": "ladaily",
       "show_name": "The LA Daily",
       "kind": "episode",
-      "title": "Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/2MPr52Jv6S3gIpCbfSLBva",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796554741120-88b300529fad6.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Eisenkot's Deadline to End the Netanyahu Era | Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/4IGGnaBVE6Iodhr8NUlrux",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796554240235-626c12fb5e273.jpg"
+      "title": "Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/2HSzYLt37mu0cnfzaJYWw8",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796640074337-56ac21f4446bb8.jpg"
     },
     {
       "show": "morningread",
       "show_name": "The Morning Read",
       "kind": "episode",
-      "title": "Sunday, December 6, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/5mQ3d2fdySkSh3lZbeo4Hh",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796553576830-e7409c36b91188.jpg"
+      "title": "Monday, December 7, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/3shSrt48fcCeWem9lQ6paB",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796639911354-5c92b8e8c7034.jpg"
     },
     {
-      "show": "cfbdaily",
-      "show_name": "College Football Daily",
+      "show": "blitz",
+      "show_name": "The Blitz",
       "kind": "episode",
-      "title": "Wake Forest Shocks Miami, Georgia Three-Peats, and the Playoff Field Is Set | Saturday, December 5, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/6lFNLoCPudF7g72xOJXwNw",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1796540569048-bbca22b937c178.jpg"
+      "title": "Patriots Stun the Bills at the Goal Line: New England Sweeps Buffalo | Sunday, December 6, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/1wb17KxPstl2mQb1pxBPbD",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1796620251857-d281dd24c3318.jpg"
     },
     {
       "show": "fastbreak",
       "show_name": "The Fast Break",
       "kind": "episode",
-      "title": "Tatum Leads Boston Past Detroit, and Memphis Shuts Down Portland | Saturday, December 5, 2026",
-      "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/5PjcAEkQaGb3VtKYywH3bL",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796536620020-418353b3c021c.jpg"
+      "title": "Wagner's 37 Leads Orlando in Cleveland, and Davis's 37 Stuns the Knicks | Sunday, December 6, 2026",
+      "date": "2026-12-07",
+      "url": "https://open.spotify.com/episode/2VahLIi5bzP8QsACyfsaw6",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796619645593-1ff5f423153748.jpg"
     },
     {
-      "show": "celticsdaily",
-      "show_name": "Celtics Daily",
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
       "kind": "episode",
-      "title": "Celtics Rally Past the Pistons 117-103: Tatum Drops 27, Boston Is 15-8 and Atlanta Awaits in the Cup Semis | Saturday, December 5, 2026",
+      "title": "Makeer and Edwards Drop 19 Each, Bowl Is Birmingham: South Carolina Is 11-0 | Sunday, December 6, 2026",
       "date": "2026-12-06",
-      "url": "https://open.spotify.com/episode/1uoX6hx4GRA3HF5Oc88JSv",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1796529955255-3b32291ea5c17.jpg"
+      "url": "https://open.spotify.com/episode/1Kzypod7lyAgiT3Eg0N3pL",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796599404170-cb9ae4d86e5908.jpg"
+    },
+    {
+      "show": "dominatedconvo",
+      "show_name": "The Zeitgeist",
+      "kind": "episode",
+      "title": "Drake Played to 19 Million People Inside Fortnite and Captain X Was Him All Along | Sunday, December 6, 2026",
+      "date": "2026-12-06",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Drake-Played-to-19-Million-People-Inside-Fortnite-and-Captain-X-Was-Him-All-Along--Sunday--December-6--2026-e3tluoe",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796570001853-f23454eec81ca.jpg"
     }
   ]
 }
