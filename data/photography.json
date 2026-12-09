@@ -17,7 +17,7 @@
         "credits": [
           "Joshua shot stills and video on a two-camera setup."
         ],
-        "stills": []
+        "stills": ["koat-cast", "koat-denim-pair", "koat-high-kick", "lace-green-backdrop", "koat-turquoise-gloves", "koat-dreadlock-profile", "puffer-amber", "koat-ribbed-tee"]
       }
     ]
   },
@@ -91,6 +91,12 @@
     {"id":"railway-dusk","src":"photos/portraits/railway-dusk.jpg","alt":"A man in a beanie and gray hoodie stands on railway tracks beneath an overpass at dusk.","chapter":"people","published":true,"sequence":16,"layout":"wide"},
     {"id":"tunnel-shades","src":"photos/fashion/tunnel-shades.jpg","alt":"A woman in tinted sunglasses and a croc-embossed jacket leans against a graffiti tunnel wall.","chapter":"people","published":true,"sequence":4,"layout":"wide","project":"Portraits"},
     {"id":"lace-green-backdrop","src":"photos/fashion/lace-green-backdrop.jpg","alt":"Fashion frame of a lace top, ruffled black skirt and cream leg warmers against a green backdrop.","chapter":"people","published":true,"sequence":1,"layout":"hero"},
-    {"id":"puffer-amber","src":"photos/fashion/puffer-amber.jpg","alt":"A man in an oversized black puffer stands in amber light beside a window.","chapter":"people","published":true,"sequence":11,"layout":"pair-left"}
+    {"id":"puffer-amber","src":"photos/fashion/puffer-amber.jpg","alt":"A man in an oversized black puffer stands in amber light beside a window.","chapter":"people","published":true,"sequence":11,"layout":"pair-left"},
+    {"id":"koat-cast","src":"photos/events/koat-cast.jpg","alt":"The KOAT SS27 cast gathers in front of a teal backdrop, standing and crouched in the collection's layered looks.","chapter":"gatherings","published":true,"sequence":null,"layout":"archive"},
+    {"id":"koat-denim-pair","src":"photos/events/koat-denim-pair.jpg","alt":"Two models in KOAT SS27 looks, an oversized white shirt with turquoise gloves and a sleeveless denim set, against a teal backdrop.","chapter":"people","published":true,"sequence":null,"layout":"archive"},
+    {"id":"koat-ribbed-tee","src":"photos/events/koat-ribbed-tee.jpg","alt":"A model smiles backstage in a ribbed white crop top that reads \"Chatgpt is my therapist\".","chapter":"people","published":true,"sequence":null,"layout":"archive"},
+    {"id":"koat-high-kick","src":"photos/events/koat-high-kick.jpg","alt":"A model kicks one leg high in a white shirt and ruffled green skirt against a green backdrop.","chapter":"people","published":true,"sequence":null,"layout":"archive"},
+    {"id":"koat-turquoise-gloves","src":"photos/events/koat-turquoise-gloves.jpg","alt":"A model covers his face with fingerless turquoise leather gloves.","chapter":"people","published":true,"sequence":null,"layout":"archive"},
+    {"id":"koat-dreadlock-profile","src":"photos/events/koat-dreadlock-profile.jpg","alt":"A model in a deconstructed gray knit and rust trousers bows his head in profile against a green backdrop.","chapter":"people","published":true,"sequence":null,"layout":"archive"}
   ]
 }
