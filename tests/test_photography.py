@@ -49,7 +49,9 @@ KOAT = {
     ),
 }
 EXTERNAL = 'target="_blank" rel="noopener"'
-RIO_IDS = {"rio-brahma-corner", "rio-fog-islands-moon", "rio-two-brothers", "rio-santa-teresa-trams"}
+RIO_IDS = {"rio-brahma-corner", "rio-fog-islands-moon", "rio-two-brothers", "rio-santa-teresa-trams",
+           "rio-bar-mirrors", "rio-christ-terrace", "rio-beach-crowd", "rio-sugarloaf-smoke", "rio-keys-on-the-sand",
+           "rio-hillside-cloud", "rio-lounge-mono", "rio-bay-overlook"}
 
 
 class PhotographyManifestTests(unittest.TestCase):
@@ -101,7 +103,7 @@ class PhotographyManifestTests(unittest.TestCase):
         self.assertIn(f'style="white-space:normal" href="{STUDIO_PHOTO_URL}" {EXTERNAL}>Book through Curious &amp; Creative Productions&nbsp;&#8599;</a>', markup)
         self.assertIn(f'style="white-space:normal" href="{STUDIO_EVENTS_URL}" {EXTERNAL}>Book event coverage through Productions&nbsp;&#8599;</a>', markup)
         self.assertIn("The Curious &amp; Creative Company", markup)
-        self.assertIn(f'href="{INSTAGRAM_URL}" {EXTERNAL}>Instagram @viewsbygerm', markup)
+        self.assertIn(f'href="{INSTAGRAM_URL}" {EXTERNAL}>Instagram @joshuagermanphoto', markup)
         self.assertNotIn("jgerms20", markup.replace("jgerms20.github.io", ""))
 
     def test_homepage_names_event_coverage_and_the_koat_entry(self):
@@ -233,9 +235,9 @@ class PhotoSetTests(unittest.TestCase):
         built = build_photo_sets(photos, sets)
         self.assertEqual(len(built), 1)
         self.assertEqual({frame["id"] for frame in built[0]["frames"]}, RIO_IDS)
-        self.assertTrue(all(frame["src"].startswith("photos/shop/rio-") for frame in built[0]["frames"]))
+        self.assertTrue(all(frame["src"].startswith(("photos/shop/rio-", "photos/riodejaneiro/")) for frame in built[0]["frames"]))
         self.assertEqual(built[0]["frames"][0]["id"], sets[0]["cover"])
-        # nothing outside photos/shop/rio-* claims a set yet
+        # nothing outside the Rio frames claims a set yet
         self.assertEqual({photo["id"] for photo in photos if photo.get("set")}, RIO_IDS)
 
     def test_sets_without_published_photos_do_not_render(self):
@@ -256,7 +258,7 @@ class PhotoSetTests(unittest.TestCase):
         self.assertRegex(page, r'<article class="set-card[^"]*" id="series-set-oregon" data-set="set-oregon">')
         self.assertIn('href="#set-oregon" data-open="set-oregon" data-index="0"', page)
         self.assertIn('<section class="gallery" id="set-oregon"', page)
-        self.assertIn("2024 &middot; 09 frames", page)
+        self.assertIn("2024 &middot; 13 frames", page)
         self.assertIn("Fog and pines.", page)
         # set order follows the file: Rio first, and both sit after Places
         self.assertLess(page.index('data-set="set-rio-de-janeiro"'), page.index('data-set="set-oregon"'))
@@ -448,7 +450,7 @@ class PhotoSiteTests(unittest.TestCase):
         self.assertNotIn("05 series", work)
         card = work[work.index('data-set="set-rio-de-janeiro"'):]
         card = card[: card.index("</article>")]
-        self.assertIn("Brazil &middot; 04 frames", card)
+        self.assertIn("Brazil &middot; %02d frames" % len(RIO_IDS), card)
         self.assertIn("Dois Irmãos at dusk", card)
         self.assertIn('href="#set-rio-de-janeiro" data-open="set-rio-de-janeiro"', card)
         self.assertIn('href="../shop.html#photosets"', card)
@@ -459,7 +461,7 @@ class PhotoSiteTests(unittest.TestCase):
         for gone in ('id="travel"', 'id="landscapes"', 'id="more"', "More <em>work</em>", "Events &amp; Live",
                      ">Event coverage<a", "Fashion &amp; editorial"):
             self.assertNotIn(gone, work)
-        self.assertIn("Landscapes &amp; travel &middot; 12 frames", work)
+        self.assertIn("Landscapes &amp; travel &middot; 19 frames", work)
         # Rio frames live in the set, not in a leftover group
         self.assertNotIn('id="archive"', work)
         # old group links still open the merged series
@@ -597,7 +599,7 @@ class PhotoSiteTests(unittest.TestCase):
         contact = about[about.index('class="direct about-contact"'):]
         self.assertIn(f'class="btn btn-safelight" href="{STUDIO_PHOTO_URL}" {EXTERNAL}>Book a shoot', contact)
         self.assertIn(f'href="mailto:{INQUIRY_EMAIL}"', contact)
-        self.assertIn(f'href="{INSTAGRAM_URL}" {EXTERNAL}>Instagram @viewsbygerm</a>', contact)
+        self.assertIn(f'href="{INSTAGRAM_URL}" {EXTERNAL}>Instagram @joshuagermanphoto</a>', contact)
         # directly after the bio, before the link to the main site
         self.assertLess(about.index("what makes people tick"), about.index("about-contact"))
         self.assertLess(about.index("about-contact"), about.index('class="about-more"'))
@@ -614,7 +616,7 @@ class PhotoSiteTests(unittest.TestCase):
         # direct email under the form
         self.assertIn("Or email me directly", book)
         self.assertIn(f'href="mailto:{INQUIRY_EMAIL}"', book)
-        self.assertIn(f'href="{INSTAGRAM_URL}" {EXTERNAL}>Instagram @viewsbygerm</a>', book)
+        self.assertIn(f'href="{INSTAGRAM_URL}" {EXTERNAL}>Instagram @joshuagermanphoto</a>', book)
 
     def test_every_booking_cta_goes_to_the_studio(self):
         """Hero, mobile book bar, About and Book buttons go to the Studio form.
@@ -653,11 +655,11 @@ class PhotoSiteTests(unittest.TestCase):
         self.assertNotIn("\u2014", text)
         self.assertNotIn("&mdash;", text)
 
-    def test_instagram_is_viewsbygerm(self):
-        self.assertEqual(INSTAGRAM_URL, "https://www.instagram.com/viewsbygerm/")
+    def test_instagram_is_joshuagermanphoto(self):
+        self.assertEqual(INSTAGRAM_URL, "https://www.instagram.com/joshuagermanphoto/")
         foot = self.page[self.page.index('<footer'):]
         self.assertIn(f'href="{INSTAGRAM_URL}"', foot)
-        # visible links use @viewsbygerm (the JSON-LD Person keeps Joshua's own profile)
+        # visible links use @joshuagermanphoto (the JSON-LD Person keeps Joshua's own profile)
         self.assertNotIn("instagram.com/jgerms20", re.sub(r"<script.*?</script>", "", self.page, flags=re.S))
         data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', self.page, re.S).group(1))
         studio = next(node for node in data["@graph"] if node["@type"] == "ProfessionalService")
