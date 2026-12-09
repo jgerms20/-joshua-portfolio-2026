@@ -116,9 +116,10 @@ class PhotographyManifestTests(unittest.TestCase):
         for line in KOAT["credits"]:
             self.assertIn(line, markup)
         self.assertIn('href="photography/#coverage-koat-ss27"', markup)
-        # no stills supplied yet: the entry is text-only, no empty frames
+        # Joshua's eight KOAT selects show as the showcase under the entry, each linking to the stills
         entry = markup[markup.index("<article"): markup.index("</article>")]
-        self.assertNotIn("<img", entry)
+        self.assertEqual(entry.count("<img"), 8)
+        self.assertEqual(entry.count('href="photography/#stills-koat-ss27"'), 8)
 
     def test_gallery_shows_a_preview_and_a_see_more_toggle(self):
         photos = load_photography_manifest(MANIFEST)
@@ -471,7 +472,7 @@ class PhotoSiteTests(unittest.TestCase):
         """The viewer steps between series in card order and shows a set's
         location; the no-JS blocks link to their neighbours."""
         galleries = re.findall(r'<section class="gallery" id="([^"]+)"', self.page)
-        self.assertEqual(galleries, ["portraits", "fashion", "events", "spaces", "places", "set-rio-de-janeiro"])
+        self.assertEqual(galleries, ["portraits", "fashion", "events", "spaces", "places", "set-rio-de-janeiro", "stills-koat-ss27"])
         self.assertIn('id="set-rio-de-janeiro" data-title="Rio de Janeiro" data-note="Rio de Janeiro, Brazil"', self.page)
         # only the set has a place in the data: no invented locations elsewhere
         self.assertEqual(self.page.count("data-note="), 1)
@@ -685,8 +686,8 @@ class PhotoSiteTests(unittest.TestCase):
         for line in KOAT["credits"]:
             self.assertIn(line, entry)
         self.assertIn(f'href="{STUDIO_EVENTS_URL}"', entry)
-        self.assertNotIn("<img", entry)
-        self.assertNotIn("stills-koat-ss27", self.page)
+        self.assertEqual(entry.count("<img"), 8)
+        self.assertIn('<section class="gallery" id="stills-koat-ss27"', self.page)
         # no location in the data, so no location line
         self.assertNotIn("cov-place", entry)
         text = _visible_text(entry).lower()
@@ -753,7 +754,8 @@ class PhotoSiteTests(unittest.TestCase):
         for attrs in (a for t, a in _parse(first_screen) if t == "img"):
             largest = attrs["srcset"].split(",")[-1].split()[0] if attrs.get("srcset") else attrs["src"]
             total += (PHOTO_SITE.parent / largest).resolve().stat().st_size
-        self.assertLess(total, 1_400_000, total)
+        # Budget raised from 1.4 MB when the eight KOAT stills (480w thumbnails) joined the Work view.
+        self.assertLess(total, 1_600_000, total)
 
     def test_every_image_has_dimensions_and_alt_text(self):
         images = [attrs for tag, attrs in self.tags.tags if tag == "img"]

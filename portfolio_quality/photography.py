@@ -379,17 +379,18 @@ def _darkroom_offer(photos: list[dict[str, object]], coverage: list[dict[str, ob
 
 def _darkroom_coverage(item: dict[str, object], by_id: dict[str, dict[str, object]]) -> str:
     """The latest event coverage entry: type-led, with stills when the data has them."""
-    stills = _coverage_stills(item, by_id)[:3]
+    stills = _coverage_stills(item, by_id)[:8]
     stills_markup = ""
     if stills:
         frames = "".join(
-            f'<a href="photography/#{_attr(_stills_id(item))}" style="display:block;flex:1;min-width:0">'
+            f'<a href="photography/#{_attr(_stills_id(item))}" style="display:block;min-width:0'
+            f'{";grid-column:span 2" if index == 0 and len(stills) > 3 else ""}">'
             f'<img loading="lazy" decoding="async" src="{_attr(still["src"])}" alt="{_attr(still["alt"])}" '
             f'width="{_image_size(str(REPO_ROOT), str(still["src"]))[0]}" height="{_image_size(str(REPO_ROOT), str(still["src"]))[1]}" '
-            f'style="width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--dark-raised)"></a>'
-            for still in stills
+            f'style="width:100%;height:100%;aspect-ratio:{"auto" if index == 0 and len(stills) > 3 else "4/5"};object-fit:cover;display:block;background:var(--dark-raised)"></a>'
+            for index, still in enumerate(stills)
         )
-        stills_markup = f'<div style="display:flex;gap:8px;margin-top:20px">{frames}</div>'
+        stills_markup = f'<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px">{frames}</div>'
     credits = "".join(f'<p style="{_HP_SOFT};margin-top:8px">{escape(line)}</p>' for line in item["credits"])
     title_id = f"hp-{_coverage_id(item)}-title"
     return (
@@ -1014,7 +1015,7 @@ def _render_coverage_entries(
             thumbs = "".join(
                 f'<li><a href="#{gallery}" data-open="{gallery}" data-index="{index}">'
                 f"{_site_img(still, root=root, widths=WIDTHS_THUMB, sizes=SIZES_THUMB)}</a></li>"
-                for index, still in enumerate(stills[:6])
+                for index, still in enumerate(stills[:9])
             )
             stills_markup = f'<ul class="cov-stills" aria-label="Stills from {_attr(item["title"])}">{thumbs}</ul>'
         credits = "".join(f"<li>{escape(line)}</li>" for line in item["credits"])
