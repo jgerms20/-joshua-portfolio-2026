@@ -496,10 +496,15 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 VIEWS = ("work", "about", "book")
 BOOK_VERB = "Book a shoot"
 
-HERO_LEAD = "red-coat-studio"
+HERO_LEAD = "lace-green-backdrop"
+# The hero frame rotates through these (first one loads first). Tall frames only.
+HERO_ROTATION = (
+    "lace-green-backdrop", "studio-bts-review", "artist-jacket-wall", "black-tee-studio",
+    "white-dress-guest", "magenta-studio", "red-coat-studio",
+)
 HERO_LEAD_POSITION = "50% 18%"
 # Frames that are not a series cover or card thumbnail, one per kind of work.
-HERO_STRIP = ("tunnel-glance", "culinary-crew-bts", "rio-christ-terrace")
+HERO_STRIP = ("railway-dusk", "culinary-crew-bts", "rio-christ-terrace")
 # One line under the name: who, what, where. Facts only.
 HERO_LINE = "Los Angeles photographer: portraits, fashion and event coverage, on 35mm film and digital."
 
@@ -533,6 +538,9 @@ PHOTO_PROJECTS = (
     {"slug": "events", "title": "Events", "match": ("photos/events/",), "cover": "concert-light",
      "position": "50% 50%", "kind": "Documentary",
      "caption": "Behind the scenes on food and studio sets, a saxophonist in a spotlight, a balloon festival, club nights and commencement day."},
+    {"slug": "spaces", "title": "Spaces & Interiors", "match": ("photos/spaces/",), "cover": "restaurant-pass",
+     "position": "50% 50%", "kind": "Rooms & venues",
+     "caption": "Brass lamps over an open kitchen, a rooftop pool at sunrise, a quiet lounge in Rio, a museum gallery."},
     {"slug": "places", "title": "Places", "match": ("photos/landscape/", "photos/travel/"), "cover": "misty-valley",
      "position": "50% 50%", "kind": "Landscapes & travel",
      "caption": "Mist in the pines, rock off the coast, the CN Tower in cloud, a rooftop pool at sunrise and swimmers under a pastel sky."},
@@ -872,19 +880,33 @@ def _render_hero(
     root: Path,
     see_href: str,
 ) -> str:
-    lead = by_id.get(HERO_LEAD)
+    rotation = [identifier for identifier in HERO_ROTATION if identifier in by_id] or (
+        [HERO_LEAD] if HERO_LEAD in by_id else []
+    )
     lead_markup = ""
-    if lead:
-        slug, index = placement.get(HERO_LEAD, ("", 0))
-        image = _site_img(
-            lead, root=root, loading="eager", priority=True, position=HERO_LEAD_POSITION,
-            widths=WIDTHS_HERO, sizes=SIZES_HERO,
-        )
+    if rotation:
+        slides, captions = [], []
+        for number, identifier in enumerate(rotation):
+            photo = by_id[identifier]
+            slug, index = placement.get(identifier, ("", 0))
+            first = number == 0
+            image = _site_img(
+                photo, root=root, loading="eager" if first else "lazy", priority=first,
+                low_priority=not first, position=HERO_LEAD_POSITION, widths=WIDTHS_HERO, sizes=SIZES_HERO,
+            )
+            active = " is-active" if first else ""
+            hidden = "" if first else ' aria-hidden="true" tabindex="-1"'
+            slides.append(
+                f'<a class="hero-slide{active}" href="#{_attr(slug)}" data-open="{_attr(slug)}" data-index="{index}"{hidden} '
+                f'aria-label="Open {_attr(titles.get(slug, "photography"))} at this frame">{image}</a>'
+            )
+            captions.append(
+                f'<span class="hero-cap{active}">{escape(titles.get(slug, ""))}</span>'
+            )
         lead_markup = (
-            f'<figure class="hero-lead">'
-            f'<a class="hero-lead__link" href="#{_attr(slug)}" data-open="{_attr(slug)}" data-index="{index}" '
-            f'aria-label="Open {_attr(titles.get(slug, "photography"))} at this frame">{image}</a>'
-            f'<figcaption><span class="fig-no">Fig. 01</span><span>{escape(titles.get(slug, ""))}</span></figcaption>'
+            f'<figure class="hero-lead" data-rotator>'
+            f'<div class="hero-lead__link">{"".join(slides)}</div>'
+            f'<figcaption><span class="fig-no">Fig. 01</span><span class="hero-caps">{"".join(captions)}</span></figcaption>'
             f"</figure>"
         )
 
@@ -952,10 +974,10 @@ def _render_series_card(item: dict[str, object], number: int, root: Path, *, lea
     thumbs = "".join(
         f'<li><a href="#{gallery}" data-open="{gallery}" data-index="{index}">'
         f"{_site_img(frame, root=root, widths=WIDTHS_THUMB, sizes=SIZES_THUMB)}</a></li>"
-        for index, frame in enumerate(frames[1:4], start=1)
+        for index, frame in enumerate(frames[1:], start=1)
     )
     thumbs_markup = (
-        f'<ul class="set-card__frames" aria-label="More from {_attr(item["title"])}">{thumbs}</ul>' if thumbs else ""
+        f'<ul class="set-card__frames" aria-label="Every frame in {_attr(item["title"])}">{thumbs}</ul>' if thumbs else ""
     )
     prints = (
         f'<a class="card-aside" href="../shop.html#photosets">Prints in the shop{_tail_arrow()}</a>' if item.get("prints") else ""
@@ -971,9 +993,9 @@ def _render_series_card(item: dict[str, object], number: int, root: Path, *, lea
                         <p class="set-card__meta">{" &middot; ".join(meta)}</p>
                         <h3 class="set-card__title"><a class="card-link" href="#{gallery}" data-open="{gallery}" data-index="0">{title}<span class="visually-hidden">, {len(frames)} frames</span></a></h3>
                         {caption_markup}
-                        {thumbs_markup}
-                        <p class="set-card__foot"><span class="set-card__open" aria-hidden="true">View the series {_arrow()}</span>{prints}</p>
+                        <p class="set-card__foot"><span class="set-card__open" aria-hidden="true">Open full screen {_arrow()}</span>{prints}</p>
                     </div>
+                    {thumbs_markup}
                 </article>'''
 
 

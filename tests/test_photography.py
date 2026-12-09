@@ -434,19 +434,19 @@ class PhotoSiteTests(unittest.TestCase):
         self.assertLess(work.index('id="series"'), work.index('id="galleries"'))
         self.assertIn("Selected <em>series</em>", work)
         order = re.findall(r'<article class="set-card[^"]*" id="series-([^"]+)" data-set="\1">', work)
-        self.assertEqual(order, ["portraits", "fashion", "events", "places", "set-rio-de-janeiro"])
+        self.assertEqual(order, ["portraits", "fashion", "events", "spaces", "places", "set-rio-de-janeiro"])
         titles = re.findall(r'<h3 class="set-card__title"><a [^>]+>([^<]+)<', work)
-        self.assertEqual(titles, ["Portraits", "Fashion &amp; Editorial", "Events", "Places", "Rio de Janeiro"])
+        self.assertEqual(titles, ["Portraits", "Fashion &amp; Editorial", "Events", "Spaces &amp; Interiors", "Places", "Rio de Janeiro"])
         # one row of plain jump links: the four things a buyer hires for
         index = work[work.index('<nav class="work-index'):]
         index = index[: index.index("</nav>")]
         self.assertEqual(
             re.findall(r'<a href="#(series-[^"]+)">([^<]+)</a>', index),
             [("series-portraits", "Portraits"), ("series-fashion", "Fashion &amp; Editorial"),
-             ("series-events", "Events"), ("series-places", "Places")],
+             ("series-events", "Events"), ("series-spaces", "Spaces &amp; Interiors"), ("series-places", "Places")],
         )
         # every series has a one-line caption, and no frame/series counter in the head
-        self.assertEqual(work.count('class="set-card__blurb"'), 5)
+        self.assertEqual(work.count('class="set-card__blurb"'), 6)
         self.assertNotIn("05 series", work)
         card = work[work.index('data-set="set-rio-de-janeiro"'):]
         card = card[: card.index("</article>")]
@@ -454,14 +454,14 @@ class PhotoSiteTests(unittest.TestCase):
         self.assertIn("Dois Irmãos at dusk", card)
         self.assertIn('href="#set-rio-de-janeiro" data-open="set-rio-de-janeiro"', card)
         self.assertIn('href="../shop.html#photosets"', card)
-        for slug in ("portraits", "fashion", "events", "places"):
+        for slug in ("portraits", "fashion", "events", "spaces", "places"):
             self.assertIn(f'<section class="gallery" id="{slug}"', work)
         self.assertIn('<section class="gallery" id="set-rio-de-janeiro"', work)
         # thin groups are folded, not shown as weak sections
         for gone in ('id="travel"', 'id="landscapes"', 'id="more"', "More <em>work</em>", "Events &amp; Live",
                      ">Event coverage<a", "Fashion &amp; editorial"):
             self.assertNotIn(gone, work)
-        self.assertIn("Landscapes &amp; travel &middot; 19 frames", work)
+        self.assertIn("Landscapes &amp; travel &middot; 17 frames", work)
         # Rio frames live in the set, not in a leftover group
         self.assertNotIn('id="archive"', work)
         # old group links still open the merged series
@@ -471,7 +471,7 @@ class PhotoSiteTests(unittest.TestCase):
         """The viewer steps between series in card order and shows a set's
         location; the no-JS blocks link to their neighbours."""
         galleries = re.findall(r'<section class="gallery" id="([^"]+)"', self.page)
-        self.assertEqual(galleries, ["portraits", "fashion", "events", "places", "set-rio-de-janeiro"])
+        self.assertEqual(galleries, ["portraits", "fashion", "events", "spaces", "places", "set-rio-de-janeiro"])
         self.assertIn('id="set-rio-de-janeiro" data-title="Rio de Janeiro" data-note="Rio de Janeiro, Brazil"', self.page)
         # only the set has a place in the data: no invented locations elsewhere
         self.assertEqual(self.page.count("data-note="), 1)
@@ -739,10 +739,16 @@ class PhotoSiteTests(unittest.TestCase):
         self.assertEqual(missing_sized_images(ROOT), [])
         page_images = [attrs for attrs in images if "lb-img" not in attrs.get("class", "")]
         self.assertTrue(all("srcset" in attrs for attrs in page_images))
-        # Everything a phone can fetch in the Work view above the galleries (hero,
-        # set cards, group covers, at their largest candidate) stays well under ~2 MB.
+        # What a phone fetches in the Work view above the galleries (first hero
+        # frame, set cards, group covers and the first frames of each filmstrip,
+        # at their largest candidate) stays well under ~2 MB. Later rotator
+        # frames and filmstrip frames past the first few are lazy and off-screen.
         work = _view(self.page, "work")
         first_screen = work[: work.index('id="galleries"')]
+        first_screen = re.sub(r'<a class="hero-slide(?! is-active)[^"]*".*?</a>', "", first_screen, flags=re.S)
+        first_screen = re.sub(
+            r'(<ul class="set-card__frames"[^>]*>(?:<li>.*?</li>){4})(?:<li>.*?</li>)*(</ul>)', r"\1\2", first_screen, flags=re.S
+        )
         total = 0
         for attrs in (a for t, a in _parse(first_screen) if t == "img"):
             largest = attrs["srcset"].split(",")[-1].split()[0] if attrs.get("srcset") else attrs["src"]
