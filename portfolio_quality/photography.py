@@ -479,8 +479,8 @@ PHOTO_SITE_CARD_URL = PHOTO_SITE_URL + "?src=card"
 PHOTO_SITE_PREFIX = "../"
 # Personal "say hi" address. Paid shoots are not booked here (see STUDIO_*).
 INQUIRY_EMAIL = "jgerms20@gmail.com"
-INSTAGRAM_URL = "https://www.instagram.com/viewsbygerm/"
-INSTAGRAM_HANDLE = "@viewsbygerm"
+INSTAGRAM_URL = "https://www.instagram.com/joshuagermanphoto/"
+INSTAGRAM_HANDLE = "@joshuagermanphoto"
 
 # Client photography is booked through Joshua's company, The Curious &
 # Creative Company ("The Studio"), on its inquiry form. Every booking CTA on
@@ -499,7 +499,7 @@ BOOK_VERB = "Book a shoot"
 HERO_LEAD = "red-coat-studio"
 HERO_LEAD_POSITION = "50% 18%"
 # Frames that are not a series cover or card thumbnail, one per kind of work.
-HERO_STRIP = ("window-light-portrait", "club-dj", "palms-at-dusk")
+HERO_STRIP = ("tunnel-glance", "culinary-crew-bts", "rio-christ-terrace")
 # One line under the name: who, what, where. Facts only.
 HERO_LINE = "Los Angeles photographer: portraits, fashion and event coverage, on 35mm film and digital."
 
@@ -529,13 +529,13 @@ PHOTO_PROJECTS = (
      "caption": "A father and his child, an artist in his studio, faces against graffiti, newsprint and window light."},
     {"slug": "fashion", "title": "Fashion & Editorial", "match": ("photos/fashion/",), "cover": "patterned-fashion",
      "position": "50% 35%", "kind": "Studio & street",
-     "caption": "A red coat, painted denim, copper hair against concrete, a couple at a graffiti wall."},
+     "caption": "A red coat, painted denim, lace against a green backdrop, an oversized puffer in amber light, a graffiti tunnel."},
     {"slug": "events", "title": "Events", "match": ("photos/events/",), "cover": "concert-light",
      "position": "50% 50%", "kind": "Documentary",
-     "caption": "Concerts, club nights, a night market, a culinary set and commencement day."},
+     "caption": "Behind the scenes on food and studio sets, a saxophonist in a spotlight, a balloon festival, club nights and commencement day."},
     {"slug": "places", "title": "Places", "match": ("photos/landscape/", "photos/travel/"), "cover": "misty-valley",
      "position": "50% 50%", "kind": "Landscapes & travel",
-     "caption": "Mist in the pines, rock off the coast, a museum, palms at dusk and swimmers under a pastel sky."},
+     "caption": "Mist in the pines, rock off the coast, the CN Tower in cloud, a rooftop pool at sunrise and swimmers under a pastel sky."},
 )
 # Old group names a manifest "project" may still use.
 PROJECT_ALIASES = {"events-live": "events", "landscapes": "places", "landscape": "places", "travel": "places"}
