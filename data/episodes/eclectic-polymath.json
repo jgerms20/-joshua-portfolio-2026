@@ -1,13 +1,53 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-10T03:45:56Z",
+  "updated": "2026-12-10T23:36:51Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#310 Youlin Chen: The American Seismologist Secretly Tried in Beijing on Espionage Charges",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
+      "description": "Youlin Chen, 54, is a Chinese-born American seismologist based in Boston who became a U.S. citizen in 2011. His research examined the seismic signatures of North Korea's six underground nuclear tests, work that produced a December 2020…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796870675255-36093851618bc.jpg",
+      "duration": "22 min"
+    },
+    {
+      "title": "#308 Collect & Praise: How Druski Turned Real Megachurch Scandals Into a Netflix Comedy",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/308-Collect--Praise-How-Druski-Turned-Real-Megachurch-Scandals-Into-a-Netflix-Comedy-e3tu0p4",
+      "description": "Druski is Drew Desbordes, the creator who built Coulda Been Records, launched in 2019, into a sketch empire. In Collect & Praise , Netflix's six-episode semi-scripted comedy that premiered December 1, 2026, he plays Pastor Brian \"Dru\"…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869938533-cccc36a2981c6.jpg",
+      "duration": "51 min"
+    },
+    {
+      "title": "#307 New York's Matching Funds: Your $250 Becomes $2,250 With Public Money",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/307-New-Yorks-Matching-Funds-Your-250-Becomes-2-250-With-Public-Money-e3tu09u",
+      "description": "New York City matches a resident's $250 contribution to a mayoral candidate eight to one: $2,000 in public funds, $2,250 in total. This episode traces that multiplier from its post-Watergate federal origins in 1976 to New York's 1988…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869140954-e57611e523dfd.jpg",
+      "duration": "42 min"
+    },
+    {
+      "title": "#306 Construction Money Laundering: Dirty Money Goes In as Contracts and Comes Out Clean as Labor Costs",
+      "date": "2026-12-09",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/306-Construction-Money-Laundering-Dirty-Money-Goes-In-as-Contracts-and-Comes-Out-Clean-as-Labor-Costs-e3ttmq6",
+      "description": "Money laundering is usually pictured in banks and shell companies. In construction, the machine is a jobsite: money enters as a contract, travels down a chain of subcontractors, and exits as the most ordinary line item in the industry —…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796854983952-9f8660c9fd53d8.jpg",
+      "duration": "1 hr 16 min"
+    },
+    {
+      "title": "#305 Bitcoin and Quantum Computing: The Real Attack Targets Keys, Not the Blockchain",
+      "date": "2026-12-09",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/305-Bitcoin-and-Quantum-Computing-The-Real-Attack-Targets-Keys--Not-the-Blockchain-e3tt9r7",
+      "description": "A quantum computer would not reverse Bitcoin's blockchain, print new coins, or open every wallet. This episode separates what a future quantum machine actually threatens — the keys behind a specific, identifiable set of coins — from what…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796841321153-780c380e9ece1.jpg",
+      "duration": "45 min"
+    },
+    {
       "title": "#304 The Future of Commerce: How AI Agents Became the Buyer",
       "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/55CIefu8BNVPpHBfD06Emq",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/304-The-Future-of-Commerce-How-AI-Agents-Became-the-Buyer-e3ts6rs",
       "description": "The next customer your business wins may never visit your website, never see your ad, and never be human. AI agents are beginning to shop on people's behalf: taking a request, comparing the options, and completing the purchase. This…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796803153577-87e3f9ba7af0f8.jpg",
       "duration": "44 min"
@@ -19,6 +59,14 @@
       "description": "Every corner economy runs the same four-variable equation: flow × window × conversion × ticket. This episode does the math of the street corner: how many cars a red light delivers (a 90-second cycle means 40 selling windows an hour), how…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796799457963-5c1af98a450908.jpg",
       "duration": "45 min"
+    },
+    {
+      "title": "#304 The Future of Commerce: How AI Agents Became the Buyer",
+      "date": "2026-12-09",
+      "url": "https://open.spotify.com/episode/55CIefu8BNVPpHBfD06Emq",
+      "description": "The next customer your business wins may never visit your website, never see your ad, and never be human. AI agents are beginning to shop on people's behalf: taking a request, comparing the options, and completing the purchase. This…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796803153577-87e3f9ba7af0f8.jpg",
+      "duration": "44 min"
     },
     {
       "title": "#302 BEAMS and FARM Rio: The Stores That Packaged Home Culture and Sold It Abroad",
@@ -51,54 +99,6 @@
       "description": "Warren Buffett died today in Omaha at 96, and this episode is about the man, not the stock chart. We trace how a congressman's son who bought his first stock at 11, ran paper routes and pinball machines, and learned to read balance sheets…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796195774691-5b8dba1e6ed81.jpg",
       "duration": "1 hr 9 min"
-    },
-    {
-      "title": "#298 Alice Huang: The Woman Jensen Huang Says Is Not a Spy",
-      "date": "2026-12-02",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/298-Alice-Huang-The-Woman-Jensen-Huang-Says-Is-Not-a-Spy-e3td0iu",
-      "description": "Almost nothing is publicly known about Alice Huang. What is documented is the scale around her: Nvidia's internal contract approvals tied to Megaspeed, the Singapore firm she once controlled, total about $13.3 billion on paper, and an…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796190357155-df8380d44b5b28.jpg",
-      "duration": "49 min"
-    },
-    {
-      "title": "#297 Hip Hop: The Plot to Destroy Black America",
-      "date": "2026-12-02",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/297-Hip-Hop-The-Plot-to-Destroy-Black-America-e3tcujg",
-      "description": "They wrote it down. COINTELPRO's declassified files state a mission in plain language: fragment, discredit, and prevent the unification of Black political life. This episode treats that record as a template — if they did that, this is how…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796185703889-0887cbf2b1ca38.jpg",
-      "duration": "57 min"
-    },
-    {
-      "title": "#296 Simulation Theory: Simulated Does Not Mean Fake",
-      "date": "2026-12-02",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/296-Simulation-Theory-Simulated-Does-Not-Mean-Fake-e3tcntt",
-      "description": "Simulation theory asks a simple question with unsettling reach: what if reality is rendered, not given? Start from a simple asymmetry: a player who can see a whole world from outside it, and a character living inside that world who cannot…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796175139237-8d64b57499ce08.jpg",
-      "duration": "31 min"
-    },
-    {
-      "title": "#299 Warren Buffett: How He Lived, Decided, and Gave It Away",
-      "date": "2026-12-02",
-      "url": "https://open.spotify.com/episode/1DJoI17LtlsOobLcLmEBeQ",
-      "description": "Warren Buffett died today in Omaha at 96, and this episode is about the man, not the stock chart. We trace how a congressman's son who bought his first stock at 11, ran paper routes and pinball machines, and learned to read balance sheets…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796195774691-5b8dba1e6ed81.jpg",
-      "duration": "1 hr 9 min"
-    },
-    {
-      "title": "#295 Roger Corman: How a Two-Day Shoot Built Hollywood's Greatest Film School",
-      "date": "2026-12-01",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/295-Roger-Corman-How-a-Two-Day-Shoot-Built-Hollywoods-Greatest-Film-School-e3tc1hi",
-      "description": "Roger Corman directed 55 films and produced nearly 400, most of them fast, cheap, and built to turn a profit before they opened. He shot The Little Shop of Horrors in two days, turned Edgar Allan Poe into a prestige horror cycle with…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796148426807-e61ca3cf474fd8.jpg",
-      "duration": "51 min"
-    },
-    {
-      "title": "#295 Roger Corman: How a Two-Day Shoot Built Hollywood's Greatest Film School",
-      "date": "2026-12-01",
-      "url": "https://open.spotify.com/episode/64cU7reqR12svRdGgNDzZt",
-      "description": "Roger Corman directed 55 films and produced nearly 400, most of them fast, cheap, and built to turn a profit before they opened. He shot The Little Shop of Horrors in two days, turned Edgar Allan Poe into a prestige horror cycle with…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796148426807-e61ca3cf474fd8.jpg",
-      "duration": "51 min"
     }
   ]
 }

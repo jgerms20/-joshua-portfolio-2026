@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-09T12:59:18Z",
+  "generated_at": "2026-12-10T19:57:14Z",
   "shows": [
     {
       "key": "ccpod",
@@ -16,8 +16,72 @@
       "about": "A deep dive into the minds of artists, creators, and innovators — the ideas, decisions, and cultural moments that shape how we see (and sell) the world.",
       "url": "https://open.spotify.com/show/033ze48fmi1cTvj2M7Pb6M",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
-      "latest": "2026-11-04",
-      "count": 6
+      "latest": "2026-12-09",
+      "count": 7
+    },
+    {
+      "key": "coverup",
+      "name": "The Cover-Up",
+      "short": "The Cover-Up",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/2bCfclnB7YLUv0gfNNvmhs",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
+      "latest": "2026-12-10",
+      "count": 7
+    },
+    {
+      "key": "dominatedconvo",
+      "name": "The Zeitgeist",
+      "short": "The Zeitgeist",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
+      "latest": "2026-12-10",
+      "count": 36
+    },
+    {
+      "key": "waiverwire",
+      "name": "The Waiver Wire",
+      "short": "The Waiver Wire",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
+      "latest": "2026-12-10",
+      "count": 22
+    },
+    {
+      "key": "coltsdaily",
+      "name": "Colts Daily",
+      "short": "Colts Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
+      "latest": "2026-12-10",
+      "count": 19
     },
     {
       "key": "politicalread",
@@ -32,8 +96,56 @@
       "about": "",
       "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-10",
+      "count": 34
+    },
+    {
+      "key": "hollywoodinsider",
+      "name": "The Business of Hollywood",
+      "short": "The Business of Hollywood",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
+      "latest": "2026-12-10",
+      "count": 15
+    },
+    {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-10",
+      "count": 307
+    },
+    {
+      "key": "gamecocksdaily",
+      "name": "Gamecocks Daily",
+      "short": "Gamecocks Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
       "latest": "2026-12-09",
-      "count": 33
+      "count": 24
     },
     {
       "key": "columbiaread",
@@ -148,22 +260,6 @@
       "count": 43
     },
     {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-09",
-      "count": 302
-    },
-    {
       "key": "cfbdaily",
       "name": "College Football Daily",
       "short": "College Football Daily",
@@ -196,9 +292,9 @@
       "count": 37
     },
     {
-      "key": "dominatedconvo",
-      "name": "The Zeitgeist",
-      "short": "The Zeitgeist",
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
       "kind": "podcast",
       "flagship": false,
       "hosts": [
@@ -206,42 +302,10 @@
       ],
       "tagline": "",
       "about": "",
-      "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-      "latest": "2026-12-08",
-      "count": 34
-    },
-    {
-      "key": "coltsdaily",
-      "name": "Colts Daily",
-      "short": "Colts Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-      "latest": "2026-12-08",
-      "count": 18
-    },
-    {
-      "key": "waiverwire",
-      "name": "The Waiver Wire",
-      "short": "The Waiver Wire",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-08",
-      "count": 20
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-09",
+      "count": 21
     },
     {
       "key": "blitz",
@@ -276,54 +340,6 @@
       "count": 4
     },
     {
-      "key": "hollywoodinsider",
-      "name": "The Business of Hollywood",
-      "short": "The Business of Hollywood",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
-      "latest": "2026-12-07",
-      "count": 14
-    },
-    {
-      "key": "gamecocksdaily",
-      "name": "Gamecocks Daily",
-      "short": "Gamecocks Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-      "latest": "2026-12-06",
-      "count": 23
-    },
-    {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-      "latest": "2026-12-06",
-      "count": 20
-    },
-    {
       "key": "followingthemoney",
       "name": "Following the Money",
       "short": "Following the Money",
@@ -335,7 +351,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/7koV3RANtAstMaM5QUBxUm",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47239161/47239161-1794733992144-583ec3550a988.jpg",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47239161/47239161-1796750236530-c72ce562d0ab48.jpg",
       "latest": "2026-12-04",
       "count": 3
     },
@@ -372,22 +388,6 @@
       "count": 11
     },
     {
-      "key": "coverup",
-      "name": "The Cover-Up",
-      "short": "The Cover-Up",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/2bCfclnB7YLUv0gfNNvmhs",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-      "latest": "2026-12-03",
-      "count": 3
-    },
-    {
       "key": "cutandsew",
       "name": "Cut & Sew",
       "short": "Cut & Sew",
@@ -399,7 +399,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
       "latest": "2026-12-02",
       "count": 3
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -600,112 +600,112 @@
   ],
   "latest": [
     {
+      "show": "coverup",
+      "show_name": "The Cover-Up",
+      "kind": "episode",
+      "title": "Ep. 6 — Powell: The Subpoenas Were the Pressure",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/6oBaXiCG57U2HX3CPYpqei",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796920734223-eed65d35fb976.jpg"
+    },
+    {
+      "show": "dominatedconvo",
+      "show_name": "The Zeitgeist",
+      "kind": "episode",
+      "title": "TIME Names Anthropic's Dario Amodei Person of the Year | Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/4KVo6DhFVEmkdtsriCu9gF",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796913285858-80c4937b9f109.jpg"
+    },
+    {
+      "show": "waiverwire",
+      "show_name": "The Waiver Wire",
+      "kind": "episode",
+      "title": "Benching Mahomes, the Corum Takeover, and Gibbs Is the Sunday Call: Week 14 Starts of the Week | Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/4mGXhwjt8M3m799yt35AM0",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796910504001-d3ee68223e0b08.jpg"
+    },
+    {
+      "show": "coltsdaily",
+      "show_name": "Colts Daily",
+      "kind": "episode",
+      "title": "Ward and Travis Are Back, the Eagles Listed 26: Richardson's Vertical Test in Philadelphia, Indianapolis Is 3-9 | Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/3Hq6AgR7mb1M4FCbRlPiyz",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1796910512296-c7d84b2cc48b98.jpg"
+    },
+    {
       "show": "politicalread",
       "show_name": "The Political Read",
       "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/0obC26K2ZQ9lXjrUmRRlrT",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796819089749-16bab3b6d46d98.jpg"
+      "title": "Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/6fK1qZi96d1GC9qgqjlPM5",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796906455966-49171020c37f08.jpg"
     },
     {
-      "show": "columbiaread",
-      "show_name": "The Columbia Read",
+      "show": "hollywoodinsider",
+      "show_name": "The Business of Hollywood",
       "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/7qKKuf0SST2T2FWssXmget",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796818568558-49e572fe6617.jpg"
+      "title": "Leonardo DiCaprio's Appian Way Signs With Paramount as A24 Is Priced at $5 Billion | Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/1ZnjSIT5NZuJrawCz8OOmg",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796904172195-67657c38dbb0f8.jpg"
     },
     {
-      "show": "airead",
-      "show_name": "The Tech Read",
+      "show": "coverup",
+      "show_name": "The Cover-Up",
       "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/3H3780ugCxXZHTSgdE5Uw2",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796818464051-c299ae0e1a7a6.jpg"
+      "title": "Ep. 5 — Blagojevich: The Wiretaps Were the Record",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--5--Blagojevich-The-Wiretaps-Were-the-Record-e3tu86r",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796882416445-47aaeb6a1d48a8.jpg"
     },
     {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
+      "show": "coverup",
+      "show_name": "The Cover-Up",
       "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/2kznMpZCC9kglm7fHOBcDS",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796816364545-bcfdab47992a3.jpg"
-    },
-    {
-      "show": "nyread",
-      "show_name": "The New York Read",
-      "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/5uWBJQnNxIqiQJlv5vU3Lq",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1796815720902-1365db1f704118.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/4gcPTJW5oHfrIP33AESKIt",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796814022003-cbd9d4ead609a8.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Eisenkot Faces Knesset Vote Thursday to Unseat Netanyahu | Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/1i2LPt4OZvW8Mi9VzsnNBR",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796813847982-08ce1582c3f2b8.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Wednesday, December 9, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/6JHMhR7dmJABBb3Fw2fgPA",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796813338739-991e65ffb9de5.jpg"
+      "title": "Ep. 4 — Hunter Biden: The Plea Deal Collapsed in Open Court",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--4--Hunter-Biden-The-Plea-Deal-Collapsed-in-Open-Court-e3tu5uk",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796878173605-4542423d2b92d8.jpg"
     },
     {
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
-      "title": "#304 The Future of Commerce: How AI Agents Became the Buyer",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/55CIefu8BNVPpHBfD06Emq",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796803153577-87e3f9ba7af0f8.jpg"
+      "title": "#310 Youlin Chen: The American Seismologist Secretly Tried in Beijing on Espionage Charges",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796870675255-36093851618bc.jpg"
+    },
+    {
+      "show": "coverup",
+      "show_name": "The Cover-Up",
+      "kind": "episode",
+      "title": "Cover-Ups to Watch — December 7, 2026: Manchester City Claimed £950 Million in Sponsorship. £830 Million of It Was the Owner's Money.",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Cover-Ups-to-Watch--December-7--2026-Manchester-City-Claimed-950-Million-in-Sponsorship--830-Million-of-It-Was-the-Owners-Money-e3tu1b4",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796870639119-ccaa605bd046f.jpg"
     },
     {
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
-      "title": "#303 The Corner Economy: How Workers Turn Passing Traffic Into Income",
-      "date": "2026-12-09",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/303-The-Corner-Economy-How-Workers-Turn-Passing-Traffic-Into-Income-e3ts4kk",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796799457963-5c1af98a450908.jpg"
+      "title": "#308 Collect & Praise: How Druski Turned Real Megachurch Scandals Into a Netflix Comedy",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/308-Collect--Praise-How-Druski-Turned-Real-Megachurch-Scandals-Into-a-Netflix-Comedy-e3tu0p4",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869938533-cccc36a2981c6.jpg"
     },
     {
-      "show": "cfbdaily",
-      "show_name": "College Football Daily",
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
       "kind": "episode",
-      "title": "The Field Is Set, Indiana Is Furious, and Boise State Is In Without a Ranking | Tuesday, December 8, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/0gIRbopNwdaNBrJYtpISfL",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1796798835037-0c4e5e60315b78.jpg"
-    },
-    {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
-      "kind": "episode",
-      "title": "Wembanyama's 35 Sends San Antonio to the Cup Final, and Tatum's 33 Lifts Boston Past Atlanta | Tuesday, December 8, 2026",
-      "date": "2026-12-09",
-      "url": "https://open.spotify.com/episode/1u2Hs2Qgbgj8S8A90CTVze",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796796335482-9cc0531dfa036.jpg"
+      "title": "#307 New York's Matching Funds: Your $250 Becomes $2,250 With Public Money",
+      "date": "2026-12-10",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/307-New-Yorks-Matching-Funds-Your-250-Becomes-2-250-With-Public-Money-e3tu09u",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869140954-e57611e523dfd.jpg"
     }
   ]
 }
