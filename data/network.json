@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-10T19:57:14Z",
+  "generated_at": "2026-12-11T10:27:25Z",
   "shows": [
     {
       "key": "ccpod",
@@ -68,22 +68,6 @@
       "count": 22
     },
     {
-      "key": "coltsdaily",
-      "name": "Colts Daily",
-      "short": "Colts Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-      "latest": "2026-12-10",
-      "count": 19
-    },
-    {
       "key": "politicalread",
       "name": "The Political Read",
       "short": "The Political Read",
@@ -100,6 +84,22 @@
       "count": 34
     },
     {
+      "key": "airead",
+      "name": "The Tech Read",
+      "short": "The Tech Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
+      "latest": "2026-12-10",
+      "count": 38
+    },
+    {
       "key": "hollywoodinsider",
       "name": "The Business of Hollywood",
       "short": "The Business of Hollywood",
@@ -114,6 +114,70 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
       "latest": "2026-12-10",
       "count": 15
+    },
+    {
+      "key": "marketread",
+      "name": "The Opening Bell",
+      "short": "The Opening Bell",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
+      "latest": "2026-12-10",
+      "count": 39
+    },
+    {
+      "key": "globalread",
+      "name": "The Global Read",
+      "short": "The Global Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
+      "latest": "2026-12-10",
+      "count": 42
+    },
+    {
+      "key": "morningread",
+      "name": "The Morning Read",
+      "short": "The Morning Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
+      "latest": "2026-12-10",
+      "count": 46
+    },
+    {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
+      "latest": "2026-12-10",
+      "count": 44
     },
     {
       "key": "polymath",
@@ -164,38 +228,6 @@
       "count": 15
     },
     {
-      "key": "airead",
-      "name": "The Tech Read",
-      "short": "The Tech Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-      "latest": "2026-12-09",
-      "count": 37
-    },
-    {
-      "key": "marketread",
-      "name": "The Opening Bell",
-      "short": "The Opening Bell",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-      "latest": "2026-12-09",
-      "count": 38
-    },
-    {
       "key": "nyread",
       "name": "The New York Read",
       "short": "The New York Read",
@@ -210,54 +242,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
       "latest": "2026-12-09",
       "count": 20
-    },
-    {
-      "key": "morningread",
-      "name": "The Morning Read",
-      "short": "The Morning Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-      "latest": "2026-12-09",
-      "count": 45
-    },
-    {
-      "key": "globalread",
-      "name": "The Global Read",
-      "short": "The Global Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-      "latest": "2026-12-09",
-      "count": 41
-    },
-    {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-      "latest": "2026-12-09",
-      "count": 43
     },
     {
       "key": "cfbdaily",
@@ -306,6 +290,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
       "latest": "2026-12-09",
       "count": 21
+    },
+    {
+      "key": "coltsdaily",
+      "name": "Colts Daily",
+      "short": "Colts Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
+      "latest": "2026-12-08",
+      "count": 18
     },
     {
       "key": "blitz",
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -627,15 +627,6 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796910504001-d3ee68223e0b08.jpg"
     },
     {
-      "show": "coltsdaily",
-      "show_name": "Colts Daily",
-      "kind": "episode",
-      "title": "Ward and Travis Are Back, the Eagles Listed 26: Richardson's Vertical Test in Philadelphia, Indianapolis Is 3-9 | Thursday, December 10, 2026",
-      "date": "2026-12-10",
-      "url": "https://open.spotify.com/episode/3Hq6AgR7mb1M4FCbRlPiyz",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1796910512296-c7d84b2cc48b98.jpg"
-    },
-    {
       "show": "politicalread",
       "show_name": "The Political Read",
       "kind": "episode",
@@ -645,6 +636,15 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796906455966-49171020c37f08.jpg"
     },
     {
+      "show": "airead",
+      "show_name": "The Tech Read",
+      "kind": "episode",
+      "title": "Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/5BlmlF2y3cBWl3VqYPjyAQ",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796904293651-8cc74b8a2855f8.jpg"
+    },
+    {
       "show": "hollywoodinsider",
       "show_name": "The Business of Hollywood",
       "kind": "episode",
@@ -652,6 +652,42 @@
       "date": "2026-12-10",
       "url": "https://open.spotify.com/episode/1ZnjSIT5NZuJrawCz8OOmg",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796904172195-67657c38dbb0f8.jpg"
+    },
+    {
+      "show": "marketread",
+      "show_name": "The Opening Bell",
+      "kind": "episode",
+      "title": "Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/6qvstzygqhIaYZKprFemo5",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796902638132-ecad5ecca874e8.jpg"
+    },
+    {
+      "show": "globalread",
+      "show_name": "The Global Read",
+      "kind": "episode",
+      "title": "Eisenkot's Knesset Vote Today Could End Netanyahu Era | Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/3bzLgJz8hlyqGI2RX2BvUG",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796901227967-5564d28a3f912.jpg"
+    },
+    {
+      "show": "morningread",
+      "show_name": "The Morning Read",
+      "kind": "episode",
+      "title": "Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/199OCNF1E3lfROASGMBTw1",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796899991032-fef6f20d03bb78.jpg"
+    },
+    {
+      "show": "ladaily",
+      "show_name": "The LA Daily",
+      "kind": "episode",
+      "title": "Thursday, December 10, 2026",
+      "date": "2026-12-10",
+      "url": "https://open.spotify.com/episode/2TKBQiXhmd4SxwdKHT5ymX",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796899025207-a89a8a96814d78.jpg"
     },
     {
       "show": "coverup",
@@ -670,42 +706,6 @@
       "date": "2026-12-10",
       "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--4--Hunter-Biden-The-Plea-Deal-Collapsed-in-Open-Court-e3tu5uk",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796878173605-4542423d2b92d8.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#310 Youlin Chen: The American Seismologist Secretly Tried in Beijing on Espionage Charges",
-      "date": "2026-12-10",
-      "url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796870675255-36093851618bc.jpg"
-    },
-    {
-      "show": "coverup",
-      "show_name": "The Cover-Up",
-      "kind": "episode",
-      "title": "Cover-Ups to Watch — December 7, 2026: Manchester City Claimed £950 Million in Sponsorship. £830 Million of It Was the Owner's Money.",
-      "date": "2026-12-10",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Cover-Ups-to-Watch--December-7--2026-Manchester-City-Claimed-950-Million-in-Sponsorship--830-Million-of-It-Was-the-Owners-Money-e3tu1b4",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796870639119-ccaa605bd046f.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#308 Collect & Praise: How Druski Turned Real Megachurch Scandals Into a Netflix Comedy",
-      "date": "2026-12-10",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/308-Collect--Praise-How-Druski-Turned-Real-Megachurch-Scandals-Into-a-Netflix-Comedy-e3tu0p4",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869938533-cccc36a2981c6.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#307 New York's Matching Funds: Your $250 Becomes $2,250 With Public Money",
-      "date": "2026-12-10",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/307-New-Yorks-Matching-Funds-Your-250-Becomes-2-250-With-Public-Money-e3tu09u",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869140954-e57611e523dfd.jpg"
     }
   ]
 }
