@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-13T19:14:22Z",
+  "generated_at": "2026-12-14T01:10:50Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,38 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-12-09",
       "count": 7
+    },
+    {
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-14",
+      "count": 23
+    },
+    {
+      "key": "coltsdaily",
+      "name": "Colts Daily",
+      "short": "Colts Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
+      "latest": "2026-12-13",
+      "count": 20
     },
     {
       "key": "dominatedconvo",
@@ -66,6 +98,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
       "latest": "2026-12-13",
       "count": 27
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-13",
+      "count": 37
     },
     {
       "key": "airead",
@@ -212,22 +260,6 @@
       "count": 8
     },
     {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-12",
-      "count": 36
-    },
-    {
       "key": "hollywoodinsider",
       "name": "The Business of Hollywood",
       "short": "The Business of Hollywood",
@@ -242,22 +274,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
       "latest": "2026-12-12",
       "count": 16
-    },
-    {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-      "latest": "2026-12-12",
-      "count": 22
     },
     {
       "key": "riff",
@@ -340,22 +356,6 @@
       "count": 22
     },
     {
-      "key": "coltsdaily",
-      "name": "Colts Daily",
-      "short": "Colts Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-      "latest": "2026-12-10",
-      "count": 19
-    },
-    {
       "key": "columbiaread",
       "name": "The Columbia Read",
       "short": "The Columbia Read",
@@ -399,7 +399,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
       "latest": "2026-12-02",
       "count": 3
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -599,6 +599,24 @@
     }
   ],
   "latest": [
+    {
+      "show": "celticsdaily",
+      "show_name": "Celtics Daily",
+      "kind": "episode",
+      "title": "Celtics Beat the Nets 115-105: Tatum's 36 and a 44-Point Third Quarter, Boston Is 17-8 | Sunday, December 13, 2026",
+      "date": "2026-12-14",
+      "url": "https://open.spotify.com/episode/3CZI3UNuUYKh7GutZbRj2S",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797207540284-6a948cb25d02e8.jpg"
+    },
+    {
+      "show": "coltsdaily",
+      "show_name": "Colts Daily",
+      "kind": "episode",
+      "title": "27-0 in Philadelphia: Richardson's Best Game, Taylor's 31 Carries and a Shutout, Indianapolis Is 4-9 | Sunday, December 13, 2026",
+      "date": "2026-12-13",
+      "url": "https://open.spotify.com/episode/05ZQwUQKs68jeX5h7qWmvf",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797200010688-6866ce44a9077.jpg"
+    },
     {
       "show": "dominatedconvo",
       "show_name": "The Zeitgeist",
@@ -625,6 +643,15 @@
       "date": "2026-12-13",
       "url": "https://open.spotify.com/episode/01KwnPWOuMUVeRmajiu88k",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797168434743-0169fa1abff8e8.jpg"
+    },
+    {
+      "show": "politicalread",
+      "show_name": "The Political Read",
+      "kind": "episode",
+      "title": "Sunday, December 13, 2026",
+      "date": "2026-12-13",
+      "url": "https://open.spotify.com/episode/1qaFq58LBJRrGhoXX8DPll",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797165192162-052cc7f39a4d3.jpg"
     },
     {
       "show": "airead",
@@ -679,33 +706,6 @@
       "date": "2026-12-13",
       "url": "https://open.spotify.com/episode/0cZfIzMlMMJa1BRekxe6wE",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797147451600-2003d3f65fff58.jpg"
-    },
-    {
-      "show": "cfbdaily",
-      "show_name": "College Football Daily",
-      "kind": "episode",
-      "title": "Army Rallies Past Navy in a Fourth-Quarter Classic, and the Heisman Stage Is Set in New York | Saturday, December 12, 2026",
-      "date": "2026-12-13",
-      "url": "https://open.spotify.com/episode/1ZEQfOetzk5xoGydEATCEf",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1797123248490-fd25e43ced087.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#314 Raman's First Seven: The Women Who Will Run Los Angeles City Hall",
-      "date": "2026-12-12",
-      "url": "https://open.spotify.com/episode/1Y2ITx88u8DwUSzhVA4CFl",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797111650077-c0e040a13612a8.jpg"
-    },
-    {
-      "show": "gamecocksdaily",
-      "show_name": "Gamecocks Daily",
-      "kind": "episode",
-      "title": "Tournebize Dunks, Seven in Double Figures: South Carolina Is 12-0 | Saturday, December 12, 2026",
-      "date": "2026-12-12",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Tournebize-Dunks--Seven-in-Double-Figures-South-Carolina-Is-12-0--Saturday--December-12--2026-e3u48b8",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797106942194-ee63c4d68ba9d.jpg"
     }
   ]
 }
