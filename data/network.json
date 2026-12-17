@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-16T18:09:58Z",
+  "generated_at": "2026-12-17T06:17:27Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,6 +20,54 @@
       "count": 7
     },
     {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-17",
+      "count": 44
+    },
+    {
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-17",
+      "count": 25
+    },
+    {
+      "key": "gamecocksdaily",
+      "name": "Gamecocks Daily",
+      "short": "Gamecocks Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
+      "latest": "2026-12-17",
+      "count": 29
+    },
+    {
       "key": "dominatedconvo",
       "name": "The Zeitgeist",
       "short": "The Zeitgeist",
@@ -36,9 +84,9 @@
       "count": 42
     },
     {
-      "key": "gamecocksdaily",
-      "name": "Gamecocks Daily",
-      "short": "Gamecocks Daily",
+      "key": "waiverwire",
+      "name": "The Waiver Wire",
+      "short": "The Waiver Wire",
       "kind": "podcast",
       "flagship": false,
       "hosts": [
@@ -46,10 +94,10 @@
       ],
       "tagline": "",
       "about": "",
-      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
+      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
       "latest": "2026-12-16",
-      "count": 28
+      "count": 26
     },
     {
       "key": "cutandsew",
@@ -212,22 +260,6 @@
       "count": 52
     },
     {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-16",
-      "count": 43
-    },
-    {
       "key": "cfbdaily",
       "name": "College Football Daily",
       "short": "College Football Daily",
@@ -258,22 +290,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
       "latest": "2026-12-15",
       "count": 9
-    },
-    {
-      "key": "waiverwire",
-      "name": "The Waiver Wire",
-      "short": "The Waiver Wire",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-15",
-      "count": 25
     },
     {
       "key": "coltsdaily",
@@ -320,22 +336,6 @@
       "about": "",
       "url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
-      "latest": "2026-12-15",
-      "count": 24
-    },
-    {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
       "latest": "2026-12-15",
       "count": 24
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -600,6 +600,33 @@
   ],
   "latest": [
     {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Doncic's 42 and Reaves's 35 Lift the Lakers in Minnesota, and Booker's 40 Leads Phoenix in Detroit | Wednesday, December 16, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/59iwEJOQ3GuC2gwegD9MVs",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797487402583-a2a8ee0445c938.jpg"
+    },
+    {
+      "show": "celticsdaily",
+      "show_name": "Celtics Daily",
+      "kind": "episode",
+      "title": "Celtics Beat the Wizards 119-114: Tatum's 36 and the Last-Minute Steal, Boston Is 19-8 | Wednesday, December 16, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/1zPl5mxtPPDr0V6b4noh3n",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797479035702-c8af85c738297.jpg"
+    },
+    {
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
+      "kind": "episode",
+      "title": "Edwards Perfect 13-for-13 for 30, Makeer Career Night: South Carolina Is 13-0 | Wednesday, December 16, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/2Cftcrf8lXKo3XFQNOpZq2",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797476185149-d716ce4493ded.jpg"
+    },
+    {
       "show": "dominatedconvo",
       "show_name": "The Zeitgeist",
       "kind": "episode",
@@ -609,12 +636,21 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797435615722-abb630d413188.jpg"
     },
     {
+      "show": "waiverwire",
+      "show_name": "The Waiver Wire",
+      "kind": "episode",
+      "title": "Meyers Is the Consensus Buy, Tate Is the Split: Week 15 Buy Low, Sell High | Wednesday, December 16, 2026",
+      "date": "2026-12-16",
+      "url": "https://open.spotify.com/episode/3lxpm3P8612iGqU56KQcNS",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797428280357-44059e8bc6eea8.jpg"
+    },
+    {
       "show": "gamecocksdaily",
       "show_name": "Gamecocks Daily",
       "kind": "episode",
       "title": "No. 1 Closes the Home Stand Tonight, Sellers Is Coming Back: South Carolina Is 12-0 | Wednesday, December 16, 2026",
       "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/07szZJSiJmRF4e3mF3c2qw",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/No--1-Closes-the-Home-Stand-Tonight--Sellers-Is-Coming-Back-South-Carolina-Is-12-0--Wednesday--December-16--2026-e3ucckg",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797428193598-f2031b79b09338.jpg"
     },
     {
@@ -670,42 +706,6 @@
       "date": "2026-12-16",
       "url": "https://open.spotify.com/episode/4njBumzx3UVcV1BO4wmOB8",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797421175945-f81b9973ef15.jpg"
-    },
-    {
-      "show": "nyread",
-      "show_name": "The New York Read",
-      "kind": "episode",
-      "title": "Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/50M8uez8Y90IV0GdQ6WUkT",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797421161281-0665014dcf3768.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/3NEIb4anZ0QrKX94Vs3yZz",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797417877513-79b90de9f1f0f.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Largest Prisoner Swap Enters Second Day in Belarus | Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/5FWP8G1L0Ov3uud9fHzF21",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797417369499-d1768016458c3.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/6ot5GtMGzQBGcxXnPHqFU6",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797417137328-069a17be45e04.jpg"
     }
   ]
 }
