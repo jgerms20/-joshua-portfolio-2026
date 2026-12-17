@@ -1,13 +1,21 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-15T14:28:53Z",
+  "updated": "2026-12-17T13:50:49Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#320 Bianca Censori: How an Architect Made Her Own Body the Work",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/69I3IKDKBJGgxfK7vFbLxT",
+      "description": "Bianca Censori holds a master's degree in architecture from the University of Melbourne, founded a jewelry label at eighteen, and rose to head of architecture at Yeezy — yet for years the world processed her as a photograph beside a…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797512365669-51b9d21aec92d8.jpg",
+      "duration": "45 min"
+    },
+    {
       "title": "#319 Orthodox Christianity: Ethiopia and Greece Preserve the Same Roots Through Different Languages, Calendars, and Worship",
       "date": "2026-12-15",
-      "url": "https://open.spotify.com/episode/2gWZIDYbmzKjQhf07kNmmG",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/319-Orthodox-Christianity-Ethiopia-and-Greece-Preserve-the-Same-Roots-Through-Different-Languages--Calendars--and-Worship-e3u9g3q",
       "description": "Before dawn in Gondar, priests in white robes carry a covered replica of the Ark of the Covenant through streets filled with singing, drums, and umbrellas held against the morning sun. Months later in Greece, a church goes dark at…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797328116083-a32d4f6ab6e818.jpg",
       "duration": "46 min"
@@ -27,6 +35,14 @@
       "description": "For more than a decade, some of the most watched families on American television were also some of the largest. On TLC, the Duggars of 19 Kids and Counting and the Gosselins of Jon & Kate Plus 8 and Kate Plus 8 invited cameras into homes…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797310321522-cf0a788dbcb5c8.jpg",
       "duration": "28 min"
+    },
+    {
+      "title": "#319 Orthodox Christianity: Ethiopia and Greece Preserve the Same Roots Through Different Languages, Calendars, and Worship",
+      "date": "2026-12-15",
+      "url": "https://open.spotify.com/episode/2gWZIDYbmzKjQhf07kNmmG",
+      "description": "Before dawn in Gondar, priests in white robes carry a covered replica of the Ark of the Covenant through streets filled with singing, drums, and umbrellas held against the morning sun. Months later in Greece, a church goes dark at…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797328116083-a32d4f6ab6e818.jpg",
+      "duration": "46 min"
     },
     {
       "title": "#316 Marketing in the Age of AI: The Machines Took Production, and Judgment Got Repriced",
@@ -83,22 +99,6 @@
       "description": "Mayor-elect Nithya Raman stood at City Hall on December 11, 2026, and introduced the first seven senior leaders of her administration. All seven are women. Together they will run her office, shape her policy agenda, and lead Los Angeles…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797111650077-c0e040a13612a8.jpg",
       "duration": "47 min"
-    },
-    {
-      "title": "#310 Youlin Chen: The American Seismologist Secretly Tried in Beijing on Espionage Charges",
-      "date": "2026-12-10",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/310-Youlin-Chen-The-American-Seismologist-Secretly-Tried-in-Beijing-on-Espionage-Charges-e3tu191",
-      "description": "Youlin Chen, 54, is a Chinese-born American seismologist based in Boston who became a U.S. citizen in 2011. His research examined the seismic signatures of North Korea's six underground nuclear tests, work that produced a December 2020…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796870675255-36093851618bc.jpg",
-      "duration": "50 min"
-    },
-    {
-      "title": "#309 EpiCentre: Charlotte's Entertainment District Went Through Two Foreclosures and Sold for $27.5 Million",
-      "date": "2026-12-10",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/309-EpiCentre-Charlottes-Entertainment-District-Went-Through-Two-Foreclosures-and-Sold-for-27-5-Million-e3u7fs3",
-      "description": "Charlotte's EpiCentre opened in March 2008 at 210 E. Trade St. in Uptown, developed by The Ghazi Company. Around its courtyard sat about 50 businesses — Dale Earnhardt Jr.'s Whisky River, Howl at the Moon, Suite, Blackfinn, Fleming's, a…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797254683286-d559b2f23eecb8.jpg",
-      "duration": "36 min"
     }
   ]
 }
