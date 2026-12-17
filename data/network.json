@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-17T13:32:31Z",
+  "generated_at": "2026-12-17T19:10:51Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,6 +20,70 @@
       "count": 7
     },
     {
+      "key": "waiverwire",
+      "name": "The Waiver Wire",
+      "short": "The Waiver Wire",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
+      "latest": "2026-12-17",
+      "count": 27
+    },
+    {
+      "key": "coltsdaily",
+      "name": "Colts Daily",
+      "short": "Colts Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
+      "latest": "2026-12-17",
+      "count": 22
+    },
+    {
+      "key": "brazil",
+      "name": "God is Brazilian",
+      "short": "God is Brazilian",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "Brazil's cities, culture, and history.",
+      "about": "",
+      "url": "https://open.spotify.com/show/4tAY78JV37aIgmJ2d1iF3w",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
+      "latest": "2026-12-17",
+      "count": 54
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-17",
+      "count": 41
+    },
+    {
       "key": "polymath",
       "name": "The Eclectic Polymath Podcast",
       "short": "Eclectic Polymath",
@@ -34,6 +98,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
       "latest": "2026-12-17",
       "count": 318
+    },
+    {
+      "key": "airead",
+      "name": "The Tech Read",
+      "short": "The Tech Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
+      "latest": "2026-12-17",
+      "count": 45
     },
     {
       "key": "nyread",
@@ -180,22 +260,6 @@
       "count": 42
     },
     {
-      "key": "waiverwire",
-      "name": "The Waiver Wire",
-      "short": "The Waiver Wire",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-16",
-      "count": 26
-    },
-    {
       "key": "cutandsew",
       "name": "Cut & Sew",
       "short": "Cut & Sew",
@@ -210,22 +274,6 @@
       "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-16",
       "count": 4
-    },
-    {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-16",
-      "count": 40
     },
     {
       "key": "hollywoodinsider",
@@ -260,22 +308,6 @@
       "count": 17
     },
     {
-      "key": "airead",
-      "name": "The Tech Read",
-      "short": "The Tech Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-      "latest": "2026-12-16",
-      "count": 44
-    },
-    {
       "key": "cfbdaily",
       "name": "College Football Daily",
       "short": "College Football Daily",
@@ -308,22 +340,6 @@
       "count": 9
     },
     {
-      "key": "coltsdaily",
-      "name": "Colts Daily",
-      "short": "Colts Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-      "latest": "2026-12-15",
-      "count": 21
-    },
-    {
       "key": "blitz",
       "name": "The Blitz",
       "short": "The Blitz",
@@ -354,22 +370,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
       "latest": "2026-12-14",
       "count": 5
-    },
-    {
-      "key": "brazil",
-      "name": "God is Brazilian",
-      "short": "God is Brazilian",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "Brazil's cities, culture, and history.",
-      "about": "",
-      "url": "https://open.spotify.com/show/4tAY78JV37aIgmJ2d1iF3w",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
-      "latest": "2026-12-14",
-      "count": 52
     },
     {
       "key": "riff",
@@ -600,6 +600,51 @@
   ],
   "latest": [
     {
+      "show": "waiverwire",
+      "show_name": "The Waiver Wire",
+      "kind": "episode",
+      "title": "Start Chase Brown and Sit Saquon Barkley: Week 15 Starts of the Week | Thursday, December 17, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/5mocGSCrFZlkpMM4WFCCWG",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797528676523-a17c23f4b55ce.jpg"
+    },
+    {
+      "show": "coltsdaily",
+      "show_name": "Colts Daily",
+      "kind": "episode",
+      "title": "Richardson Wants to Stay: Gardner to IR and a QB Making His Case, Indianapolis Is 4-9 | Thursday, December 17, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/5vvbAW1ygMUHD34rPyd8iM",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797527511461-2c11a01940c83.jpg"
+    },
+    {
+      "show": "brazil",
+      "show_name": "God is Brazilian",
+      "kind": "episode",
+      "title": "#26 Rio de Janeiro: Como a Geografia Criou um Mito (Português)",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/7JyU1tZEtfXoRiKMg5Agpl",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1797525599218-bd929a11f141c8.jpg"
+    },
+    {
+      "show": "brazil",
+      "show_name": "God is Brazilian",
+      "kind": "episode",
+      "title": "#26 Rio de Janeiro: How Geography Created a Myth (English)",
+      "date": "2026-12-17",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/26-Rio-de-Janeiro-How-Geography-Created-a-Myth-English-e3ufdmu",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1797525239815-d3ceb77403afa8.jpg"
+    },
+    {
+      "show": "politicalread",
+      "show_name": "The Political Read",
+      "kind": "episode",
+      "title": "Thursday, December 17, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/7LKLul98REf9IxQwczdt8b",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797513622257-767b070b296b5.jpg"
+    },
+    {
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
@@ -607,6 +652,15 @@
       "date": "2026-12-17",
       "url": "https://open.spotify.com/episode/69I3IKDKBJGgxfK7vFbLxT",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797512365669-51b9d21aec92d8.jpg"
+    },
+    {
+      "show": "airead",
+      "show_name": "The Tech Read",
+      "kind": "episode",
+      "title": "Thursday, December 17, 2026",
+      "date": "2026-12-17",
+      "url": "https://open.spotify.com/episode/0ptx9m8W2rW90KrZ8eBJVw",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797511708008-2e715b48f1341.jpg"
     },
     {
       "show": "nyread",
@@ -652,60 +706,6 @@
       "date": "2026-12-17",
       "url": "https://open.spotify.com/episode/196EDJBTabNGgD5M2mZLhQ",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797503853805-9a58392a6d70c.jpg"
-    },
-    {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
-      "kind": "episode",
-      "title": "Doncic's 42 and Reaves's 35 Lift the Lakers in Minnesota, and Booker's 40 Leads Phoenix in Detroit | Wednesday, December 16, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/59iwEJOQ3GuC2gwegD9MVs",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797487402583-a2a8ee0445c938.jpg"
-    },
-    {
-      "show": "celticsdaily",
-      "show_name": "Celtics Daily",
-      "kind": "episode",
-      "title": "Celtics Beat the Wizards 119-114: Tatum's 36 and the Last-Minute Steal, Boston Is 19-8 | Wednesday, December 16, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/1zPl5mxtPPDr0V6b4noh3n",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797479035702-c8af85c738297.jpg"
-    },
-    {
-      "show": "gamecocksdaily",
-      "show_name": "Gamecocks Daily",
-      "kind": "episode",
-      "title": "Edwards Perfect 13-for-13 for 30, Makeer Career Night: South Carolina Is 13-0 | Wednesday, December 16, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/2Cftcrf8lXKo3XFQNOpZq2",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797476185149-d716ce4493ded.jpg"
-    },
-    {
-      "show": "dominatedconvo",
-      "show_name": "The Zeitgeist",
-      "kind": "episode",
-      "title": "The Pirate Shop Token: How a Chest Nobody Could Open Owned the Internet for a Month",
-      "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/7L3A9wxma9qsvHHMgyZIVa",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797435615722-abb630d413188.jpg"
-    },
-    {
-      "show": "waiverwire",
-      "show_name": "The Waiver Wire",
-      "kind": "episode",
-      "title": "Meyers Is the Consensus Buy, Tate Is the Split: Week 15 Buy Low, Sell High | Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "url": "https://open.spotify.com/episode/3lxpm3P8612iGqU56KQcNS",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797428280357-44059e8bc6eea8.jpg"
-    },
-    {
-      "show": "gamecocksdaily",
-      "show_name": "Gamecocks Daily",
-      "kind": "episode",
-      "title": "No. 1 Closes the Home Stand Tonight, Sellers Is Coming Back: South Carolina Is 12-0 | Wednesday, December 16, 2026",
-      "date": "2026-12-16",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/No--1-Closes-the-Home-Stand-Tonight--Sellers-Is-Coming-Back-South-Carolina-Is-12-0--Wednesday--December-16--2026-e3ucckg",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797428193598-f2031b79b09338.jpg"
     }
   ]
 }
