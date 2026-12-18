@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-18T09:54:56Z",
+  "generated_at": "2026-12-18T20:42:43Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,134 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-12-09",
       "count": 7
+    },
+    {
+      "key": "globalread",
+      "name": "The Global Read",
+      "short": "The Global Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
+      "latest": "2026-12-18",
+      "count": 50
+    },
+    {
+      "key": "marketread",
+      "name": "The Opening Bell",
+      "short": "The Opening Bell",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
+      "latest": "2026-12-18",
+      "count": 47
+    },
+    {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
+      "latest": "2026-12-18",
+      "count": 52
+    },
+    {
+      "key": "morningread",
+      "name": "The Morning Read",
+      "short": "The Morning Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
+      "latest": "2026-12-18",
+      "count": 54
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-18",
+      "count": 42
+    },
+    {
+      "key": "airead",
+      "name": "The Tech Read",
+      "short": "The Tech Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
+      "latest": "2026-12-18",
+      "count": 46
+    },
+    {
+      "key": "tvinsider",
+      "name": "Primetime TV",
+      "short": "Primetime TV",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/5jXIg7zndmpXNrGRF3s68O",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1796513531960-b25edb12975e6.jpg",
+      "latest": "2026-12-18",
+      "count": 13
+    },
+    {
+      "key": "nyread",
+      "name": "The New York Read",
+      "short": "The New York Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
+      "latest": "2026-12-18",
+      "count": 26
     },
     {
       "key": "waiverwire",
@@ -68,22 +196,6 @@
       "count": 54
     },
     {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-17",
-      "count": 41
-    },
-    {
       "key": "polymath",
       "name": "The Eclectic Polymath Podcast",
       "short": "Eclectic Polymath",
@@ -98,102 +210,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
       "latest": "2026-12-17",
       "count": 318
-    },
-    {
-      "key": "airead",
-      "name": "The Tech Read",
-      "short": "The Tech Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0p46JOERBiE9vjed6Pt68I",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-      "latest": "2026-12-17",
-      "count": 45
-    },
-    {
-      "key": "nyread",
-      "name": "The New York Read",
-      "short": "The New York Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
-      "latest": "2026-12-17",
-      "count": 25
-    },
-    {
-      "key": "marketread",
-      "name": "The Opening Bell",
-      "short": "The Opening Bell",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-      "latest": "2026-12-17",
-      "count": 46
-    },
-    {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-      "latest": "2026-12-17",
-      "count": 51
-    },
-    {
-      "key": "morningread",
-      "name": "The Morning Read",
-      "short": "The Morning Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-      "latest": "2026-12-17",
-      "count": 53
-    },
-    {
-      "key": "globalread",
-      "name": "The Global Read",
-      "short": "The Global Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-      "latest": "2026-12-17",
-      "count": 49
     },
     {
       "key": "fastbreak",
@@ -271,7 +287,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-16",
       "count": 4
     },
@@ -402,22 +418,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47239161/47239161-1796750236530-c72ce562d0ab48.jpg",
       "latest": "2026-12-11",
       "count": 4
-    },
-    {
-      "key": "tvinsider",
-      "name": "Primetime TV",
-      "short": "Primetime TV",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/5jXIg7zndmpXNrGRF3s68O",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1796513531960-b25edb12975e6.jpg",
-      "latest": "2026-12-11",
-      "count": 12
     },
     {
       "key": "harlem",
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -599,6 +599,78 @@
     }
   ],
   "latest": [
+    {
+      "show": "globalread",
+      "show_name": "The Global Read",
+      "kind": "episode",
+      "title": "Iran Hits Eight Oil Tankers in One Day | Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/5RP3QBMe1MqzFgpp2lArGJ",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797601804870-aba4220d2565c.jpg"
+    },
+    {
+      "show": "marketread",
+      "show_name": "The Opening Bell",
+      "kind": "episode",
+      "title": "Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/3xBmgMUCsHECmJbBe3aQyn",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797601410373-fe43ec6b80f0c8.jpg"
+    },
+    {
+      "show": "ladaily",
+      "show_name": "The LA Daily",
+      "kind": "episode",
+      "title": "Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/236md5rg1bQkOatSpE7vIf",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797601166435-fc14a197bf892.jpg"
+    },
+    {
+      "show": "morningread",
+      "show_name": "The Morning Read",
+      "kind": "episode",
+      "title": "Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/1dYNj3ce1uBwtZPNophjV3",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797600719527-eb2b446c4c9978.jpg"
+    },
+    {
+      "show": "politicalread",
+      "show_name": "The Political Read",
+      "kind": "episode",
+      "title": "Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/4ILf8yEC5VbuRM7SDXiFcY",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797599088028-81bbd835dfcbf8.jpg"
+    },
+    {
+      "show": "airead",
+      "show_name": "The Tech Read",
+      "kind": "episode",
+      "title": "Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/26rg5LqwRY52g5EfElPmBJ",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797596705409-754a95da47111.jpg"
+    },
+    {
+      "show": "tvinsider",
+      "show_name": "Primetime TV",
+      "kind": "episode",
+      "title": "Peacock Orders Eddie Murphy's 'The Chairman' and Replaces Its Showrunner Before Filming | Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/3OpNfgn8PCfCjsJXWFYFN1",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105371/47105371-1797595063588-794bbea4bc5e2.jpg"
+    },
+    {
+      "show": "nyread",
+      "show_name": "The New York Read",
+      "kind": "episode",
+      "title": "Friday, December 18, 2026",
+      "date": "2026-12-18",
+      "url": "https://open.spotify.com/episode/3s0lMA7sENrax3WX7mS8gx",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797593549992-f61ad9539959d8.jpg"
+    },
     {
       "show": "waiverwire",
       "show_name": "The Waiver Wire",
@@ -634,78 +706,6 @@
       "date": "2026-12-17",
       "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/26-Rio-de-Janeiro-How-Geography-Created-a-Myth-English-e3ufdmu",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1797525239815-d3ceb77403afa8.jpg"
-    },
-    {
-      "show": "politicalread",
-      "show_name": "The Political Read",
-      "kind": "episode",
-      "title": "Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/7LKLul98REf9IxQwczdt8b",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797513622257-767b070b296b5.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#320 Bianca Censori: How an Architect Made Her Own Body the Work",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/69I3IKDKBJGgxfK7vFbLxT",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797512365669-51b9d21aec92d8.jpg"
-    },
-    {
-      "show": "airead",
-      "show_name": "The Tech Read",
-      "kind": "episode",
-      "title": "Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/0ptx9m8W2rW90KrZ8eBJVw",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797511708008-2e715b48f1341.jpg"
-    },
-    {
-      "show": "nyread",
-      "show_name": "The New York Read",
-      "kind": "episode",
-      "title": "Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/16N7mHtk46WTK43jMYcz9p",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797507985211-69674f1a85b798.jpg"
-    },
-    {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
-      "kind": "episode",
-      "title": "Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/0OYkVjF0KXES75tPblN7BO",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797507594627-8f873ba16e93a.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/7uhXeexR1rSsa5da6ycsAi",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797504830515-4cefe4fc8e8da.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/4Lp5vMNDNIgMHNKfaxr7eB",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797503873237-b67eadbf4d5a78.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Philippine Senate Removes Vice President Sara Duterte | Thursday, December 17, 2026",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/196EDJBTabNGgD5M2mZLhQ",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797503853805-9a58392a6d70c.jpg"
     }
   ]
 }
