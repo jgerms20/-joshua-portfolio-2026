@@ -1,9 +1,25 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-18T05:58:31Z",
+  "updated": "2026-12-19T05:47:10Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
+    {
+      "title": "#321 Yeezy the Design Company: How Did a Studio That Made Clothes End Up Redesigning Houses, Devices, and Whole Cities?",
+      "date": "2026-12-19",
+      "url": "https://open.spotify.com/episode/7Mm7j7f5HvF8dgsG7idx7e",
+      "description": "Yeezy was never only a clothing label, and this episode treats it as a design operation and a design worldview: a studio that kept reaching past garments into products, buildings, and systems. From DONDA, the creative studio Ye founded,…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797638687779-2f37554ffb6e4.jpg",
+      "duration": "53 min"
+    },
+    {
+      "title": "#320 Bianca Censori: How an Architect Made Her Own Body the Work",
+      "date": "2026-12-17",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/320-Bianca-Censori-How-an-Architect-Made-Her-Own-Body-the-Work-e3ueui6",
+      "description": "Bianca Censori holds a master's degree in architecture from the University of Melbourne, founded a jewelry label at eighteen, and rose to head of architecture at Yeezy — yet for years the world processed her as a photograph beside a…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797512365669-51b9d21aec92d8.jpg",
+      "duration": "45 min"
+    },
     {
       "title": "#320 Bianca Censori: How an Architect Made Her Own Body the Work",
       "date": "2026-12-17",
@@ -83,22 +99,6 @@
       "description": "Zendaya and Law Roach have been building one image together since 2011, when she was a 14-year-old Disney star and he was a Chicago vintage dealer new to styling. This episode traces how that partnership turned fashion history into a…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797255782572-bfcfbe63b5388.jpg",
       "duration": "53 min"
-    },
-    {
-      "title": "#311 Culver City: The Planned City That Recruited Hollywood's Studios and Grew Up Around Them",
-      "date": "2026-12-14",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/311-Culver-City-The-Planned-City-That-Recruited-Hollywoods-Studios-and-Grew-Up-Around-Them-e3u7gaa",
-      "description": "In July 1913, real-estate salesman Harry Culver stood before investors at the California Club and announced a city on 93 acres of barley fields, halfway between downtown Los Angeles and Venice. The pitch was balance: a \"Home City\" of…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797559303311-6d72458e72541.jpg",
-      "duration": "44 min"
-    },
-    {
-      "title": "#314 Raman's First Seven: The Women Who Will Run Los Angeles City Hall",
-      "date": "2026-12-12",
-      "url": "https://open.spotify.com/episode/1Y2ITx88u8DwUSzhVA4CFl",
-      "description": "Mayor-elect Nithya Raman stood at City Hall on December 11, 2026, and introduced the first seven senior leaders of her administration. All seven are women. Together they will run her office, shape her policy agenda, and lead Los Angeles…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797111650077-c0e040a13612a8.jpg",
-      "duration": "47 min"
     }
   ]
 }
