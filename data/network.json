@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-19T00:45:19Z",
+  "generated_at": "2026-12-19T06:32:26Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,6 +20,38 @@
       "count": 7
     },
     {
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-19",
+      "count": 26
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-19",
+      "count": 45
+    },
+    {
       "key": "polymath",
       "name": "The Eclectic Polymath Podcast",
       "short": "Eclectic Polymath",
@@ -33,7 +65,7 @@
       "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
       "latest": "2026-12-19",
-      "count": 319
+      "count": 323
     },
     {
       "key": "gamecocksdaily",
@@ -258,38 +290,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
       "latest": "2026-12-17",
       "count": 54
-    },
-    {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-17",
-      "count": 44
-    },
-    {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-      "latest": "2026-12-17",
-      "count": 25
     },
     {
       "key": "cutandsew",
@@ -600,12 +600,66 @@
   ],
   "latest": [
     {
+      "show": "celticsdaily",
+      "show_name": "Celtics Daily",
+      "kind": "episode",
+      "title": "Celtics Beat the Jazz 144-129: Tatum's 35 and 28 Threes Bury Utah, Boston Is 20-8 | Friday, December 18, 2026",
+      "date": "2026-12-19",
+      "url": "https://open.spotify.com/episode/7x1Xaw9paI08MS3oOu19Fp",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797656663744-d64824dfba398.jpg"
+    },
+    {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Suggs's Career-High 45 Lifts Orlando in Brooklyn, and Doncic's 42 Leads the Lakers in Minnesota | Friday, December 18, 2026",
+      "date": "2026-12-19",
+      "url": "https://open.spotify.com/episode/2N7PWiXPS7o3pVbg6mhN4I",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797654893395-d4ce68b8e840a.jpg"
+    },
+    {
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
-      "title": "#321 Yeezy the Design Company: How Did a Studio That Made Clothes End Up Redesigning Houses, Devices, and Whole Cities?",
+      "title": "#325 Hollywood’s Golden Age: How the Studios Owned Everything and Made Moviegoing a Weekly Habit",
       "date": "2026-12-19",
-      "url": "https://open.spotify.com/episode/7Mm7j7f5HvF8dgsG7idx7e",
+      "url": "https://open.spotify.com/episode/770txssGpDXwUn0ZMO67yG",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797645095919-58b0ef27fe97b8.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#324 The Dogon Tribe and the Dolphin: What Do We Do With Knowledge We Can Detect but Never Translate?",
+      "date": "2026-12-19",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/324-The-Dogon-Tribe-and-the-Dolphin-What-Do-We-Do-With-Knowledge-We-Can-Detect-but-Never-Translate-e3uii3t",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797644418133-253887ae85d0b.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#323 Claus Luthe: How One Designer Quietly Shaped the BMW E28, E30 and E32",
+      "date": "2026-12-19",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/323-Claus-Luthe-How-One-Designer-Quietly-Shaped-the-BMW-E28--E30-and-E32-e3uihe6",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797643623351-47c813074568a8.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#322 The Aerospace Industry: How a Bicycle Shop Turned Into the Largest IPO in History",
+      "date": "2026-12-19",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/322-The-Aerospace-Industry-How-a-Bicycle-Shop-Turned-Into-the-Largest-IPO-in-History-e3uigaj",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797642244595-b99874539fdd5.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#321 Yeezy: The Design Company: How a Studio That Made Clothes Ended Up Redesigning Houses, Devices, and Whole Cities",
+      "date": "2026-12-19",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/321-Yeezy-The-Design-Company-How-a-Studio-That-Made-Clothes-Ended-Up-Redesigning-Houses--Devices--and-Whole-Cities-e3uid56",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797638687779-2f37554ffb6e4.jpg"
     },
     {
@@ -652,60 +706,6 @@
       "date": "2026-12-18",
       "url": "https://open.spotify.com/episode/5RP3QBMe1MqzFgpp2lArGJ",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797601804870-aba4220d2565c.jpg"
-    },
-    {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
-      "kind": "episode",
-      "title": "Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "url": "https://open.spotify.com/episode/3xBmgMUCsHECmJbBe3aQyn",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797601410373-fe43ec6b80f0c8.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "url": "https://open.spotify.com/episode/236md5rg1bQkOatSpE7vIf",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797601166435-fc14a197bf892.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "url": "https://open.spotify.com/episode/1dYNj3ce1uBwtZPNophjV3",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797600719527-eb2b446c4c9978.jpg"
-    },
-    {
-      "show": "politicalread",
-      "show_name": "The Political Read",
-      "kind": "episode",
-      "title": "Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "url": "https://open.spotify.com/episode/4ILf8yEC5VbuRM7SDXiFcY",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797599088028-81bbd835dfcbf8.jpg"
-    },
-    {
-      "show": "airead",
-      "show_name": "The Tech Read",
-      "kind": "episode",
-      "title": "Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "url": "https://open.spotify.com/episode/26rg5LqwRY52g5EfElPmBJ",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797596705409-754a95da47111.jpg"
-    },
-    {
-      "show": "tvinsider",
-      "show_name": "Primetime TV",
-      "kind": "episode",
-      "title": "Peacock Orders Eddie Murphy's 'The Chairman' and Replaces Its Showrunner Before Filming | Friday, December 18, 2026",
-      "date": "2026-12-18",
-      "url": "https://open.spotify.com/episode/3OpNfgn8PCfCjsJXWFYFN1",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105371/47105371-1797595063588-794bbea4bc5e2.jpg"
     }
   ]
 }
