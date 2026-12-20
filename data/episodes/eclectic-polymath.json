@@ -1,13 +1,61 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-19T12:49:43Z",
+  "updated": "2026-12-20T21:58:07Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#329 The Darién Gap: Why a 30,000-Kilometer Highway Stops for 106 Kilometers of Jungle",
+      "date": "2026-12-20",
+      "url": "https://open.spotify.com/episode/515EI7VygEjBgyAMYzXZKR",
+      "description": "A highway runs about 30,000 kilometers from Alaska to the southern tip of Argentina, and it breaks exactly once. At Yaviza, Panama, the pavement ends. About 106 kilometers away at Turbo, Colombia, it starts again. Between them there is no…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797790107541-f9f1828d171978.jpg",
+      "duration": "49 min"
+    },
+    {
+      "title": "#328 Doctor Doom: How the Armored King Who Believes Only He Can Save the World Once Actually Did",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/328-Doctor-Doom-How-the-Armored-King-Who-Believes-Only-He-Can-Save-the-World-Once-Actually-Did-e3ulmmv",
+      "description": "He is the villain who believes only he can save the world — and in the comics, a god once examined that belief, found it completely sincere, and let him pass. How does a man become so certain that his tyranny is humanity's only future?…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789622260-0104bb2359fa28.jpg",
+      "duration": "37 min"
+    },
+    {
+      "title": "#327 American Bikers: How a Posed Photograph Invented the Outlaw America Feared",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/327-American-Bikers-How-a-Posed-Photograph-Invented-the-Outlaw-America-Feared-e3ulm6h",
+      "description": "A man sits on a parked motorcycle in Hollister, California, in July 1947, a beer in each hand, bottles around the wheels. The man standing in the photograph later said the shot was posed. Life magazine ran it anyway, under the headline…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789075440-c8f46e471c2868.jpg",
+      "duration": "1 hr 24 min"
+    },
+    {
+      "title": "#338 The I-10 Corners: How Seven Desert Towns Became the Crossing Points of a Continent",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/338-The-I-10-Corners-How-Seven-Desert-Towns-Became-the-Crossing-Points-of-a-Continent-e3ull8h",
+      "description": "Interstate 10 runs about 2,460 miles from Santa Monica to Jacksonville, and its most important stops are towns almost nobody is driving to. Benson. Willcox. Deming. Las Cruces. El Paso. Sierra Blanca. Van Horn. Why does the continent keep…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788185612-d0fabe10408518.jpg",
+      "duration": "1 hr 1 min"
+    },
+    {
+      "title": "#326 Howard Hughes: How One Mind Treated Every Industry as Editable",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/326-Howard-Hughes-How-One-Mind-Treated-Every-Industry-as-Editable-e3ulle0",
+      "description": "What happens when one mind decides a movie studio, an airline, the speed of flight itself, and an entire city's casinos are all the same kind of problem — editable? That is the company Howard Hughes keeps. On Jimmy Kimmel Live! in October…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788230501-4235ac2282fe58.jpg",
+      "duration": "49 min"
+    },
+    {
+      "title": "#337 Truck Stop Culture: How a Legal Duty to Rest Built a Small Town That Never Closes",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/337-Truck-Stop-Culture-How-a-Legal-Duty-to-Rest-Built-a-Small-Town-That-Never-Closes-e3uli9a",
+      "description": "At three in the morning, on a stretch of Interstate with no town in sight, one building is still lit, staffed, and open, and its lot is full of people asleep in their workplaces. Federal law tells a truck driver exactly when he must stop:…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797783933810-696feac9d62988.jpg",
+      "duration": "42 min"
+    },
+    {
       "title": "#325 Hollywood’s Golden Age: How the Studios Owned Everything and Made Moviegoing a Weekly Habit",
       "date": "2026-12-19",
-      "url": "https://open.spotify.com/episode/770txssGpDXwUn0ZMO67yG",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/325-Hollywoods-Golden-Age-How-the-Studios-Owned-Everything-and-Made-Moviegoing-a-Weekly-Habit-e3uiila",
       "description": "Picture a Friday night in 1938. In a town you have never heard of, almost everyone you know is doing the same thing: walking into the same ornate building, sitting in the same dark, next to the steelworker and the bank manager alike, for…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797645095919-58b0ef27fe97b8.jpg",
       "duration": "56 min"
@@ -45,60 +93,12 @@
       "duration": "53 min"
     },
     {
-      "title": "#321 Yeezy the Design Company: How Did a Studio That Made Clothes End Up Redesigning Houses, Devices, and Whole Cities?",
+      "title": "#325 Hollywood’s Golden Age: How the Studios Owned Everything and Made Moviegoing a Weekly Habit",
       "date": "2026-12-19",
-      "url": "https://open.spotify.com/episode/7Mm7j7f5HvF8dgsG7idx7e",
-      "description": "Yeezy was never only a clothing label, and this episode treats it as a design operation and a design worldview: a studio that kept reaching past garments into products, buildings, and systems. From DONDA, the creative studio Ye founded,…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797638687779-2f37554ffb6e4.jpg",
-      "duration": "53 min"
-    },
-    {
-      "title": "#320 Bianca Censori: How an Architect Made Her Own Body the Work",
-      "date": "2026-12-17",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/320-Bianca-Censori-How-an-Architect-Made-Her-Own-Body-the-Work-e3ueui6",
-      "description": "Bianca Censori holds a master's degree in architecture from the University of Melbourne, founded a jewelry label at eighteen, and rose to head of architecture at Yeezy — yet for years the world processed her as a photograph beside a…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797512365669-51b9d21aec92d8.jpg",
-      "duration": "45 min"
-    },
-    {
-      "title": "#320 Bianca Censori: How an Architect Made Her Own Body the Work",
-      "date": "2026-12-17",
-      "url": "https://open.spotify.com/episode/69I3IKDKBJGgxfK7vFbLxT",
-      "description": "Bianca Censori holds a master's degree in architecture from the University of Melbourne, founded a jewelry label at eighteen, and rose to head of architecture at Yeezy — yet for years the world processed her as a photograph beside a…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797512365669-51b9d21aec92d8.jpg",
-      "duration": "45 min"
-    },
-    {
-      "title": "#319 Orthodox Christianity: Ethiopia and Greece Preserve the Same Roots Through Different Languages, Calendars, and Worship",
-      "date": "2026-12-15",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/319-Orthodox-Christianity-Ethiopia-and-Greece-Preserve-the-Same-Roots-Through-Different-Languages--Calendars--and-Worship-e3u9g3q",
-      "description": "Before dawn in Gondar, priests in white robes carry a covered replica of the Ark of the Covenant through streets filled with singing, drums, and umbrellas held against the morning sun. Months later in Greece, a church goes dark at…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797328116083-a32d4f6ab6e818.jpg",
-      "duration": "46 min"
-    },
-    {
-      "title": "#318 TLC and Its Key Demographic: The Learning Channel Became America's Reality Empire",
-      "date": "2026-12-15",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/318-TLC-and-Its-Key-Demographic-The-Learning-Channel-Became-Americas-Reality-Empire-e3u9ajq",
-      "description": "TLC began in 1972 as a government-backed educational satellite project for Appalachian classrooms and launched to cable homes in 1980 as The Learning Channel. Discovery bought it in 1991 for $12.75 million. In 1998 it dropped its name for…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797320585872-f14391b051dad.jpg",
-      "duration": "44 min"
-    },
-    {
-      "title": "#317 Big-Family Reality TV: America Watched These Children Grow Up on Camera",
-      "date": "2026-12-15",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/317-Big-Family-Reality-TV-America-Watched-These-Children-Grow-Up-on-Camera-e3u94ai",
-      "description": "For more than a decade, some of the most watched families on American television were also some of the largest. On TLC, the Duggars of 19 Kids and Counting and the Gosselins of Jon & Kate Plus 8 and Kate Plus 8 invited cameras into homes…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797310321522-cf0a788dbcb5c8.jpg",
-      "duration": "28 min"
-    },
-    {
-      "title": "#319 Orthodox Christianity: Ethiopia and Greece Preserve the Same Roots Through Different Languages, Calendars, and Worship",
-      "date": "2026-12-15",
-      "url": "https://open.spotify.com/episode/2gWZIDYbmzKjQhf07kNmmG",
-      "description": "Before dawn in Gondar, priests in white robes carry a covered replica of the Ark of the Covenant through streets filled with singing, drums, and umbrellas held against the morning sun. Months later in Greece, a church goes dark at…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797328116083-a32d4f6ab6e818.jpg",
-      "duration": "46 min"
+      "url": "https://open.spotify.com/episode/770txssGpDXwUn0ZMO67yG",
+      "description": "Picture a Friday night in 1938. In a town you have never heard of, almost everyone you know is doing the same thing: walking into the same ornate building, sitting in the same dark, next to the steelworker and the bank manager alike, for…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797645095919-58b0ef27fe97b8.jpg",
+      "duration": "56 min"
     }
   ]
 }
