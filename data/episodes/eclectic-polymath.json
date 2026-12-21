@@ -1,13 +1,77 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-20T21:58:07Z",
+  "updated": "2026-12-21T16:19:52Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#339 America's Landscapes: How the Desert Changes Three Times on One Interstate Drive",
+      "date": "2026-12-21",
+      "url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
+      "description": "Drive Interstate 10 west to east and the desert refuses to stay the same. It changes three times in about 900 miles: first the Mojave, fed mainly by winter rain; then the Sonoran, the only North American desert with two rainy seasons;…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822660825-5cb72a7c188998.jpg",
+      "duration": "56 min"
+    },
+    {
+      "title": "#336 The Super-Producers: How Three Men Who Created Nothing Came to Run Three Entertainment Empires",
+      "date": "2026-12-21",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/336-The-Super-Producers-How-Three-Men-Who-Created-Nothing-Came-to-Run-Three-Entertainment-Empires-e3umlpb",
+      "description": "Three of the biggest properties in entertainment are run by men who did not create them. Kevin Feige created none of Marvel's characters. Jeff Probst did not invent Survivor. Andy Cohen did not create The Real Housewives. For two decades,…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822211490-13790be8c745f.jpg",
+      "duration": "41 min"
+    },
+    {
+      "title": "#335 Phoenix: How a Thousand-Year-Old Canal System Grew Into America's Fifth-Largest City",
+      "date": "2026-12-21",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/335-Phoenix-How-a-Thousand-Year-Old-Canal-System-Grew-Into-Americas-Fifth-Largest-City-e3umkr0",
+      "description": "The busiest water system in Phoenix was surveyed a thousand years ago, by engineers with wooden digging sticks, and the city never replaced it — it re-dug it. Long stretches of the canals that water America's fifth-largest city still…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797821413037-8524bd7fa07b68.jpg",
+      "duration": "1 hr 23 min"
+    },
+    {
+      "title": "#334 Oases: How Water Hides at the Top of a Desert Mountain",
+      "date": "2026-12-21",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/334-Oases-How-Water-Hides-at-the-Top-of-a-Desert-Mountain-e3umel5",
+      "description": "A boy climbs a thumb-shaped desert mountain in Holes expecting rock and thirst — and finds water to drink and a field of wild onions growing at the top. How does water end up at the top of a mountain in the middle of a desert? It turns…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797815116233-c85ee1a7c757a.jpg",
+      "duration": "1 hr 17 min"
+    },
+    {
+      "title": "#333 Native Nations: How the Same Land Produced Foot-Deep Corn, Riders Who Checked Three Empires and Unfarmed Towns",
+      "date": "2026-12-21",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/333-Native-Nations-How-the-Same-Land-Produced-Foot-Deep-Corn--Riders-Who-Checked-Three-Empires-and-Unfarmed-Towns-e3umded",
+      "description": "In the same desert, one people bred corn harvested green in about 60 days because the monsoon window was too short for a normal harvest, while their Hopi neighbors planted blue corn a foot deep to reach winter moisture banked in sand.…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797813810543-68a459ecfc1a9.jpg",
+      "duration": "1 hr 34 min"
+    },
+    {
+      "title": "#332 Holes: How Disney Turned a Kids' Prison Camp Into a Beloved Classic",
+      "date": "2026-12-21",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/332-Holes-How-Disney-Turned-a-Kids-Prison-Camp-Into-a-Beloved-Classic-e3umbf7",
+      "description": "A Disney family film sent its hero to a prison camp, made him dig a five-foot hole every day under a Texas sun, and told children the digging was building his character. Why did that premise feel like wholesome entertainment in 2003, and…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797811922398-7ad9b1c10fb7b.jpg",
+      "duration": "36 min"
+    },
+    {
+      "title": "#331 Wind Turbines: How Danish Schoolteachers Beat NASA to the Modern Turbine",
+      "date": "2026-12-21",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/331-Wind-Turbines-How-Danish-Schoolteachers-Beat-NASA-to-the-Modern-Turbine-e3umb1o",
+      "description": "A turbine rated at three megawatts rarely makes three megawatts. Over a year it delivers roughly a third of the energy its badge promises at full tilt, and that is not a lie and not a failure. It is the clue to a stranger story: who…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797811251614-069f89fc69dbc.jpg",
+      "duration": "55 min"
+    },
+    {
+      "title": "#330 The American Road Trip: How It Became America's Only Vacation and Then Lost Its Monopoly",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/330-The-American-Road-Trip-How-It-Became-Americas-Only-Vacation-and-Then-Lost-Its-Monopoly-e3umab6",
+      "description": "In 1919, a young Dwight D. Eisenhower crossed America at about six miles an hour. His Army convoy needed 62 days to get from Washington to San Francisco, sinking in mud and crawling through Utah dust he called 'one succession of dust,…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797810520134-4cb17f62f16cf8.jpg",
+      "duration": "44 min"
+    },
+    {
       "title": "#329 The Darién Gap: Why a 30,000-Kilometer Highway Stops for 106 Kilometers of Jungle",
       "date": "2026-12-20",
-      "url": "https://open.spotify.com/episode/515EI7VygEjBgyAMYzXZKR",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/329-The-Darin-Gap-Why-a-30-000-Kilometer-Highway-Stops-for-106-Kilometers-of-Jungle-e3ulndm",
       "description": "A highway runs about 30,000 kilometers from Alaska to the southern tip of Argentina, and it breaks exactly once. At Yaviza, Panama, the pavement ends. About 106 kilometers away at Turbo, Colombia, it starts again. Between them there is no…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797790107541-f9f1828d171978.jpg",
       "duration": "49 min"
@@ -35,70 +99,6 @@
       "description": "Interstate 10 runs about 2,460 miles from Santa Monica to Jacksonville, and its most important stops are towns almost nobody is driving to. Benson. Willcox. Deming. Las Cruces. El Paso. Sierra Blanca. Van Horn. Why does the continent keep…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788185612-d0fabe10408518.jpg",
       "duration": "1 hr 1 min"
-    },
-    {
-      "title": "#326 Howard Hughes: How One Mind Treated Every Industry as Editable",
-      "date": "2026-12-20",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/326-Howard-Hughes-How-One-Mind-Treated-Every-Industry-as-Editable-e3ulle0",
-      "description": "What happens when one mind decides a movie studio, an airline, the speed of flight itself, and an entire city's casinos are all the same kind of problem — editable? That is the company Howard Hughes keeps. On Jimmy Kimmel Live! in October…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788230501-4235ac2282fe58.jpg",
-      "duration": "49 min"
-    },
-    {
-      "title": "#337 Truck Stop Culture: How a Legal Duty to Rest Built a Small Town That Never Closes",
-      "date": "2026-12-20",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/337-Truck-Stop-Culture-How-a-Legal-Duty-to-Rest-Built-a-Small-Town-That-Never-Closes-e3uli9a",
-      "description": "At three in the morning, on a stretch of Interstate with no town in sight, one building is still lit, staffed, and open, and its lot is full of people asleep in their workplaces. Federal law tells a truck driver exactly when he must stop:…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797783933810-696feac9d62988.jpg",
-      "duration": "42 min"
-    },
-    {
-      "title": "#325 Hollywood’s Golden Age: How the Studios Owned Everything and Made Moviegoing a Weekly Habit",
-      "date": "2026-12-19",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/325-Hollywoods-Golden-Age-How-the-Studios-Owned-Everything-and-Made-Moviegoing-a-Weekly-Habit-e3uiila",
-      "description": "Picture a Friday night in 1938. In a town you have never heard of, almost everyone you know is doing the same thing: walking into the same ornate building, sitting in the same dark, next to the steelworker and the bank manager alike, for…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797645095919-58b0ef27fe97b8.jpg",
-      "duration": "56 min"
-    },
-    {
-      "title": "#324 The Dogon Tribe and the Dolphin: What Do We Do With Knowledge We Can Detect but Never Translate?",
-      "date": "2026-12-19",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/324-The-Dogon-Tribe-and-the-Dolphin-What-Do-We-Do-With-Knowledge-We-Can-Detect-but-Never-Translate-e3uii3t",
-      "description": "On a cliff in Mali, an elder is said to describe a star no human eye can see: a small, impossibly heavy companion orbiting Sirius on a fifty-year cycle, knowledge his people are said to have held for centuries. In the ocean, a dolphin…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797644418133-253887ae85d0b.jpg",
-      "duration": "48 min"
-    },
-    {
-      "title": "#323 Claus Luthe: How One Designer Quietly Shaped the BMW E28, E30 and E32",
-      "date": "2026-12-19",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/323-Claus-Luthe-How-One-Designer-Quietly-Shaped-the-BMW-E28--E30-and-E32-e3uihe6",
-      "description": "Somewhere in Los Angeles there is a gray BMW with no badges on it. No roundel doing the talking, no model name on the trunk. Just the shape. And the shape is enough, because the man who refined that shape spent a career proving that a car…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797643623351-47c813074568a8.jpg",
-      "duration": "1 hr 5 min"
-    },
-    {
-      "title": "#322 The Aerospace Industry: How a Bicycle Shop Turned Into the Largest IPO in History",
-      "date": "2026-12-19",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/322-The-Aerospace-Industry-How-a-Bicycle-Shop-Turned-Into-the-Largest-IPO-in-History-e3uigaj",
-      "description": "How does a bicycle shop become the largest IPO in history? That is the arc of this episode: an industry born in a Dayton bike shop became the defining force of a century, lost the crown, and in October 2025 came back to claim it. The…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797642244595-b99874539fdd5.jpg",
-      "duration": "58 min"
-    },
-    {
-      "title": "#321 Yeezy: The Design Company: How a Studio That Made Clothes Ended Up Redesigning Houses, Devices, and Whole Cities",
-      "date": "2026-12-19",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/321-Yeezy-The-Design-Company-How-a-Studio-That-Made-Clothes-Ended-Up-Redesigning-Houses--Devices--and-Whole-Cities-e3uid56",
-      "description": "What if Yeezy was never a fashion label at all? What if the clothes were just the first draft of something much bigger: a design company that intended to redesign houses, devices, and whole cities, and got treated like a trespasser for…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797638687779-2f37554ffb6e4.jpg",
-      "duration": "53 min"
-    },
-    {
-      "title": "#325 Hollywood’s Golden Age: How the Studios Owned Everything and Made Moviegoing a Weekly Habit",
-      "date": "2026-12-19",
-      "url": "https://open.spotify.com/episode/770txssGpDXwUn0ZMO67yG",
-      "description": "Picture a Friday night in 1938. In a town you have never heard of, almost everyone you know is doing the same thing: walking into the same ornate building, sitting in the same dark, next to the steelworker and the bank manager alike, for…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797645095919-58b0ef27fe97b8.jpg",
-      "duration": "56 min"
     }
   ]
 }
