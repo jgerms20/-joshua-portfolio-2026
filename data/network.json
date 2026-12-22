@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-21T09:19:40Z",
+  "generated_at": "2026-12-21T19:16:54Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,6 +20,86 @@
       "count": 7
     },
     {
+      "key": "cbbdaily",
+      "name": "Bracketology",
+      "short": "Bracketology",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/70qRlnh5hY1WHBSMNvnPQE",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
+      "latest": "2026-12-21",
+      "count": 6
+    },
+    {
+      "key": "waiverwire",
+      "name": "The Waiver Wire",
+      "short": "The Waiver Wire",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
+      "latest": "2026-12-21",
+      "count": 28
+    },
+    {
+      "key": "columbiaread",
+      "name": "The Columbia Read",
+      "short": "The Columbia Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
+      "latest": "2026-12-21",
+      "count": 18
+    },
+    {
+      "key": "marketread",
+      "name": "The Opening Bell",
+      "short": "The Opening Bell",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
+      "latest": "2026-12-21",
+      "count": 50
+    },
+    {
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-21",
+      "count": 27
+    },
+    {
       "key": "gamecocksdaily",
       "name": "Gamecocks Daily",
       "short": "Gamecocks Daily",
@@ -34,22 +114,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
       "latest": "2026-12-21",
       "count": 33
-    },
-    {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-21",
-      "count": 337
     },
     {
       "key": "coltsdaily",
@@ -82,6 +146,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
       "latest": "2026-12-20",
       "count": 24
+    },
+    {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-20",
+      "count": 337
     },
     {
       "key": "airead",
@@ -146,22 +226,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
       "latest": "2026-12-20",
       "count": 52
-    },
-    {
-      "key": "marketread",
-      "name": "The Opening Bell",
-      "short": "The Opening Bell",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-      "latest": "2026-12-20",
-      "count": 49
     },
     {
       "key": "politicalread",
@@ -276,22 +340,6 @@
       "count": 45
     },
     {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-      "latest": "2026-12-19",
-      "count": 26
-    },
-    {
       "key": "riff",
       "name": "The Jazz Riff",
       "short": "The Jazz Riff",
@@ -324,22 +372,6 @@
       "count": 13
     },
     {
-      "key": "waiverwire",
-      "name": "The Waiver Wire",
-      "short": "The Waiver Wire",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-17",
-      "count": 27
-    },
-    {
       "key": "brazil",
       "name": "God is Brazilian",
       "short": "God is Brazilian",
@@ -370,38 +402,6 @@
       "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-16",
       "count": 4
-    },
-    {
-      "key": "columbiaread",
-      "name": "The Columbia Read",
-      "short": "The Columbia Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-      "latest": "2026-12-16",
-      "count": 17
-    },
-    {
-      "key": "cbbdaily",
-      "name": "Bracketology",
-      "short": "Bracketology",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/70qRlnh5hY1WHBSMNvnPQE",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
-      "latest": "2026-12-14",
-      "count": 5
     },
     {
       "key": "followingthemoney",
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -600,6 +600,51 @@
   ],
   "latest": [
     {
+      "show": "cbbdaily",
+      "show_name": "Bracketology",
+      "kind": "episode",
+      "title": "South Carolina Routs Notre Dame 114-81 in Las Vegas: Virginia Tops UConn at the Garden | Week of December 14, 2026",
+      "date": "2026-12-21",
+      "url": "https://open.spotify.com/episode/5lvm4dJqx7XDZpXugdtYPC",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123691/47123691-1797860765916-05ec8e3c28f1f8.jpg"
+    },
+    {
+      "show": "waiverwire",
+      "show_name": "The Waiver Wire",
+      "kind": "episode",
+      "title": "Young, McMillan and Hubbard Go Nuclear, Gibbs Takes Sunday Night, and St. Brown and Brown Go Down: Week 15 Studs, Duds & News | Monday, December 21, 2026",
+      "date": "2026-12-21",
+      "url": "https://open.spotify.com/episode/37fwtysIzkZf265p9LY2QF",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797860034882-ce77cdc0362c1.jpg"
+    },
+    {
+      "show": "columbiaread",
+      "show_name": "The Columbia Read",
+      "kind": "episode",
+      "title": "Monday, December 21, 2026",
+      "date": "2026-12-21",
+      "url": "https://open.spotify.com/episode/4B9ZZ7TsKgqsLAr9xyNNpE",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1797854238355-b8688992c2f9d8.jpg"
+    },
+    {
+      "show": "marketread",
+      "show_name": "The Opening Bell",
+      "kind": "episode",
+      "title": "Monday, December 21, 2026",
+      "date": "2026-12-21",
+      "url": "https://open.spotify.com/episode/06y8NJubgySMj641WDlgHC",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797852771322-4bca3528e62f1.jpg"
+    },
+    {
+      "show": "celticsdaily",
+      "show_name": "Celtics Daily",
+      "kind": "episode",
+      "title": "Celtics Beat the Pistons 118-115: Tatum's Late Threes Close It Out, Boston Is 21-8 | Sunday, December 20, 2026",
+      "date": "2026-12-21",
+      "url": "https://open.spotify.com/episode/0kTlG1TtuW3yD1H3ZFJ5uk",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797829025348-d0c8f4afaf342.jpg"
+    },
+    {
       "show": "gamecocksdaily",
       "show_name": "Gamecocks Daily",
       "kind": "episode",
@@ -607,78 +652,6 @@
       "date": "2026-12-21",
       "url": "https://open.spotify.com/episode/3NlEeYxZXjlqaVWI82wIXL",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797823293901-896965654ddeb.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#339 America's Landscapes: How the Desert Changes Three Times on One Interstate Drive",
-      "date": "2026-12-21",
-      "url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822660825-5cb72a7c188998.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#336 The Super-Producers: How Three Men Who Created Nothing Came to Run Three Entertainment Empires",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/336-The-Super-Producers-How-Three-Men-Who-Created-Nothing-Came-to-Run-Three-Entertainment-Empires-e3umlpb",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822211490-13790be8c745f.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#335 Phoenix: How a Thousand-Year-Old Canal System Grew Into America's Fifth-Largest City",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/335-Phoenix-How-a-Thousand-Year-Old-Canal-System-Grew-Into-Americas-Fifth-Largest-City-e3umkr0",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797821413037-8524bd7fa07b68.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#334 Oases: How Water Hides at the Top of a Desert Mountain",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/334-Oases-How-Water-Hides-at-the-Top-of-a-Desert-Mountain-e3umel5",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797815116233-c85ee1a7c757a.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#333 Native Nations: How the Same Land Produced Foot-Deep Corn, Riders Who Checked Three Empires and Unfarmed Towns",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/333-Native-Nations-How-the-Same-Land-Produced-Foot-Deep-Corn--Riders-Who-Checked-Three-Empires-and-Unfarmed-Towns-e3umded",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797813810543-68a459ecfc1a9.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#332 Holes: How Disney Turned a Kids' Prison Camp Into a Beloved Classic",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/332-Holes-How-Disney-Turned-a-Kids-Prison-Camp-Into-a-Beloved-Classic-e3umbf7",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797811922398-7ad9b1c10fb7b.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#331 Wind Turbines: How Danish Schoolteachers Beat NASA to the Modern Turbine",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/331-Wind-Turbines-How-Danish-Schoolteachers-Beat-NASA-to-the-Modern-Turbine-e3umb1o",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797811251614-069f89fc69dbc.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#330 The American Road Trip: How It Became America's Only Vacation and Then Lost Its Monopoly",
-      "date": "2026-12-20",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/330-The-American-Road-Trip-How-It-Became-Americas-Only-Vacation-and-Then-Lost-Its-Monopoly-e3umab6",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797810520134-4cb17f62f16cf8.jpg"
     },
     {
       "show": "coltsdaily",
@@ -690,22 +663,49 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797802192149-896f69c00fd9a.jpg"
     },
     {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
+      "show": "coverup",
+      "show_name": "The Cover-Up",
       "kind": "episode",
-      "title": "#329 The Darién Gap: Why a 30,000-Kilometer Highway Stops for 106 Kilometers of Jungle",
+      "title": "Ep. 21 — Flint Water: The Paper Said the Water Was Safe",
       "date": "2026-12-20",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/329-The-Darin-Gap-Why-a-30-000-Kilometer-Highway-Stops-for-106-Kilometers-of-Jungle-e3ulndm",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797790107541-f9f1828d171978.jpg"
+      "url": "https://open.spotify.com/episode/08xjgHufz46U1nZJq2zmdq",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797788975071-1b59b1c2c42e48.jpg"
+    },
+    {
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
+      "kind": "episode",
+      "title": "Perfect Meets Hidalgo Tonight in Vegas: South Carolina Is 14-0, Bowl Week Arrives | Sunday, December 20, 2026",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Perfect-Meets-Hidalgo-Tonight-in-Vegas-South-Carolina-Is-14-0--Bowl-Week-Arrives--Sunday--December-20--2026-e3uli4g",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797783653040-bb29078b8d6ab.jpg"
     },
     {
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
-      "title": "#328 Doctor Doom: How the Armored King Who Believes Only He Can Save the World Once Actually Did",
+      "title": "#339 America's Landscapes: How the Desert Changes Three Times on One Interstate Drive",
       "date": "2026-12-20",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/328-Doctor-Doom-How-the-Armored-King-Who-Believes-Only-He-Can-Save-the-World-Once-Actually-Did-e3ulmmv",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789622260-0104bb2359fa28.jpg"
+      "url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822660825-5cb72a7c188998.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#338 The I-10 Corners: How Seven Desert Towns Became the Crossing Points of a Continent",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/338-The-I-10-Corners-How-Seven-Desert-Towns-Became-the-Crossing-Points-of-a-Continent-e3ull8h",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788185612-d0fabe10408518.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#337 Truck Stop Culture: How a Legal Duty to Rest Built a Small Town That Never Closes",
+      "date": "2026-12-20",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/337-Truck-Stop-Culture-How-a-Legal-Duty-to-Rest-Built-a-Small-Town-That-Never-Closes-e3uli9a",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797783933810-696feac9d62988.jpg"
     }
   ]
 }
