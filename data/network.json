@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-22T22:14:18Z",
+  "generated_at": "2026-12-23T02:39:47Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,20 +20,20 @@
       "count": 7
     },
     {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
+      "key": "globalread",
+      "name": "The Global Read",
+      "short": "The Global Read",
       "kind": "podcast",
       "flagship": false,
       "hosts": [
-        "Joshua German"
+        "AI-generated"
       ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
       "latest": "2026-12-22",
-      "count": 345
+      "count": 54
     },
     {
       "key": "airead",
@@ -63,7 +63,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
       "latest": "2026-12-22",
       "count": 29
     },
@@ -132,6 +132,22 @@
       "count": 58
     },
     {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-22",
+      "count": 344
+    },
+    {
       "key": "fastbreak",
       "name": "The Fast Break",
       "short": "The Fast Break",
@@ -145,7 +161,7 @@
       "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
       "latest": "2026-12-22",
-      "count": 47
+      "count": 48
     },
     {
       "key": "blitz",
@@ -161,7 +177,7 @@
       "url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
       "latest": "2026-12-22",
-      "count": 26
+      "count": 27
     },
     {
       "key": "hollywoodinsider",
@@ -322,22 +338,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
       "latest": "2026-12-20",
       "count": 24
-    },
-    {
-      "key": "globalread",
-      "name": "The Global Read",
-      "short": "The Global Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-      "latest": "2026-12-20",
-      "count": 52
     },
     {
       "key": "cfbdaily",
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -600,13 +600,13 @@
   ],
   "latest": [
     {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
+      "show": "globalread",
+      "show_name": "The Global Read",
       "kind": "episode",
-      "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
+      "title": "UN Council Picks Pollard as Caretaker Leader | Tuesday, December 22, 2026",
       "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg"
+      "url": "https://open.spotify.com/episode/2aJ0tTSv4sS9GeGnVifQ1R",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797941047944-8c97c4df82cde.jpg"
     },
     {
       "show": "airead",
@@ -672,6 +672,15 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797935626666-34bd6040bb7ff8.jpg"
     },
     {
+      "show": "globalread",
+      "show_name": "The Global Read",
+      "kind": "episode",
+      "title": "Houthis Strike Jazan Port, Killing One Worker | Monday, December 21, 2026",
+      "date": "2026-12-22",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Houthis-Strike-Jazan-Port--Killing-One-Worker--Monday--December-21--2026-e3uq6ff",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797935269200-7f0d6f06657c8.jpg"
+    },
+    {
       "show": "morningread",
       "show_name": "The Morning Read",
       "kind": "episode",
@@ -697,15 +706,6 @@
       "date": "2026-12-22",
       "url": "https://open.spotify.com/episode/3GeWkYkmQEuyll9CXXpdAV",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797931992786-881d21c67dbbd.jpg"
-    },
-    {
-      "show": "blitz",
-      "show_name": "The Blitz",
-      "kind": "episode",
-      "title": "DeVito's Game-Winner With Eight Seconds Left: Patriots Stun the Chiefs 23-20 at Arrowhead | Monday, December 21, 2026",
-      "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/4ORds0xIyTBNOtHhqaGWEk",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797931126731-a3816e0e6de958.jpg"
     }
   ]
 }
