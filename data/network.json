@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-23T02:39:47Z",
+  "generated_at": "2026-12-23T10:31:16Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,118 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-12-09",
       "count": 7
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-23",
+      "count": 47
+    },
+    {
+      "key": "cfbdaily",
+      "name": "College Football Daily",
+      "short": "College Football Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1fl00ImvclkYpwWiZzHtna",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
+      "latest": "2026-12-23",
+      "count": 27
+    },
+    {
+      "key": "coverup",
+      "name": "The Cover-Up",
+      "short": "The Cover-Up",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/2bCfclnB7YLUv0gfNNvmhs",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
+      "latest": "2026-12-22",
+      "count": 26
+    },
+    {
+      "key": "coltsdaily",
+      "name": "Colts Daily",
+      "short": "Colts Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
+      "latest": "2026-12-22",
+      "count": 24
+    },
+    {
+      "key": "waiverwire",
+      "name": "The Waiver Wire",
+      "short": "The Waiver Wire",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
+      "latest": "2026-12-22",
+      "count": 29
+    },
+    {
+      "key": "dominatedconvo",
+      "name": "The Zeitgeist",
+      "short": "The Zeitgeist",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
+      "latest": "2026-12-22",
+      "count": 48
+    },
+    {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-22",
+      "count": 345
     },
     {
       "key": "globalread",
@@ -84,22 +196,6 @@
       "count": 51
     },
     {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-22",
-      "count": 46
-    },
-    {
       "key": "ladaily",
       "name": "The LA Daily",
       "short": "The LA Daily",
@@ -130,22 +226,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
       "latest": "2026-12-22",
       "count": 58
-    },
-    {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-22",
-      "count": 344
     },
     {
       "key": "fastbreak",
@@ -212,22 +292,6 @@
       "count": 56
     },
     {
-      "key": "dominatedconvo",
-      "name": "The Zeitgeist",
-      "short": "The Zeitgeist",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/48nwiqvaZCXqEiI1lGhb47",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-      "latest": "2026-12-21",
-      "count": 47
-    },
-    {
       "key": "cbbdaily",
       "name": "Bracketology",
       "short": "Bracketology",
@@ -242,22 +306,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
       "latest": "2026-12-21",
       "count": 6
-    },
-    {
-      "key": "waiverwire",
-      "name": "The Waiver Wire",
-      "short": "The Waiver Wire",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4DZg4aE2C8FF1nV31XWCf6",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-      "latest": "2026-12-21",
-      "count": 28
     },
     {
       "key": "columbiaread",
@@ -308,54 +356,6 @@
       "count": 33
     },
     {
-      "key": "coltsdaily",
-      "name": "Colts Daily",
-      "short": "Colts Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/44iglaK8xQPnHHAVpUAgyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-      "latest": "2026-12-20",
-      "count": 23
-    },
-    {
-      "key": "coverup",
-      "name": "The Cover-Up",
-      "short": "The Cover-Up",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/2bCfclnB7YLUv0gfNNvmhs",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-      "latest": "2026-12-20",
-      "count": 24
-    },
-    {
-      "key": "cfbdaily",
-      "name": "College Football Daily",
-      "short": "College Football Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1fl00ImvclkYpwWiZzHtna",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-      "latest": "2026-12-20",
-      "count": 26
-    },
-    {
       "key": "riff",
       "name": "The Jazz Riff",
       "short": "The Jazz Riff",
@@ -399,7 +399,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-16",
       "count": 4
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -599,6 +599,78 @@
     }
   ],
   "latest": [
+    {
+      "show": "politicalread",
+      "show_name": "The Political Read",
+      "kind": "episode",
+      "title": "Wednesday, December 23, 2026",
+      "date": "2026-12-23",
+      "url": "https://open.spotify.com/episode/7GqYgd0LkBwqVBdQSMiLHM",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798018020954-6e29e451e92e18.jpg"
+    },
+    {
+      "show": "cfbdaily",
+      "show_name": "College Football Daily",
+      "kind": "episode",
+      "title": "Unbeaten Utah Is an Underdog, Georgia Is Odds-On, and the Quarterfinals Are Set | Tuesday, December 22, 2026",
+      "date": "2026-12-23",
+      "url": "https://open.spotify.com/episode/6YCTwTaWVG14kVIxDysG9P",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798009152408-69fc4d8bf14f38.jpg"
+    },
+    {
+      "show": "coverup",
+      "show_name": "The Cover-Up",
+      "kind": "episode",
+      "title": "Cover-Ups to Watch — December 22, 2026: Congress Overrode the Veto and the Lawsuits Began",
+      "date": "2026-12-22",
+      "url": "https://open.spotify.com/episode/6nPmFRnJfrOE3kWZsiwZlb",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797981391596-73dcc440dcf768.jpg"
+    },
+    {
+      "show": "coltsdaily",
+      "show_name": "Colts Daily",
+      "kind": "episode",
+      "title": "Eliminated and Auditioning: Allen and Stewart May Be Done, Indianapolis Is 4-10 | Tuesday, December 22, 2026",
+      "date": "2026-12-22",
+      "url": "https://open.spotify.com/episode/3H5RmtHCuoYHmhWTztSJnY",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797980766020-af1e30168564c8.jpg"
+    },
+    {
+      "show": "waiverwire",
+      "show_name": "The Waiver Wire",
+      "kind": "episode",
+      "title": "DeVito Stuns the Chiefs at the Gun, and Emanuel Wilson Tops the Week 16 Waiver Board | Tuesday, December 22, 2026",
+      "date": "2026-12-22",
+      "url": "https://open.spotify.com/episode/6dKdbWDyJ4BQ8LrBn5lEx9",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797979949452-57dbf9af6f9158.jpg"
+    },
+    {
+      "show": "dominatedconvo",
+      "show_name": "The Zeitgeist",
+      "kind": "episode",
+      "title": "Lauren Boebert Resigns From Congress 13 Days Early | Tuesday, December 22, 2026",
+      "date": "2026-12-22",
+      "url": "https://open.spotify.com/episode/6nts09Wsp2rT74lVNAqAHL",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797979229771-7e7a451024e7a8.jpg"
+    },
+    {
+      "show": "coverup",
+      "show_name": "The Cover-Up",
+      "kind": "episode",
+      "title": "Ep. 22 — The Keating Five: The Meeting Was the Message",
+      "date": "2026-12-22",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--22--The-Keating-Five-The-Meeting-Was-the-Message-e3urhn0",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797978127251-13d0526445f618.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
+      "date": "2026-12-22",
+      "url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg"
+    },
     {
       "show": "globalread",
       "show_name": "The Global Read",
@@ -634,78 +706,6 @@
       "date": "2026-12-22",
       "url": "https://open.spotify.com/episode/0BLxILVruIhZSt7WRfLxSd",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797939182675-dc4ab573cf3608.jpg"
-    },
-    {
-      "show": "politicalread",
-      "show_name": "The Political Read",
-      "kind": "episode",
-      "title": "Tuesday, December 22, 2026",
-      "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/5m8IzzCpzDNj0FYvEI9M1n",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797935961672-f12ddd261ae128.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Monday, December 21, 2026",
-      "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/5ntOZ0cg3L4HwVMyRE3Exb",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797936098155-16d44b22b8b218.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Tuesday, December 22, 2026",
-      "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/6BZfWaYYteD2uoaJ9Nz3uW",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797935730982-9a1ed63173fda8.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Tuesday, December 22, 2026",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Tuesday--December-22--2026-e3uq6ko",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797935626666-34bd6040bb7ff8.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Houthis Strike Jazan Port, Killing One Worker | Monday, December 21, 2026",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Houthis-Strike-Jazan-Port--Killing-One-Worker--Monday--December-21--2026-e3uq6ff",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797935269200-7f0d6f06657c8.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Monday, December 21, 2026",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Monday--December-21--2026-e3uq5qp",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797934437282-8ddaaafdc2bed8.jpg"
-    },
-    {
-      "show": "polymath",
-      "show_name": "Eclectic Polymath",
-      "kind": "episode",
-      "title": "#346 The Lost Colony of Roanoke: Why the Only Clue Was a Single Carved Word",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/346-The-Lost-Colony-of-Roanoke-Why-the-Only-Clue-Was-a-Single-Carved-Word-e3uq597",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg"
-    },
-    {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
-      "kind": "episode",
-      "title": "Doncic's 39 Lifts the Lakers Past Indiana for a Fifth Straight Win, and Booker's 40 Leads Phoenix in Minnesota | Monday, December 21, 2026",
-      "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/3GeWkYkmQEuyll9CXXpdAV",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797931992786-881d21c67dbbd.jpg"
     }
   ]
 }

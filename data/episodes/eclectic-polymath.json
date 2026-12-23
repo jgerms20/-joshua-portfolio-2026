@@ -1,17 +1,9 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-23T06:38:37Z",
+  "updated": "2026-12-23T14:27:01Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
-    {
-      "title": "#346 The Lost Colony of Roanoke: Why the Only Clue Was a Single Carved Word",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/346-The-Lost-Colony-of-Roanoke-Why-the-Only-Clue-Was-a-Single-Carved-Word-e3uq597",
-      "description": "One word was carved five feet up a gatepost: CROATOAN. No cross above it — and that missing cross, by the code the colonists agreed with their governor before he sailed, meant they had not left in distress. So why did nobody sail the…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg",
-      "duration": "1 hr 2 min"
-    },
     {
       "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
       "date": "2026-12-22",
@@ -19,6 +11,14 @@
       "description": "A costume designer told a fashion magazine that a movie emperor's fifty-pound robe was inspired by a design she saw the Dalai Lama wear — and within days the film's Beijing premiere was cancelled, the studio's China arm had apologized for…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg",
       "duration": "50 min"
+    },
+    {
+      "title": "#346 The Lost Colony of Roanoke: Why the Only Clue Was a Single Carved Word",
+      "date": "2026-12-22",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/346-The-Lost-Colony-of-Roanoke-Why-the-Only-Clue-Was-a-Single-Carved-Word-e3uq597",
+      "description": "One word was carved five feet up a gatepost: CROATOAN. No cross above it — and that missing cross, by the code the colonists agreed with their governor before he sailed, meant they had not left in distress. So why did nobody sail the…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg",
+      "duration": "1 hr 2 min"
     },
     {
       "title": "#345 Freudian Slips: How the Mind Tells the Truth Out Loud",
