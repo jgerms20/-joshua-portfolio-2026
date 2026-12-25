@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-25T06:32:35Z",
+  "generated_at": "2026-12-25T14:58:04Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,6 +20,22 @@
       "count": 7
     },
     {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-25",
+      "count": 350
+    },
+    {
       "key": "blitz",
       "name": "The Blitz",
       "short": "The Blitz",
@@ -36,22 +52,6 @@
       "count": 28
     },
     {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-25",
-      "count": 349
-    },
-    {
       "key": "nyread",
       "name": "The New York Read",
       "short": "The New York Read",
@@ -66,22 +66,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
       "latest": "2026-12-24",
       "count": 31
-    },
-    {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-24",
-      "count": 48
     },
     {
       "key": "ladaily",
@@ -207,7 +191,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -322,6 +306,22 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
       "latest": "2026-12-23",
       "count": 22
+    },
+    {
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-23",
+      "count": 47
     },
     {
       "key": "cfbdaily",
@@ -600,6 +600,15 @@
   ],
   "latest": [
     {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
+      "date": "2026-12-25",
+      "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg"
+    },
+    {
       "show": "blitz",
       "show_name": "The Blitz",
       "kind": "episode",
@@ -614,7 +623,7 @@
       "kind": "episode",
       "title": "#352 Baltimore: How the Port That Wrote the Anthem Kept Reinventing What It Sells the World",
       "date": "2026-12-25",
-      "url": "https://open.spotify.com/episode/3nhSnfMiXWtrbhzPEZW4bz",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/352-Baltimore-How-the-Port-That-Wrote-the-Anthem-Kept-Reinventing-What-It-Sells-the-World-e3v03cd",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798163949972-9f06e425240d78.jpg"
     },
     {
@@ -654,21 +663,12 @@
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798145834467-2551af597e4cd.jpg"
     },
     {
-      "show": "politicalread",
-      "show_name": "The Political Read",
-      "kind": "episode",
-      "title": "Thursday, December 24, 2026",
-      "date": "2026-12-24",
-      "url": "https://open.spotify.com/episode/7xNHKYwJkNpEX6M5zIhR9O",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798145715926-51613a06107828.jpg"
-    },
-    {
       "show": "ladaily",
       "show_name": "The LA Daily",
       "kind": "episode",
       "title": "Thursday, December 24, 2026",
       "date": "2026-12-24",
-      "url": "https://open.spotify.com/episode/6A26XniMPkIfa0p0lkAj2C",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Thursday--December-24--2026-e3uvl1v",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798145593870-f8f464cfeda1d.jpg"
     },
     {
@@ -686,7 +686,7 @@
       "kind": "episode",
       "title": "Thursday, December 24, 2026",
       "date": "2026-12-24",
-      "url": "https://open.spotify.com/episode/3MuR02hNx6Z1fgboaFbpuw",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Thursday--December-24--2026-e3uvkkc",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798144868936-78da6d23d41f18.jpg"
     },
     {
@@ -704,7 +704,7 @@
       "kind": "episode",
       "title": "A Paris-Era Record 98, While No. 1 Stays Perfect: South Carolina Is 11-2 | Wednesday, December 23, 2026",
       "date": "2026-12-24",
-      "url": "https://open.spotify.com/episode/1eIyM7ryvW2nCziX9KVaVF",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/A-Paris-Era-Record-98--While-No--1-Stays-Perfect-South-Carolina-Is-11-2--Wednesday--December-23--2026-e3uvkem",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798144577161-e5457338860ba8.jpg"
     }
   ]

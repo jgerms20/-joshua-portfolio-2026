@@ -1,13 +1,21 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-25T07:06:48Z",
+  "updated": "2026-12-25T19:04:45Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
+      "date": "2026-12-25",
+      "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+      "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
+      "duration": "52 min"
+    },
+    {
       "title": "#352 Baltimore: How the Port That Wrote the Anthem Kept Reinventing What It Sells the World",
       "date": "2026-12-25",
-      "url": "https://open.spotify.com/episode/3nhSnfMiXWtrbhzPEZW4bz",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/352-Baltimore-How-the-Port-That-Wrote-the-Anthem-Kept-Reinventing-What-It-Sells-the-World-e3v03cd",
       "description": "It starts with a sign: twelve orange letters over the harbor, lit since 1951, spelling Domino Sugars above a working refinery — one of the last real factories on a waterfront that now mostly performs being a port. Baltimore has reinvented…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798163949972-9f06e425240d78.jpg",
       "duration": "45 min"
@@ -26,7 +34,7 @@
       "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/349-LeBron-James-How-He-Borrowed-300-Million-From-His-Own-Future-e3v01sb",
       "description": "In December 2026, Nike terminated a lifetime contract for the first time — Kevin Durant's, over an investment in a youth basketball league. Within a day, LeBron James was reported to be stepping back from the same league. Then an older…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798162058741-5e197003b0b8.jpg",
-      "duration": "14 min"
+      "duration": "58 min"
     },
     {
       "title": "#348 US State Flags: How a Paper Seal Became the Flag Over Your Statehouse",
@@ -35,6 +43,14 @@
       "description": "Fifty states fly fifty flags — and from across a parking lot, you could pick out maybe five. California's bear. Texas's lone star. Maryland's medieval checkerboard. South Carolina's palmetto. The rest blur into the same blue rectangle…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798161667480-f0a17009df804.jpg",
       "duration": "1 hr 17 min"
+    },
+    {
+      "title": "#352 Baltimore: How the Port That Wrote the Anthem Kept Reinventing What It Sells the World",
+      "date": "2026-12-25",
+      "url": "https://open.spotify.com/episode/3nhSnfMiXWtrbhzPEZW4bz",
+      "description": "It starts with a sign: twelve orange letters over the harbor, lit since 1951, spelling Domino Sugars above a working refinery — one of the last real factories on a waterfront that now mostly performs being a port. Baltimore has reinvented…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798163949972-9f06e425240d78.jpg",
+      "duration": "45 min"
     },
     {
       "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
@@ -83,22 +99,6 @@
       "description": "Two of the ten largest cities in America stand thirty miles apart, share an airport, a labor market, and a nickname, and have never once voted on becoming one city. Dallas, 1.33 million people, was a trader's bet on a river crossing. Fort…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885741268-6cffd496551d78.jpg",
       "duration": "1 hr 0 min"
-    },
-    {
-      "title": "#342 Texas: How a Crack in the Ground Decided Where Two-Thirds of Texas Would Live",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/342-Texas-How-a-Crack-in-the-Ground-Decided-Where-Two-Thirds-of-Texas-Would-Live-e3uoujt",
-      "description": "From an airplane at night, Texas explains itself: hours of darkness, then a hundred miles of light that does not stop. Two out of every three Texans live inside one triangle of cities, on about a tenth of the state's land, while a western…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885055409-76ccb9a9867fd.jpg",
-      "duration": "1 hr 11 min"
-    },
-    {
-      "title": "#341 Masonic Lodges: How a Stonemasons' Guild Became the Most Suspected Institution in America",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/341-Masonic-Lodges-How-a-Stonemasons-Guild-Became-the-Most-Suspected-Institution-in-America-e3uotvq",
-      "description": "On almost every older street in America there is a plain brick building with a faded sign, dark windows, and an empty lot, and almost nobody walking past it can say what happens inside. Does anybody still meet in there? This episode opens…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797884404970-8d8d7ef684c3d8.jpg",
-      "duration": "46 min"
     }
   ]
 }
