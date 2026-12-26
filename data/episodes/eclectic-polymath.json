@@ -1,6 +1,6 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-25T19:04:45Z",
+  "updated": "2026-12-26T06:47:08Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
@@ -21,11 +21,11 @@
       "duration": "45 min"
     },
     {
-      "title": "#351 Alpha Phi Alpha: How Seven Students at Cornell Built a Network That Built a Monument to King",
+      "title": "#351 Alpha Phi Alpha: How Seven Students at Cornell Built a Network of Brothers",
       "date": "2026-12-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/351-Alpha-Phi-Alpha-How-Seven-Students-at-Cornell-Built-a-Network-That-Built-a-Monument-to-King-e3v026u",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/351-Alpha-Phi-Alpha-How-Seven-Students-at-Cornell-Built-a-Network-of-Brothers-e3v026u",
       "description": "On the National Mall in Washington stands a thirty-foot granite statue of Martin Luther King Jr. — the first memorial there to a man who was never president. It exists because his fraternity decided it should. This is the story of Alpha…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798162450458-a29be7061bdae8.jpg",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798216217080-9574801bf644c8.jpg",
       "duration": "56 min"
     },
     {
@@ -43,6 +43,14 @@
       "description": "Fifty states fly fifty flags — and from across a parking lot, you could pick out maybe five. California's bear. Texas's lone star. Maryland's medieval checkerboard. South Carolina's palmetto. The rest blur into the same blue rectangle…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798161667480-f0a17009df804.jpg",
       "duration": "1 hr 17 min"
+    },
+    {
+      "title": "#351 Alpha Phi Alpha: How Seven Students at Cornell Built a Network That Built a Monument to King",
+      "date": "2026-12-25",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/351-Alpha-Phi-Alpha-How-Seven-Students-at-Cornell-Built-a-Network-That-Built-a-Monument-to-King-e3v026u",
+      "description": "On the National Mall in Washington stands a thirty-foot granite statue of Martin Luther King Jr. — the first memorial there to a man who was never president. It exists because his fraternity decided it should. This is the story of Alpha…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798162450458-a29be7061bdae8.jpg",
+      "duration": "56 min"
     },
     {
       "title": "#352 Baltimore: How the Port That Wrote the Anthem Kept Reinventing What It Sells the World",
@@ -91,14 +99,6 @@
       "description": "Drive across Arkansas and you will see rice fields, chicken trucks, and pine forest — and you will miss the state's biggest export entirely. It is not rice, and it is not chicken. It is finished business jets, flown in unfinished from…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886265848-cf3ab85abe33c.jpg",
       "duration": "1 hr 17 min"
-    },
-    {
-      "title": "#343 Dallas and Fort Worth: Why Two of America's Ten Largest Cities Never Became One",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/343-Dallas-and-Fort-Worth-Why-Two-of-Americas-Ten-Largest-Cities-Never-Became-One-e3uova2",
-      "description": "Two of the ten largest cities in America stand thirty miles apart, share an airport, a labor market, and a nickname, and have never once voted on becoming one city. Dallas, 1.33 million people, was a trader's bet on a river crossing. Fort…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885741268-6cffd496551d78.jpg",
-      "duration": "1 hr 0 min"
     }
   ]
 }
