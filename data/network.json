@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-27T06:06:19Z",
+  "generated_at": "2026-12-27T13:42:44Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,70 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-12-09",
       "count": 7
+    },
+    {
+      "key": "coverup",
+      "name": "The Cover-Up",
+      "short": "The Cover-Up",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/2bCfclnB7YLUv0gfNNvmhs",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
+      "latest": "2026-12-27",
+      "count": 27
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-27",
+      "count": 52
+    },
+    {
+      "key": "hollywoodinsider",
+      "name": "The Business of Hollywood",
+      "short": "The Business of Hollywood",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
+      "latest": "2026-12-27",
+      "count": 24
+    },
+    {
+      "key": "nyread",
+      "name": "The New York Read",
+      "short": "The New York Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
+      "latest": "2026-12-27",
+      "count": 33
     },
     {
       "key": "airead",
@@ -132,22 +196,6 @@
       "count": 30
     },
     {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-27",
-      "count": 51
-    },
-    {
       "key": "cfbdaily",
       "name": "College Football Daily",
       "short": "College Football Daily",
@@ -228,22 +276,6 @@
       "count": 20
     },
     {
-      "key": "hollywoodinsider",
-      "name": "The Business of Hollywood",
-      "short": "The Business of Hollywood",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-      "latest": "2026-12-25",
-      "count": 23
-    },
-    {
       "key": "tvinsider",
       "name": "Primetime TV",
       "short": "Primetime TV",
@@ -258,22 +290,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1796513531960-b25edb12975e6.jpg",
       "latest": "2026-12-25",
       "count": 14
-    },
-    {
-      "key": "nyread",
-      "name": "The New York Read",
-      "short": "The New York Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
-      "latest": "2026-12-25",
-      "count": 32
     },
     {
       "key": "riff",
@@ -367,7 +383,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -386,22 +402,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
       "latest": "2026-12-24",
       "count": 58
-    },
-    {
-      "key": "coverup",
-      "name": "The Cover-Up",
-      "short": "The Cover-Up",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/2bCfclnB7YLUv0gfNNvmhs",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-      "latest": "2026-12-22",
-      "count": 26
     },
     {
       "key": "cbbdaily",
@@ -600,12 +600,48 @@
   ],
   "latest": [
     {
+      "show": "coverup",
+      "show_name": "The Cover-Up",
+      "kind": "episode",
+      "title": "Cover-Ups to Watch — December 26, 2026: DOJ Answered the Deadline With a Reading Room",
+      "date": "2026-12-27",
+      "url": "https://open.spotify.com/episode/1oH7zNxryMWWoobNgkkTYY",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1798359027424-7ce1ce0587952.jpg"
+    },
+    {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Flagg's 41 and 15 Assists Lead Dallas Past Phoenix, and Reid's 31 Lifts Charlotte in Atlanta | Saturday, December 26, 2026",
+      "date": "2026-12-27",
+      "url": "https://open.spotify.com/episode/6cSEuglTQ3k9cweb9eWqBn",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798358244665-5fecde011a3af.jpg"
+    },
+    {
+      "show": "hollywoodinsider",
+      "show_name": "The Business of Hollywood",
+      "kind": "episode",
+      "title": "The Movie Amazon Made About OpenAI, Then Would Not Release | Saturday, December 26, 2026",
+      "date": "2026-12-27",
+      "url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798351580621-f38215a64cde7.jpg"
+    },
+    {
+      "show": "nyread",
+      "show_name": "The New York Read",
+      "kind": "episode",
+      "title": "Saturday, December 26, 2026",
+      "date": "2026-12-27",
+      "url": "https://open.spotify.com/episode/7Cqm93DcqcyebiAvMp2Hgp",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798351564686-d59b84f4b67b38.jpg"
+    },
+    {
       "show": "airead",
       "show_name": "The Tech Read",
       "kind": "episode",
       "title": "Saturday, December 26, 2026",
       "date": "2026-12-27",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--December-26--2026-e3v4oe0",
+      "url": "https://open.spotify.com/episode/2xA2deWDSrgoMzXrZ8drSI",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798351299809-85c15776ae2018.jpg"
     },
     {
@@ -668,44 +704,8 @@
       "kind": "episode",
       "title": "Wembanyama's 41 Lifts the Spurs Past the Knicks in the Finals Rematch, and LeBron's 76ers Rout the Lakers in His LA Return | Friday, December 25, 2026",
       "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/2xQ0EGgtMnicirI0uCzksR",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Wembanyamas-41-Lifts-the-Spurs-Past-the-Knicks-in-the-Finals-Rematch--and-LeBrons-76ers-Rout-the-Lakers-in-His-LA-Return--Friday--December-25--2026-e3v4l79",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798347837974-ea1058aa646be8.jpg"
-    },
-    {
-      "show": "blitz",
-      "show_name": "The Blitz",
-      "kind": "episode",
-      "title": "Commanders Score 17 Straight to Stun the Vikings: Minnesota's Clinch Waits as Bengals Roll the Colts | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Commanders-Score-17-Straight-to-Stun-the-Vikings-Minnesotas-Clinch-Waits-as-Bengals-Roll-the-Colts--Saturday--December-26--2026-e3v4jjr",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798346208792-b348a03f43ec18.jpg"
-    },
-    {
-      "show": "cfbdaily",
-      "show_name": "College Football Daily",
-      "kind": "episode",
-      "title": "James Madison Makes Sun Belt History at Fenway, the ACC Goes 0-for-3, and UCF Ends Minnesota's Bowl Streak | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/1aPpUwyLCCYLX0isndv3gB",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798345406842-ce4373a1c45318.jpg"
-    },
-    {
-      "show": "coltsdaily",
-      "show_name": "Colts Daily",
-      "kind": "episode",
-      "title": "Five Turnovers Give It Away: Richardson's Meltdown Hands Cincinnati the Game, Indianapolis Is 4-11 | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Five-Turnovers-Give-It-Away-Richardsons-Meltdown-Hands-Cincinnati-the-Game--Indianapolis-Is-4-11--Saturday--December-26--2026-e3v467t",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1798333174673-01800f9b117cc8.jpg"
-    },
-    {
-      "show": "dominatedconvo",
-      "show_name": "The Zeitgeist",
-      "kind": "episode",
-      "title": "Harry Potter Is Back and Boxing Day Belongs to the Rewatch | Saturday, December 26, 2026",
-      "date": "2026-12-26",
-      "url": "https://open.spotify.com/episode/2E8aRQ2kCxak41wDY9JkIc",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798297687027-12298237df6e38.jpg"
     }
   ]
 }
