@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-27T19:00:50Z",
+  "generated_at": "2026-12-28T03:00:38Z",
   "shows": [
     {
       "key": "ccpod",
@@ -34,6 +34,38 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
       "latest": "2026-12-27",
       "count": 27
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-27",
+      "count": 52
+    },
+    {
+      "key": "hollywoodinsider",
+      "name": "The Business of Hollywood",
+      "short": "The Business of Hollywood",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
+      "latest": "2026-12-27",
+      "count": 24
     },
     {
       "key": "airead",
@@ -148,22 +180,6 @@
       "count": 30
     },
     {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-27",
-      "count": 51
-    },
-    {
       "key": "cfbdaily",
       "name": "College Football Daily",
       "short": "College Football Daily",
@@ -242,22 +258,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
       "latest": "2026-12-25",
       "count": 20
-    },
-    {
-      "key": "hollywoodinsider",
-      "name": "The Business of Hollywood",
-      "short": "The Business of Hollywood",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-      "latest": "2026-12-25",
-      "count": 23
     },
     {
       "key": "tvinsider",
@@ -383,7 +383,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -607,6 +607,24 @@
       "date": "2026-12-27",
       "url": "https://open.spotify.com/episode/1oH7zNxryMWWoobNgkkTYY",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1798359027424-7ce1ce0587952.jpg"
+    },
+    {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Flagg's 41 and 15 Assists Lead Dallas Past Phoenix, and Reid's 31 Lifts Charlotte in Atlanta | Saturday, December 26, 2026",
+      "date": "2026-12-27",
+      "url": "https://open.spotify.com/episode/6cSEuglTQ3k9cweb9eWqBn",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798358244665-5fecde011a3af.jpg"
+    },
+    {
+      "show": "hollywoodinsider",
+      "show_name": "The Business of Hollywood",
+      "kind": "episode",
+      "title": "The Movie Amazon Made About OpenAI, Then Would Not Release | Saturday, December 26, 2026",
+      "date": "2026-12-27",
+      "url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798351580621-f38215a64cde7.jpg"
     },
     {
       "show": "airead",
@@ -688,24 +706,6 @@
       "date": "2026-12-27",
       "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Commanders-Score-17-Straight-to-Stun-the-Vikings-Minnesotas-Clinch-Waits-as-Bengals-Roll-the-Colts--Saturday--December-26--2026-e3v4jjr",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798346208792-b348a03f43ec18.jpg"
-    },
-    {
-      "show": "cfbdaily",
-      "show_name": "College Football Daily",
-      "kind": "episode",
-      "title": "James Madison Makes Sun Belt History at Fenway, the ACC Goes 0-for-3, and UCF Ends Minnesota's Bowl Streak | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/1aPpUwyLCCYLX0isndv3gB",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798345406842-ce4373a1c45318.jpg"
-    },
-    {
-      "show": "coltsdaily",
-      "show_name": "Colts Daily",
-      "kind": "episode",
-      "title": "Five Turnovers Give It Away: Richardson's Meltdown Hands Cincinnati the Game, Indianapolis Is 4-11 | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/1tt0x5FclvNw9fjCJGe9Sv",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1798333174673-01800f9b117cc8.jpg"
     }
   ]
 }
