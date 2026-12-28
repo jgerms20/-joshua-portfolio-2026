@@ -1,13 +1,13 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-26T06:47:08Z",
+  "updated": "2026-12-28T23:03:00Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
       "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
       "date": "2026-12-25",
-      "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/353-The-Seven-Veils-How-Kanye-West-and-Bianca-Censori-Turned-Their-Wedding-Into-a-Work-of-Art-e3v19dt",
       "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
       "duration": "52 min"
@@ -43,6 +43,14 @@
       "description": "Fifty states fly fifty flags — and from across a parking lot, you could pick out maybe five. California's bear. Texas's lone star. Maryland's medieval checkerboard. South Carolina's palmetto. The rest blur into the same blue rectangle…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798161667480-f0a17009df804.jpg",
       "duration": "1 hr 17 min"
+    },
+    {
+      "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
+      "date": "2026-12-25",
+      "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+      "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
+      "duration": "52 min"
     },
     {
       "title": "#351 Alpha Phi Alpha: How Seven Students at Cornell Built a Network That Built a Monument to King",
@@ -91,14 +99,6 @@
       "description": "In 1988, George H. W. Bush stood at a podium, summed up seven and a half years beside Ronald Reagan, and heard himself say the one word that could not be said: \"We've had some sex — uh — setbacks.\" One syllable off, live on television.…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886988834-8c26ec682bd9f.jpg",
       "duration": "1 hr 5 min"
-    },
-    {
-      "title": "#344 Arkansas: How One State Split Into a Booming Northwest and an Emptying Delta",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/344-Arkansas-How-One-State-Split-Into-a-Booming-Northwest-and-an-Emptying-Delta-e3uovon",
-      "description": "Drive across Arkansas and you will see rice fields, chicken trucks, and pine forest — and you will miss the state's biggest export entirely. It is not rice, and it is not chicken. It is finished business jets, flown in unfinished from…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886265848-cf3ab85abe33c.jpg",
-      "duration": "1 hr 17 min"
     }
   ]
 }

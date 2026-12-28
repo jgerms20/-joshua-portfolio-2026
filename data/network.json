@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-28T03:00:38Z",
+  "generated_at": "2026-12-28T22:47:13Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,86 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-12-09",
       "count": 7
+    },
+    {
+      "key": "nyread",
+      "name": "The New York Read",
+      "short": "The New York Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
+      "latest": "2026-12-28",
+      "count": 34
+    },
+    {
+      "key": "hollywoodinsider",
+      "name": "The Business of Hollywood",
+      "short": "The Business of Hollywood",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
+      "latest": "2026-12-28",
+      "count": 25
+    },
+    {
+      "key": "columbiaread",
+      "name": "The Columbia Read",
+      "short": "The Columbia Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
+      "latest": "2026-12-28",
+      "count": 21
+    },
+    {
+      "key": "ladaily",
+      "name": "The LA Daily",
+      "short": "The LA Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
+      "latest": "2026-12-28",
+      "count": 61
+    },
+    {
+      "key": "morningread",
+      "name": "The Morning Read",
+      "short": "The Morning Read",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
+      "latest": "2026-12-28",
+      "count": 63
     },
     {
       "key": "coverup",
@@ -50,22 +130,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
       "latest": "2026-12-27",
       "count": 52
-    },
-    {
-      "key": "hollywoodinsider",
-      "name": "The Business of Hollywood",
-      "short": "The Business of Hollywood",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/23w2HgOlsc8OJUyx3z955X",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-      "latest": "2026-12-27",
-      "count": 24
     },
     {
       "key": "airead",
@@ -116,22 +180,6 @@
       "count": 55
     },
     {
-      "key": "ladaily",
-      "name": "The LA Daily",
-      "short": "The LA Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/075sJdyAJA6JNbdZGwnyq0",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-      "latest": "2026-12-27",
-      "count": 60
-    },
-    {
       "key": "globalread",
       "name": "The Global Read",
       "short": "The Global Read",
@@ -146,22 +194,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
       "latest": "2026-12-27",
       "count": 58
-    },
-    {
-      "key": "morningread",
-      "name": "The Morning Read",
-      "short": "The Morning Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-      "latest": "2026-12-27",
-      "count": 62
     },
     {
       "key": "blitz",
@@ -244,22 +276,6 @@
       "count": 29
     },
     {
-      "key": "columbiaread",
-      "name": "The Columbia Read",
-      "short": "The Columbia Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/0dTaZgM38D6shA8x5BTITR",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-      "latest": "2026-12-25",
-      "count": 20
-    },
-    {
       "key": "tvinsider",
       "name": "Primetime TV",
       "short": "Primetime TV",
@@ -274,22 +290,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1796513531960-b25edb12975e6.jpg",
       "latest": "2026-12-25",
       "count": 14
-    },
-    {
-      "key": "nyread",
-      "name": "The New York Read",
-      "short": "The New York Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4VzGjjkSb5y61OjTVInWA1",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
-      "latest": "2026-12-25",
-      "count": 32
     },
     {
       "key": "riff",
@@ -383,7 +383,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -600,6 +600,51 @@
   ],
   "latest": [
     {
+      "show": "nyread",
+      "show_name": "The New York Read",
+      "kind": "episode",
+      "title": "Monday, December 28, 2026",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/50Z99ssyyQOfmvfQmaZaJe",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798475260987-7ad940bfff9188.jpg"
+    },
+    {
+      "show": "hollywoodinsider",
+      "show_name": "The Business of Hollywood",
+      "kind": "episode",
+      "title": "Christmas Weekend Is the Second-Biggest Ever at $275 Million as Doomsday Crosses $1.5 Billion | Monday, December 28, 2026",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/49ceVEGqnfXExohGKT8mrM",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798474876036-8bb67a220061c8.jpg"
+    },
+    {
+      "show": "columbiaread",
+      "show_name": "The Columbia Read",
+      "kind": "episode",
+      "title": "Monday, December 28, 2026",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/7z5oJHvz9tOGpLYIAH6iV7",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1798474750487-6de17b0a33079.jpg"
+    },
+    {
+      "show": "ladaily",
+      "show_name": "The LA Daily",
+      "kind": "episode",
+      "title": "Monday, December 28, 2026",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/3HeCrFwhGEdzTnWfDkKQTc",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798468691434-49694bb13d5e4.jpg"
+    },
+    {
+      "show": "morningread",
+      "show_name": "The Morning Read",
+      "kind": "episode",
+      "title": "Monday, December 28, 2026",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/2srUK0W7dvegqoREhnxxHG",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798468475785-bac879514501b.jpg"
+    },
+    {
       "show": "coverup",
       "show_name": "The Cover-Up",
       "kind": "episode",
@@ -623,8 +668,17 @@
       "kind": "episode",
       "title": "The Movie Amazon Made About OpenAI, Then Would Not Release | Saturday, December 26, 2026",
       "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/The-Movie-Amazon-Made-About-OpenAI--Then-Would-Not-Release--Saturday--December-26--2026-e3v4om7",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798351580621-f38215a64cde7.jpg"
+    },
+    {
+      "show": "nyread",
+      "show_name": "The New York Read",
+      "kind": "episode",
+      "title": "Saturday, December 26, 2026",
+      "date": "2026-12-27",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Saturday--December-26--2026-e3v4ol9",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798351564686-d59b84f4b67b38.jpg"
     },
     {
       "show": "airead",
@@ -632,7 +686,7 @@
       "kind": "episode",
       "title": "Saturday, December 26, 2026",
       "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/2xA2deWDSrgoMzXrZ8drSI",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--December-26--2026-e3v4oe0",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798351299809-85c15776ae2018.jpg"
     },
     {
@@ -641,7 +695,7 @@
       "kind": "episode",
       "title": "Saturday, December 26, 2026",
       "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/1gQQxSKtUHvCzsvGARP21C",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Saturday--December-26--2026-e3v4o2o",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798350873508-30f7c669993648.jpg"
     },
     {
@@ -650,62 +704,8 @@
       "kind": "episode",
       "title": "Saturday, December 26, 2026",
       "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/3UZ7U4DkcG31q1irpQTBtv",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Saturday--December-26--2026-e3v4nut",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798350765291-7a1afd144d63.jpg"
-    },
-    {
-      "show": "ladaily",
-      "show_name": "The LA Daily",
-      "kind": "episode",
-      "title": "Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/3i3556B0o82asPJgXUO40M",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798349935385-72e21718d6058.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Missiles Strike Kyiv Moments After Christmas Ceasefire Ends | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/4K4aGTHwkcR3UJKtC9ZdIY",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798349902838-9d9b0b69507d7.jpg"
-    },
-    {
-      "show": "morningread",
-      "show_name": "The Morning Read",
-      "kind": "episode",
-      "title": "Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/0PM0Qu8CpoQIKgQZ3WJRte",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798349246628-7e78e354b158a8.jpg"
-    },
-    {
-      "show": "blitz",
-      "show_name": "The Blitz",
-      "kind": "episode",
-      "title": "Allen Hits Moore for 46 Yards With 70 Seconds Left: Bills Beat the Broncos 24-20 on Christmas | Friday, December 25, 2026",
-      "date": "2026-12-27",
-      "url": "https://open.spotify.com/episode/2VPv3BXPnrpvSsitTght8W",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798348460752-773036d7310d08.jpg"
-    },
-    {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
-      "kind": "episode",
-      "title": "Wembanyama's 41 Lifts the Spurs Past the Knicks in the Finals Rematch, and LeBron's 76ers Rout the Lakers in His LA Return | Friday, December 25, 2026",
-      "date": "2026-12-27",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Wembanyamas-41-Lifts-the-Spurs-Past-the-Knicks-in-the-Finals-Rematch--and-LeBrons-76ers-Rout-the-Lakers-in-His-LA-Return--Friday--December-25--2026-e3v4l79",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798347837974-ea1058aa646be8.jpg"
-    },
-    {
-      "show": "blitz",
-      "show_name": "The Blitz",
-      "kind": "episode",
-      "title": "Commanders Score 17 Straight to Stun the Vikings: Minnesota's Clinch Waits as Bengals Roll the Colts | Saturday, December 26, 2026",
-      "date": "2026-12-27",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Commanders-Score-17-Straight-to-Stun-the-Vikings-Minnesotas-Clinch-Waits-as-Bengals-Roll-the-Colts--Saturday--December-26--2026-e3v4jjr",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798346208792-b348a03f43ec18.jpg"
     }
   ]
 }
