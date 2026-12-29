@@ -1,9 +1,25 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-28T23:03:00Z",
+  "updated": "2026-12-29T07:45:12Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
+    {
+      "title": "#355 Brandon Scott: How Baltimore's Mayor Cut Murder by Nearly Sixty Percent in the City America Gave Up On",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/7kB4BgMUcMuPJW2HQDi9sA",
+      "description": "For eight straight years, Baltimore buried more than 300 of its people annually, and the world had settled on its explanation: this was simply what Baltimore was. Then the mayor the city elected at 36 — a kid from Park Heights who saw his…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798471164010-896f3595c4475.jpg",
+      "duration": "1 hr 0 min"
+    },
+    {
+      "title": "#354 The NFL: How 32 Owners Split $23 Billion and Why 22 Votes Still Lose",
+      "date": "2026-12-28",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/354-The-NFL-How-32-Owners-Split-23-Billion-and-Why-22-Votes-Still-Lose-e3v84jv",
+      "description": "The most powerful room in American sports has thirty-two chairs, one vote per chair, and a rule that a 22-to-10 landslide still loses. This episode goes inside that room. The NFL's owners share a national check of about $453 million per…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798470763396-42a2dda793e208.jpg",
+      "duration": "1 hr 7 min"
+    },
     {
       "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
       "date": "2026-12-25",
@@ -83,22 +99,6 @@
       "description": "One word was carved five feet up a gatepost: CROATOAN. No cross above it — and that missing cross, by the code the colonists agreed with their governor before he sailed, meant they had not left in distress. So why did nobody sail the…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg",
       "duration": "1 hr 2 min"
-    },
-    {
-      "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
-      "date": "2026-12-22",
-      "url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
-      "description": "A costume designer told a fashion magazine that a movie emperor's fifty-pound robe was inspired by a design she saw the Dalai Lama wear — and within days the film's Beijing premiere was cancelled, the studio's China arm had apologized for…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg",
-      "duration": "50 min"
-    },
-    {
-      "title": "#345 Freudian Slips: How the Mind Tells the Truth Out Loud",
-      "date": "2026-12-21",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/345-Freudian-Slips-How-the-Mind-Tells-the-Truth-Out-Loud-e3up0k6",
-      "description": "In 1988, George H. W. Bush stood at a podium, summed up seven and a half years beside Ronald Reagan, and heard himself say the one word that could not be said: \"We've had some sex — uh — setbacks.\" One syllable off, live on television.…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886988834-8c26ec682bd9f.jpg",
-      "duration": "1 hr 5 min"
     }
   ]
 }
