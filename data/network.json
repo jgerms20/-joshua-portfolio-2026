@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-29T13:46:22Z",
+  "generated_at": "2026-12-30T02:03:04Z",
   "shows": [
     {
       "key": "ccpod",
@@ -20,9 +20,9 @@
       "count": 7
     },
     {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
+      "key": "politicalread",
+      "name": "The Political Read",
+      "short": "The Political Read",
       "kind": "podcast",
       "flagship": false,
       "hosts": [
@@ -30,15 +30,15 @@
       ],
       "tagline": "",
       "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-29",
-      "count": 54
+      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
+      "latest": "2026-12-30",
+      "count": 53
     },
     {
-      "key": "blitz",
-      "name": "The Blitz",
-      "short": "The Blitz",
+      "key": "gamecocksdaily",
+      "name": "Gamecocks Daily",
+      "short": "Gamecocks Daily",
       "kind": "podcast",
       "flagship": false,
       "hosts": [
@@ -46,10 +46,26 @@
       ],
       "tagline": "",
       "about": "",
-      "url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
+      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
+      "latest": "2026-12-30",
+      "count": 37
+    },
+    {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
       "latest": "2026-12-29",
-      "count": 32
+      "count": 353
     },
     {
       "key": "celticsdaily",
@@ -68,22 +84,6 @@
       "count": 30
     },
     {
-      "key": "gamecocksdaily",
-      "name": "Gamecocks Daily",
-      "short": "Gamecocks Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-      "latest": "2026-12-29",
-      "count": 36
-    },
-    {
       "key": "brazil",
       "name": "God is Brazilian",
       "short": "God is Brazilian",
@@ -98,22 +98,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
       "latest": "2026-12-28",
       "count": 60
-    },
-    {
-      "key": "politicalread",
-      "name": "The Political Read",
-      "short": "The Political Read",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4otFTX6t7uMbjV1H1U1tyx",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-      "latest": "2026-12-28",
-      "count": 51
     },
     {
       "key": "nyread",
@@ -212,22 +196,6 @@
       "count": 53
     },
     {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-28",
-      "count": 352
-    },
-    {
       "key": "ladaily",
       "name": "The LA Daily",
       "short": "The LA Daily",
@@ -290,6 +258,38 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
       "latest": "2026-12-27",
       "count": 27
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-27",
+      "count": 52
+    },
+    {
+      "key": "blitz",
+      "name": "The Blitz",
+      "short": "The Blitz",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
+      "latest": "2026-12-27",
+      "count": 30
     },
     {
       "key": "cfbdaily",
@@ -399,7 +399,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -600,40 +600,40 @@
   ],
   "latest": [
     {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
+      "show": "politicalread",
+      "show_name": "The Political Read",
       "kind": "episode",
-      "title": "Pritchard's 28 Off the Bench Pushes Boston's Streak to 12, and Williams' Career-High 34 Nearly Steals It for Golden State in Phoenix | Monday, December 28, 2026",
-      "date": "2026-12-29",
-      "url": "https://open.spotify.com/episode/67Y98EGBN62LdDiuBQQFHm",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798528094171-a6ce7552b71f1.jpg"
+      "title": "Sunday, December 27, 2026",
+      "date": "2026-12-30",
+      "url": "https://open.spotify.com/episode/0g3iZtKKpwTtkRUnTVLjeO",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798594634418-365837cf5a1048.jpg"
     },
     {
-      "show": "fastbreak",
-      "show_name": "The Fast Break",
+      "show": "gamecocksdaily",
+      "show_name": "Gamecocks Daily",
       "kind": "episode",
-      "title": "Reaves Scores 40 While Playing Through Illness as the Lakers Beat Memphis, and McCain's 29 Leads the Depleted Thunder Past Houston | Sunday, December 27, 2026",
-      "date": "2026-12-29",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Reaves-Scores-40-While-Playing-Through-Illness-as-the-Lakers-Beat-Memphis--and-McCains-29-Leads-the-Depleted-Thunder-Past-Houston--Sunday--December-27--2026-e3va81g",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798527934928-50af99d44832a8.jpg"
+      "title": "Down 21-7, Winners at the End, Sellers' Late Exit Developing: South Carolina Is 7-6 | Tuesday, December 29, 2026",
+      "date": "2026-12-30",
+      "url": "https://open.spotify.com/episode/5LN0nI1SZYCYv0tkvbeMLq",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798593133933-f818f013e60c5.jpg"
     },
     {
-      "show": "blitz",
-      "show_name": "The Blitz",
+      "show": "politicalread",
+      "show_name": "The Political Read",
       "kind": "episode",
-      "title": "Gibbs Scores Twice as the Lions Hold Off the Giants 17-10: Detroit Sets Up a Week 17 North Decider in Chicago as the Chiefs Slam the 49ers | Monday, December…",
+      "title": "Tuesday, December 29, 2026",
       "date": "2026-12-29",
-      "url": "https://open.spotify.com/episode/6w2bidt1e9ktHimAYfh0Er",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798519964440-0c7adf3c709568.jpg"
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Tuesday--December-29--2026-e3vbvft",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798578655106-b7c27ed22d494.jpg"
     },
     {
-      "show": "blitz",
-      "show_name": "The Blitz",
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
       "kind": "episode",
-      "title": "Chiefs Hold the 49ers Without a Touchdown: Kansas City Wins 20-9 as the Jets Blank the Patriots 34-0 | Sunday, December 27, 2026",
+      "title": "#356 AG1: The Green Powder That Turned a Podcast Ad Into a Billion-Dollar Habit",
       "date": "2026-12-29",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Chiefs-Hold-the-49ers-Without-a-Touchdown-Kansas-City-Wins-20-9-as-the-Jets-Blank-the-Patriots-34-0--Sunday--December-27--2026-e3va242",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798519809025-7b8b61a9018678.jpg"
+      "url": "https://open.spotify.com/episode/0jDDBTZe2VjXlotF5YXrz8",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798577625372-a532fe0b84b898.jpg"
     },
     {
       "show": "celticsdaily",
@@ -650,7 +650,7 @@
       "kind": "episode",
       "title": "A 69-Point Rout Closes Nonconference Perfect, Bowl Day Comes Tomorrow: South Carolina Is 16-0 | Monday, December 28, 2026",
       "date": "2026-12-29",
-      "url": "https://open.spotify.com/episode/3JhilKAueB6cYFHcxK12jZ",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/A-69-Point-Rout-Closes-Nonconference-Perfect--Bowl-Day-Comes-Tomorrow-South-Carolina-Is-16-0--Monday--December-28--2026-e3v9nr3",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798508929843-3c392fbf9f074.jpg"
     },
     {
@@ -677,7 +677,7 @@
       "kind": "episode",
       "title": "Monday, December 28, 2026",
       "date": "2026-12-28",
-      "url": "https://open.spotify.com/episode/3d5ZLG0NtQdubexD2tms9o",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Monday--December-28--2026-e3v8rp3",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798486468621-f7b78232ee566.jpg"
     },
     {
@@ -686,7 +686,7 @@
       "kind": "episode",
       "title": "Monday, December 28, 2026",
       "date": "2026-12-28",
-      "url": "https://open.spotify.com/episode/50Z99ssyyQOfmvfQmaZaJe",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Monday--December-28--2026-e3v8bi2",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798475260987-7ad940bfff9188.jpg"
     },
     {

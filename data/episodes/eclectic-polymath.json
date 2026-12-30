@@ -1,13 +1,21 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-29T07:45:12Z",
+  "updated": "2026-12-30T07:24:16Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
+      "title": "#356 AG1: The Green Powder That Turned a Podcast Ad Into a Billion-Dollar Habit",
+      "date": "2026-12-29",
+      "url": "https://open.spotify.com/episode/0jDDBTZe2VjXlotF5YXrz8",
+      "description": "Every morning, people all over start the day the same way: a glass of water, one scoop of green powder, seventy-nine dollars a month. AG1 — the drink first sold as Athletic Greens — did not get there through grocery store shelves. It got…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798577625372-a532fe0b84b898.jpg",
+      "duration": "39 min"
+    },
+    {
       "title": "#355 Brandon Scott: How Baltimore's Mayor Cut Murder by Nearly Sixty Percent in the City America Gave Up On",
       "date": "2026-12-28",
-      "url": "https://open.spotify.com/episode/7kB4BgMUcMuPJW2HQDi9sA",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/355-Brandon-Scott-How-Baltimores-Mayor-Cut-Murder-by-Nearly-Sixty-Percent-in-the-City-America-Gave-Up-On-e3v856a",
       "description": "For eight straight years, Baltimore buried more than 300 of its people annually, and the world had settled on its explanation: this was simply what Baltimore was. Then the mayor the city elected at 36 — a kid from Park Heights who saw his…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798471164010-896f3595c4475.jpg",
       "duration": "1 hr 0 min"
@@ -19,6 +27,14 @@
       "description": "The most powerful room in American sports has thirty-two chairs, one vote per chair, and a rule that a 22-to-10 landslide still loses. This episode goes inside that room. The NFL's owners share a national check of about $453 million per…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798470763396-42a2dda793e208.jpg",
       "duration": "1 hr 7 min"
+    },
+    {
+      "title": "#355 Brandon Scott: How Baltimore's Mayor Cut Murder by Nearly Sixty Percent in the City America Gave Up On",
+      "date": "2026-12-28",
+      "url": "https://open.spotify.com/episode/7kB4BgMUcMuPJW2HQDi9sA",
+      "description": "For eight straight years, Baltimore buried more than 300 of its people annually, and the world had settled on its explanation: this was simply what Baltimore was. Then the mayor the city elected at 36 — a kid from Park Heights who saw his…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798471164010-896f3595c4475.jpg",
+      "duration": "1 hr 0 min"
     },
     {
       "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
@@ -83,22 +99,6 @@
       "description": "It starts with a sign: twelve orange letters over the harbor, lit since 1951, spelling Domino Sugars above a working refinery — one of the last real factories on a waterfront that now mostly performs being a port. Baltimore has reinvented…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798163949972-9f06e425240d78.jpg",
       "duration": "45 min"
-    },
-    {
-      "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/347-The-Dalai-Lama-How-a-Costume-Designers-Sentence-Cancelled-a-Film-Premiere-in-Beijing-e3uraum",
-      "description": "A costume designer told a fashion magazine that a movie emperor's fifty-pound robe was inspired by a design she saw the Dalai Lama wear — and within days the film's Beijing premiere was cancelled, the studio's China arm had apologized for…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg",
-      "duration": "50 min"
-    },
-    {
-      "title": "#346 The Lost Colony of Roanoke: Why the Only Clue Was a Single Carved Word",
-      "date": "2026-12-22",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/346-The-Lost-Colony-of-Roanoke-Why-the-Only-Clue-Was-a-Single-Carved-Word-e3uq597",
-      "description": "One word was carved five feet up a gatepost: CROATOAN. No cross above it — and that missing cross, by the code the colonists agreed with their governor before he sailed, meant they had not left in distress. So why did nobody sail the…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg",
-      "duration": "1 hr 2 min"
     }
   ]
 }
