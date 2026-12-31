@@ -1,9 +1,33 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-30T07:24:16Z",
+  "updated": "2026-12-31T07:28:32Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
+    {
+      "title": "#358 The Invisible Highways: How Single Roads Fused Ohio to the Carolinas and Michigan to Florida",
+      "date": "2026-12-31",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/358-The-Invisible-Highways-How-Single-Roads-Fused-Ohio-to-the-Carolinas-and-Michigan-to-Florida-e3vffhf",
+      "description": "Six hundred and ten miles of Interstate 77 run from Cleveland straight down through Akron, Charleston, and Charlotte to Columbia, South Carolina — and along that one number runs a relationship no map shows: Ohio vacations, retires, and…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798685877321-2167d016dc9708.jpg",
+      "duration": "51 min"
+    },
+    {
+      "title": "#357 Four States, One River: How the Potomac Watershed Drew Maryland, Virginia, West Virginia, and Pennsylvania",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
+      "description": "Stand at Harpers Ferry and you can see three states without turning your head — West Virginia under your feet, Maryland across the Potomac, Virginia across the Shenandoah. Drive the upper Potomac for an afternoon and you'll cross into a…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg",
+      "duration": "1 hr 2 min"
+    },
+    {
+      "title": "#356 AG1: The Green Powder That Turned a Podcast Ad Into a Billion-Dollar Habit",
+      "date": "2026-12-29",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/356-AG1-The-Green-Powder-That-Turned-a-Podcast-Ad-Into-a-Billion-Dollar-Habit-e3vbu90",
+      "description": "Every morning, people all over start the day the same way: a glass of water, one scoop of green powder, seventy-nine dollars a month. AG1 — the drink first sold as Athletic Greens — did not get there through grocery store shelves. It got…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798577625372-a532fe0b84b898.jpg",
+      "duration": "39 min"
+    },
     {
       "title": "#356 AG1: The Green Powder That Turned a Podcast Ad Into a Billion-Dollar Habit",
       "date": "2026-12-29",
@@ -75,30 +99,6 @@
       "description": "Fifty states fly fifty flags — and from across a parking lot, you could pick out maybe five. California's bear. Texas's lone star. Maryland's medieval checkerboard. South Carolina's palmetto. The rest blur into the same blue rectangle…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798161667480-f0a17009df804.jpg",
       "duration": "1 hr 17 min"
-    },
-    {
-      "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
-      "date": "2026-12-25",
-      "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
-      "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
-      "duration": "52 min"
-    },
-    {
-      "title": "#351 Alpha Phi Alpha: How Seven Students at Cornell Built a Network That Built a Monument to King",
-      "date": "2026-12-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/351-Alpha-Phi-Alpha-How-Seven-Students-at-Cornell-Built-a-Network-That-Built-a-Monument-to-King-e3v026u",
-      "description": "On the National Mall in Washington stands a thirty-foot granite statue of Martin Luther King Jr. — the first memorial there to a man who was never president. It exists because his fraternity decided it should. This is the story of Alpha…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798162450458-a29be7061bdae8.jpg",
-      "duration": "56 min"
-    },
-    {
-      "title": "#352 Baltimore: How the Port That Wrote the Anthem Kept Reinventing What It Sells the World",
-      "date": "2026-12-25",
-      "url": "https://open.spotify.com/episode/3nhSnfMiXWtrbhzPEZW4bz",
-      "description": "It starts with a sign: twelve orange letters over the harbor, lit since 1951, spelling Domino Sugars above a working refinery — one of the last real factories on a waterfront that now mostly performs being a port. Baltimore has reinvented…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798163949972-9f06e425240d78.jpg",
-      "duration": "45 min"
     }
   ]
 }

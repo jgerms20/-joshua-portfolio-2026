@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-30T17:51:19Z",
+  "generated_at": "2026-12-31T06:56:02Z",
   "shows": [
     {
       "key": "ccpod",
@@ -18,6 +18,38 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
       "latest": "2026-12-09",
       "count": 7
+    },
+    {
+      "key": "polymath",
+      "name": "The Eclectic Polymath Podcast",
+      "short": "Eclectic Polymath",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "Joshua German"
+      ],
+      "tagline": "Everything is interesting when you dig deep enough.",
+      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
+      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
+      "latest": "2026-12-31",
+      "count": 355
+    },
+    {
+      "key": "fastbreak",
+      "name": "The Fast Break",
+      "short": "The Fast Break",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
+      "latest": "2026-12-30",
+      "count": 55
     },
     {
       "key": "airead",
@@ -244,22 +276,6 @@
       "count": 32
     },
     {
-      "key": "polymath",
-      "name": "The Eclectic Polymath Podcast",
-      "short": "Eclectic Polymath",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "Joshua German"
-      ],
-      "tagline": "Everything is interesting when you dig deep enough.",
-      "about": "Deep, well-researched episodes on whatever's too interesting to ignore: history and power, religion and myth, psychology, science, and Black culture. No lane, no niche.",
-      "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-      "latest": "2026-12-29",
-      "count": 353
-    },
-    {
       "key": "coverup",
       "name": "The Cover-Up",
       "short": "The Cover-Up",
@@ -274,22 +290,6 @@
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
       "latest": "2026-12-29",
       "count": 28
-    },
-    {
-      "key": "fastbreak",
-      "name": "The Fast Break",
-      "short": "The Fast Break",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-29",
-      "count": 54
     },
     {
       "key": "blitz",
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -599,6 +599,33 @@
     }
   ],
   "latest": [
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#358 The Invisible Highways: How Single Roads Fused Ohio to the Carolinas and Michigan to Florida",
+      "date": "2026-12-31",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/358-The-Invisible-Highways-How-Single-Roads-Fused-Ohio-to-the-Carolinas-and-Michigan-to-Florida-e3vffhf",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798685877321-2167d016dc9708.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
+      "title": "#357 Four States, One River: How the Potomac Watershed Drew Maryland, Virginia, West Virginia, and Pennsylvania",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg"
+    },
+    {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Doncic's 40 in His Return Leads the Lakers Past Houston, and Gilgeous-Alexander's 40 in His Return Leads Oklahoma City Past Milwaukee | Tuesday, December 29,…",
+      "date": "2026-12-30",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Doncics-40-in-His-Return-Leads-the-Lakers-Past-Houston--and-Gilgeous-Alexanders-40-in-His-Return-Leads-Oklahoma-City-Past-Milwaukee--Tuesday--December-29--2026-e3veapq",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798649624016-b2a2852a475ce8.jpg"
+    },
     {
       "show": "airead",
       "show_name": "The Tech Read",
@@ -679,33 +706,6 @@
       "date": "2026-12-30",
       "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Sunday--December-27--2026-e3vdi2q",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798631245360-6f8958b2f00d1.jpg"
-    },
-    {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
-      "kind": "episode",
-      "title": "Sunday, December 27, 2026",
-      "date": "2026-12-30",
-      "url": "https://open.spotify.com/episode/3DwRtLIpeu6IR4RijeHjyu",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798631230776-32d8c565cddd7.jpg"
-    },
-    {
-      "show": "dominatedconvo",
-      "show_name": "The Zeitgeist",
-      "kind": "episode",
-      "title": "Someone Made a Three-Hour Bible Anime With AI and the English Version Landed Today | Sunday, December 27, 2026",
-      "date": "2026-12-30",
-      "url": "https://open.spotify.com/episode/39SFh8nnNjyFS1ogHUY8kr",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798631187058-709f1af1ea56c.jpg"
-    },
-    {
-      "show": "marketread",
-      "show_name": "The Opening Bell",
-      "kind": "episode",
-      "title": "Wednesday, December 30, 2026",
-      "date": "2026-12-30",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Wednesday--December-30--2026-e3vdha2",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798630291271-456fea504696f8.jpg"
     }
   ]
 }
