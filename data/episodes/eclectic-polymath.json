@@ -1,9 +1,17 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2026-12-31T07:28:32Z",
+  "updated": "2026-12-31T20:16:42Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
+    {
+      "title": "#359 The Quakers and the Amish: How Two Plain Peoples Gave Opposite Answers to the Modern World",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/1D2rwiXdwhA9ivB6bQk4xG",
+      "description": "On the same Pennsylvania farmland, two of the most unusual communities in the modern world have spent three centuries answering the same question in opposite directions. The Quakers believed there is that of God in every person — so they…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798703796418-4f1e4a383ffe1.jpg",
+      "duration": "1 hr 10 min"
+    },
     {
       "title": "#358 The Invisible Highways: How Single Roads Fused Ohio to the Carolinas and Michigan to Florida",
       "date": "2026-12-31",
@@ -11,6 +19,14 @@
       "description": "Six hundred and ten miles of Interstate 77 run from Cleveland straight down through Akron, Charleston, and Charlotte to Columbia, South Carolina — and along that one number runs a relationship no map shows: Ohio vacations, retires, and…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798685877321-2167d016dc9708.jpg",
       "duration": "51 min"
+    },
+    {
+      "title": "#357 Four States, One River: How the Potomac Watershed Drew Maryland, Virginia, West Virginia, and Pennsylvania",
+      "date": "2026-12-31",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/357-Four-States--One-River-How-the-Potomac-Watershed-Drew-Maryland--Virginia--West-Virginia--and-Pennsylvania-e3vfe17",
+      "description": "Stand at Harpers Ferry and you can see three states without turning your head — West Virginia under your feet, Maryland across the Potomac, Virginia across the Shenandoah. Drive the upper Potomac for an afternoon and you'll cross into a…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg",
+      "duration": "1 hr 2 min"
     },
     {
       "title": "#357 Four States, One River: How the Potomac Watershed Drew Maryland, Virginia, West Virginia, and Pennsylvania",
@@ -83,22 +99,6 @@
       "description": "On the National Mall in Washington stands a thirty-foot granite statue of Martin Luther King Jr. — the first memorial there to a man who was never president. It exists because his fraternity decided it should. This is the story of Alpha…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798216217080-9574801bf644c8.jpg",
       "duration": "56 min"
-    },
-    {
-      "title": "#349 LeBron James: How He Borrowed $300 Million From His Own Future",
-      "date": "2026-12-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/349-LeBron-James-How-He-Borrowed-300-Million-From-His-Own-Future-e3v01sb",
-      "description": "In December 2026, Nike terminated a lifetime contract for the first time — Kevin Durant's, over an investment in a youth basketball league. Within a day, LeBron James was reported to be stepping back from the same league. Then an older…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798162058741-5e197003b0b8.jpg",
-      "duration": "58 min"
-    },
-    {
-      "title": "#348 US State Flags: How a Paper Seal Became the Flag Over Your Statehouse",
-      "date": "2026-12-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/348-US-State-Flags-How-a-Paper-Seal-Became-the-Flag-Over-Your-Statehouse-e3v01cc",
-      "description": "Fifty states fly fifty flags — and from across a parking lot, you could pick out maybe five. California's bear. Texas's lone star. Maryland's medieval checkerboard. South Carolina's palmetto. The rest blur into the same blue rectangle…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798161667480-f0a17009df804.jpg",
-      "duration": "1 hr 17 min"
     }
   ]
 }

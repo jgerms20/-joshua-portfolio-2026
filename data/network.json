@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-31T06:56:02Z",
+  "generated_at": "2026-12-31T15:32:08Z",
   "shows": [
     {
       "key": "ccpod",
@@ -33,7 +33,7 @@
       "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
       "latest": "2026-12-31",
-      "count": 355
+      "count": 356
     },
     {
       "key": "fastbreak",
@@ -48,8 +48,24 @@
       "about": "",
       "url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-      "latest": "2026-12-30",
-      "count": 55
+      "latest": "2026-12-31",
+      "count": 56
+    },
+    {
+      "key": "celticsdaily",
+      "name": "Celtics Daily",
+      "short": "Celtics Daily",
+      "kind": "podcast",
+      "flagship": false,
+      "hosts": [
+        "AI-generated"
+      ],
+      "tagline": "",
+      "about": "",
+      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
+      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
+      "latest": "2026-12-31",
+      "count": 31
     },
     {
       "key": "airead",
@@ -308,22 +324,6 @@
       "count": 32
     },
     {
-      "key": "celticsdaily",
-      "name": "Celtics Daily",
-      "short": "Celtics Daily",
-      "kind": "podcast",
-      "flagship": false,
-      "hosts": [
-        "AI-generated"
-      ],
-      "tagline": "",
-      "about": "",
-      "url": "https://open.spotify.com/show/4JSb8qpLtYL7O8eJp8F7qc",
-      "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-      "latest": "2026-12-29",
-      "count": 30
-    },
-    {
       "key": "brazil",
       "name": "God is Brazilian",
       "short": "God is Brazilian",
@@ -399,7 +399,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -603,6 +603,33 @@
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
+      "title": "#359 The Quakers and the Amish: How Two Plain Peoples Gave Opposite Answers to the Modern World",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/1D2rwiXdwhA9ivB6bQk4xG",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798703796418-4f1e4a383ffe1.jpg"
+    },
+    {
+      "show": "fastbreak",
+      "show_name": "The Fast Break",
+      "kind": "episode",
+      "title": "Booker's 36 and Two Late Threes Lift Phoenix Past Philadelphia, and Boston Wins Its 13th Straight in Chicago | Wednesday, December 30, 2026",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/1NfmN0KyLz3ytKoQVG1lZ2",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798698199789-6541bbf71ff9f.jpg"
+    },
+    {
+      "show": "celticsdaily",
+      "show_name": "Celtics Daily",
+      "kind": "episode",
+      "title": "Celtics Beat the Bulls 115-100: Pritchard's 27 and Tatum's Third Quarter Close a Perfect December, Boston Is 25-8 | Wednesday, December 30, 2026",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/3Hb7ejCeefXHhoCUlqjM4Z",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798690957239-933844bcecb9.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
       "title": "#358 The Invisible Highways: How Single Roads Fused Ohio to the Carolinas and Michigan to Florida",
       "date": "2026-12-31",
       "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/358-The-Invisible-Highways-How-Single-Roads-Fused-Ohio-to-the-Carolinas-and-Michigan-to-Florida-e3vffhf",
@@ -614,7 +641,7 @@
       "kind": "episode",
       "title": "#357 Four States, One River: How the Potomac Watershed Drew Maryland, Virginia, West Virginia, and Pennsylvania",
       "date": "2026-12-31",
-      "url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/357-Four-States--One-River-How-the-Potomac-Watershed-Drew-Maryland--Virginia--West-Virginia--and-Pennsylvania-e3vfe17",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg"
     },
     {
@@ -679,33 +706,6 @@
       "date": "2026-12-30",
       "url": "https://open.spotify.com/episode/2uPiUSTvhPLIpQYJjCUTHc",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798632106546-7e8fdc6fb0c24.jpg"
-    },
-    {
-      "show": "cfbdaily",
-      "show_name": "College Football Daily",
-      "kind": "episode",
-      "title": "The Quarterfinals Arrive Tomorrow, the Market Flips on Utah, and Sellers Sets the Record | Tuesday, December 29, 2026",
-      "date": "2026-12-30",
-      "url": "https://open.spotify.com/episode/7aOebNR6kMSQWbH9uchuss",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798631395449-6616fc077c0e3.jpg"
-    },
-    {
-      "show": "gamecocksdaily",
-      "show_name": "Gamecocks Daily",
-      "kind": "episode",
-      "title": "99-63 to Close Nonconference 12-2, Hours After the Bowl Win: A Full Carolina Day | Tuesday, December 29, 2026",
-      "date": "2026-12-30",
-      "url": "https://open.spotify.com/episode/6W2d9J20lNdQXrBPOe6pww",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798631387480-1581ee14b584f8.jpg"
-    },
-    {
-      "show": "airead",
-      "show_name": "The Tech Read",
-      "kind": "episode",
-      "title": "Sunday, December 27, 2026",
-      "date": "2026-12-30",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Sunday--December-27--2026-e3vdi2q",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798631245360-6f8958b2f00d1.jpg"
     }
   ]
 }
