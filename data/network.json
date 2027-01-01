@@ -1,6 +1,6 @@
 {
   "source": "https://jgerms20.github.io/curious-and-creative/",
-  "generated_at": "2026-12-31T15:32:08Z",
+  "generated_at": "2027-01-01T02:58:04Z",
   "shows": [
     {
       "key": "ccpod",
@@ -33,7 +33,7 @@
       "url": "https://open.spotify.com/show/3dlagzJ0jiWLTB9mF3y069",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
       "latest": "2026-12-31",
-      "count": 356
+      "count": 357
     },
     {
       "key": "fastbreak",
@@ -399,7 +399,7 @@
       "tagline": "",
       "about": "",
       "url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
       "latest": "2026-12-24",
       "count": 5
     },
@@ -575,7 +575,7 @@
       "tagline": "The takes too big for a caption.",
       "about": "Politics, culture, and the conversations the internet keeps trying to flatten into a thread.",
       "url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
-      "art": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+      "art": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
       "latest": "2026-07-25",
       "count": 1
     },
@@ -603,9 +603,18 @@
       "show": "polymath",
       "show_name": "Eclectic Polymath",
       "kind": "episode",
+      "title": "#360 Indianapolis and Indiana: How a Flat, Cold Crossroads Built Walker's Empire, the Klan's Capital, and the Biggest Day in Sports",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/0Up2d6al3qFP9WAQez9bEo",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798753679122-4fe34f99a8efc.jpg"
+    },
+    {
+      "show": "polymath",
+      "show_name": "Eclectic Polymath",
+      "kind": "episode",
       "title": "#359 The Quakers and the Amish: How Two Plain Peoples Gave Opposite Answers to the Modern World",
       "date": "2026-12-31",
-      "url": "https://open.spotify.com/episode/1D2rwiXdwhA9ivB6bQk4xG",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/359-The-Quakers-and-the-Amish-How-Two-Plain-Peoples-Gave-Opposite-Answers-to-the-Modern-World-e3vfu62",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798703796418-4f1e4a383ffe1.jpg"
     },
     {
@@ -697,15 +706,6 @@
       "date": "2026-12-30",
       "url": "https://open.spotify.com/episode/75OdgpGSoaP05C0z6Pbha2",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798632743045-aecbc1d056f478.jpg"
-    },
-    {
-      "show": "globalread",
-      "show_name": "The Global Read",
-      "kind": "episode",
-      "title": "Trump Vows Free Cuba as Rubio Opens Talks | Wednesday, December 30, 2026",
-      "date": "2026-12-30",
-      "url": "https://open.spotify.com/episode/2uPiUSTvhPLIpQYJjCUTHc",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798632106546-7e8fdc6fb0c24.jpg"
     }
   ]
 }
