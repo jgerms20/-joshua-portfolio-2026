@@ -1,13 +1,13 @@
 {
   "show": "eclectic-polymath",
-  "updated": "2027-01-01T07:42:50Z",
+  "updated": "2027-01-01T20:34:31Z",
   "feed": "https://jgerms20.github.io/curious-and-creative/",
   "spotify_show": "3dlagzJ0jiWLTB9mF3y069",
   "episodes": [
     {
       "title": "#360 Indianapolis and Indiana: How a Flat, Cold Crossroads Built Walker's Empire, the Klan's Capital, and the Biggest Day in Sports",
       "date": "2026-12-31",
-      "url": "https://open.spotify.com/episode/0Up2d6al3qFP9WAQez9bEo",
+      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/360-Indianapolis-and-Indiana-How-a-Flat--Cold-Crossroads-Built-Walkers-Empire--the-Klans-Capital--and-the-Biggest-Day-in-Sports-e3vhdc1",
       "description": "Start at the exact center of Indianapolis, where the city's addresses begin, standing on a circle where a governor's mansion was supposed to go. Indiana put a monument there instead. That one choice explains almost everything about the…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798753679122-4fe34f99a8efc.jpg",
       "duration": "52 min"
@@ -35,6 +35,14 @@
       "description": "Stand at Harpers Ferry and you can see three states without turning your head — West Virginia under your feet, Maryland across the Potomac, Virginia across the Shenandoah. Drive the upper Potomac for an afternoon and you'll cross into a…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg",
       "duration": "1 hr 2 min"
+    },
+    {
+      "title": "#360 Indianapolis and Indiana: How a Flat, Cold Crossroads Built Walker's Empire, the Klan's Capital, and the Biggest Day in Sports",
+      "date": "2026-12-31",
+      "url": "https://open.spotify.com/episode/0Up2d6al3qFP9WAQez9bEo",
+      "description": "Start at the exact center of Indianapolis, where the city's addresses begin, standing on a circle where a governor's mansion was supposed to go. Indiana put a monument there instead. That one choice explains almost everything about the…",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798753679122-4fe34f99a8efc.jpg",
+      "duration": "52 min"
     },
     {
       "title": "#359 The Quakers and the Amish: How Two Plain Peoples Gave Opposite Answers to the Modern World",
@@ -91,14 +99,6 @@
       "description": "For eight straight years, Baltimore buried more than 300 of its people annually, and the world had settled on its explanation: this was simply what Baltimore was. Then the mayor the city elected at 36 — a kid from Park Heights who saw his…",
       "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798471164010-896f3595c4475.jpg",
       "duration": "1 hr 0 min"
-    },
-    {
-      "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
-      "date": "2026-12-25",
-      "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/353-The-Seven-Veils-How-Kanye-West-and-Bianca-Censori-Turned-Their-Wedding-Into-a-Work-of-Art-e3v19dt",
-      "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven…",
-      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
-      "duration": "52 min"
     }
   ]
 }
